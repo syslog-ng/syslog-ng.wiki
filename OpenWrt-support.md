@@ -12,7 +12,7 @@ Why not show the world how things are done properly? We could also show off some
 
 Few years ago, we did have a bloated syslog-ng package on OpenWrt, but it went unmaintained and our architecture also changed. We need to get back on track and improve modularity to reach a greater audience.
 
-You can vote on implementing this as soon as possible by [subscribing to the GitHub issue](https://github.com/balabit/syslog-ng/issues/759), joining the discussion or offer help.
+You can vote on implementing this as soon as possible by [subscribing to the GitHub issue](https://github.com/balabit/syslog-ng/issues/759), joining the discussion or offer help. We could definitely find good puzzles for 2-6 people, so don't be shy.
 
 For more information, you can also refer to [the wiki on OpenWrt support for syslog-ng](https://github.com/balabit/syslog-ng/wiki/OpenWrt-support)
 
