@@ -33,6 +33,11 @@ TODO: choose and compose one (two?) of these and put syslog-ng logo on their bod
 * http://www.publicdomainpictures.net/view-image.php?image=29417&picture=router
 * ...
 
+# Scope of the project
+
+0. Assist syslog-ng & open source firmware in creeping into homes
+0. Make syslog-ng friendlier to embedded systems
+
 # Examples of competences/experience which can be put to good use
 
 0. Linux package building
@@ -55,7 +60,7 @@ TODO: choose and compose one (two?) of these and put syslog-ng logo on their bod
 0. All the above said but just for dd-wrt
 0. Setting up a repository mirror
 0. Manual testing at home on your setup
-0. ... (your suggestion here)
+0. ... (your suggestions here)
 
 # Prioritized steps of implementation
 
@@ -75,6 +80,7 @@ Of course, depending on the final team size and the affinity of the exact volunt
 0. Size optimization by increased modularization (#defines)
 0. Set up CI packaging & testing
 0. Mirror full point&click CC images preconfigured for syslog-ng.
+0. ... (your suggestions here)
 
 # Links
 
