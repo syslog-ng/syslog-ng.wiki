@@ -37,3 +37,9 @@ Of course, depending on the final team size and the affinity of the exact volunt
 0. Setting up and configuring applications to demo cool use cases
 0. All the above said but just for dd-wrt
 0. ... (your suggestion here)
+
+# Links
+
+0. The first initiative https://github.com/balabit/syslog-ng/issues/759
+0. Official OpenWrt docs http://wiki.openwrt.org/doc/howto/log.syslog-ng
+0. Official DD-WRT docs https://www.dd-wrt.com/wiki/index.php/Logging_with_DD-WRT
