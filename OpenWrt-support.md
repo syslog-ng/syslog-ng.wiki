@@ -10,7 +10,11 @@ To this day, these embedded systems have constituted an rsyslog-free niche. Buil
 
 Why not show the world how things are done properly? We could also show off some of our neat tricks at the same time.
 
-Few years ago, we did have a bloated syslog-ng package on OpenWrt, but it went unmaintained and our architecture also changed.
+Few years ago, we did have a bloated syslog-ng package on OpenWrt, but it went unmaintained and our architecture also changed. We need to get back on track and improve modularity to reach a greater audience.
+
+You can vote on implementing this as soon as possible by [subscribing to the GitHub issue](https://github.com/balabit/syslog-ng/issues/759), joining the discussion or offer help.
+
+For more information, you can also refer to [the wiki on OpenWrt support for syslog-ng](https://github.com/balabit/syslog-ng/wiki/OpenWrt-support)
 
 # Picture
 
@@ -50,6 +54,7 @@ TODO: choose and compose one (two?) of these and put syslog-ng logo on their bod
 0. Setting up and configuring applications to demo cool use cases
 0. All the above said but just for dd-wrt
 0. Setting up a repository mirror
+0. Manual testing at home on your setup
 0. ... (your suggestion here)
 
 # Prioritized steps of implementation
@@ -73,6 +78,6 @@ Of course, depending on the final team size and the affinity of the exact volunt
 
 # Links
 
-0. The first initiative https://github.com/balabit/syslog-ng/issues/759
+0. Discussion on the first initiative https://github.com/balabit/syslog-ng/issues/759
 0. Official OpenWrt docs http://wiki.openwrt.org/doc/howto/log.syslog-ng
 0. Official DD-WRT docs https://www.dd-wrt.com/wiki/index.php/Logging_with_DD-WRT
