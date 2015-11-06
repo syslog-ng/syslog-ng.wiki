@@ -1,3 +1,34 @@
+# Headline
+
+World domination by running syslog-ng on SOHO wireless routers with OpenWrt/DD-WRT
+
+# Intro
+
+Our fridges or microwave ovens may not be running syslog-ng TODAY, but our home routers sure could!
+
+To this day, these embedded systems have constituted an rsyslog-free niche. Built-in logging is done via the minimalistic busybox which isn't exactly full-featured, though it does offer basic TCP logging without the bells and whistles, however it is also said to be buggy at times.
+
+Why not show the world how things are done properly? We could also show off some of our neat tricks at the same time.
+
+Few years ago, we did have a bloated syslog-ng package on OpenWrt, but it went unmaintained and our architecture also changed.
+
+# Picture
+
+![D-Link DIR-300 wireless SOHO router](http://www.publicdomainpictures.net/pictures/30000/nahled/router.jpg)
+
+![Drawn wireless SOHO router](https://openclipart.org/image/300px/svg_to_png/167055/wireless-router.png&disposition=attachment)
+
+TODO: choose and compose one (two?) of these and put syslog-ng logo on their body, connect via lines
+
+* https://openclipart.org/detail/129067/wireless-router
+* https://openclipart.org/detail/167055/wireless-router
+* https://openclipart.org/detail/16490/wireless-router
+* https://openclipart.org/detail/191831/wifi-icon
+* https://openclipart.org/detail/195048/wifi-available-coffee-shop
+* http://www.pdclipart.org/displayimage.php?album=search&cat=0&pos=1
+* http://www.publicdomainpictures.net/view-image.php?image=29417&picture=router
+* ...
+
 # Examples of competences/experience which can be put to good use
 
 0. Linux package building
@@ -18,6 +49,7 @@
 0. OpenWrt solution deployment, designing and setting up networking and other configurations, monitoring
 0. Setting up and configuring applications to demo cool use cases
 0. All the above said but just for dd-wrt
+0. Setting up a repository mirror
 0. ... (your suggestion here)
 
 # Prioritized steps of implementation
@@ -37,6 +69,7 @@ Of course, depending on the final team size and the affinity of the exact volunt
 0. Size optimization by dependency refactoring
 0. Size optimization by increased modularization (#defines)
 0. Set up CI packaging & testing
+0. Mirror full point&click CC images preconfigured for syslog-ng.
 
 # Links
 
