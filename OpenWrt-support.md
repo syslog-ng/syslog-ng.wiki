@@ -14,7 +14,7 @@ Few years ago, we did have a bloated syslog-ng package on OpenWrt, but it went u
 
 You can vote on implementing this as soon as possible by [subscribing to the GitHub issue](https://github.com/balabit/syslog-ng/issues/759), joining the discussion or offer help. We could definitely find good puzzles for 2-6 people, so don't be shy.
 
-For more information, you can also refer to [the wiki on OpenWrt support for syslog-ng](https://github.com/balabit/syslog-ng/wiki/OpenWrt-support)
+For more information, you can also refer to [the wiki on OpenWrt support for syslog-ng](https://github.com/balabit/syslog-ng/wiki/OpenWrt-support).
 
 # Picture
 
@@ -42,21 +42,21 @@ TODO: choose and compose one (two?) of these and put syslog-ng logo on their bod
 
 Note that if you have at least one or two of those mentioned below, you are already good to go - there's no need to know everything.
 
-0. Linux package building
-0. OpenWrt package building
+0. syslog-ng package building for Linux
+0. Package building for OpenWrt
 0. CI setup (Travis? Jenkins? drone.io?)
 0. Syslog-ng development/maintenance
 0. Refactoring non-trivial C code bases with (inter-)dependencies
 0. C programming for glib factoring
 0. C programming for SSL factoring/replacement
-0. Automake, makefiles
+0. Autotools, Autoconf, Automake, Makefiles
 0. Robert C. Martin's principles on Clean Code
 0. Proper, secure use of crypto libraries
 0. C size optimization/profiling/analysis
 0. OpenWrt on extroot or tweaking NFS
 0. OpenWrt's internal build system
-0. How to get into OpenWrt's blood flow and how to stay there
-0. Community building around OpenWrt or syslog-ng
+0. How to get into the blood flow of the OpenWrt developers/community and how to stay there
+0. User community building around OpenWrt or syslog-ng
 0. OpenWrt solution deployment, designing and setting up networking and other configurations, monitoring
 0. Setting up and configuring applications to demo cool use cases
 0. Setting up a repository mirror
@@ -70,6 +70,7 @@ Note that if you have at least one or two of those mentioned below, you are alre
 
 Of course, depending on the final team size and the affinity of the exact volunteers, a different path could be followed.
 
+0. Building a fresh VM for OpenWrt 15.05
 0. Set up an OpenWrt build environment
 0. Examine old version of package
 0. Set up old dependencies
@@ -80,10 +81,11 @@ Of course, depending on the final team size and the affinity of the exact volunt
 0. Set up a deployment recipe for extroot
 0. Set up a reasonably meaningful test network using a wireless mesh and connect some plausible services
 0. Size profile at a high level to see where we are currently and what needs to be done to fit 4MB flash
-0. Size optimization by dependency refactoring
-0. Size optimization by increased modularization (#defines)
-0. Set up CI packaging & testing
-0. Mirror full point&click CC images preconfigured for syslog-ng.
+0. Size optimization by dependency refactoring (glib, SSL)
+0. Size optimization by increased modularization (#defines, multiple choices of libraries, slice larger modules)
+0. Adjust Linux CI to test various new configurations
+0. Set up CI packaging & testing for *WRT
+0. Mirror full point&click OpenWrt/DD-WRT images preconfigured for syslog-ng.
 0. ... (your suggestions here)
 
 # Links
