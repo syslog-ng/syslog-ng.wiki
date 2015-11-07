@@ -40,6 +40,8 @@ TODO: choose and compose one (two?) of these and put syslog-ng logo on their bod
 
 # Examples of competences/experience which can be put to good use
 
+Note that if you have at least one or two of those mentioned below, you are already good to go - there's no need to know everything.
+
 0. Linux package building
 0. OpenWrt package building
 0. CI setup (Travis? Jenkins? drone.io?)
@@ -57,9 +59,11 @@ TODO: choose and compose one (two?) of these and put syslog-ng logo on their bod
 0. Community building around OpenWrt or syslog-ng
 0. OpenWrt solution deployment, designing and setting up networking and other configurations, monitoring
 0. Setting up and configuring applications to demo cool use cases
-0. All the above said but just for dd-wrt
 0. Setting up a repository mirror
-0. Manual testing at home on your setup
+0. Manual testing at home on your hardware
+0. All the above said but just for dd-wrt
+0. Editing promotional video, making animation, editing images
+0. Tech writing for wikis, blog and promo material
 0. ... (your suggestions here)
 
 # Prioritized steps of implementation
