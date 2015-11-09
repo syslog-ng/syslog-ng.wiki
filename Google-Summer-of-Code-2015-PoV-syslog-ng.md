@@ -22,7 +22,7 @@ His work is available at: https://github.com/asdwsda/syslog-ng/tree/f/java-langu
 
 ## Riak destination for syslog-ng: Parth Oberoj
 
-Riak on the is an open source, distributed database. He implemented the riak destionation.
+Riak is an open source, distributed database. He implemented the riak destionation.
 To do that, he had to use a lot of other open source stuffs, like google protocol buffer, erlang, protobuff-c.
 The result is PullRequest ready code, please find the details here: https://github.com/hTrap/syslog-ng/wiki/Riak-Destination
 
