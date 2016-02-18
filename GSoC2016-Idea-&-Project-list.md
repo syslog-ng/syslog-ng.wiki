@@ -10,32 +10,25 @@ Table of contents
 2. [Ideas](#ideas)
   1. [Monitoring](#monitoring)
      1. [Project: Websocket for syslog-ng](#project-websocket-for-syslog-ng)
-     2. [Project: syslog-ng server monitoring with mobile app](#project-syslog-ng-server-monitoring-with-mobile-app)
+
   2. [Configuration](#configuration)
-     1. [Project: syslog-ng configuration editor using Qt](#project-syslog-ng-configuration-editor-using-qt)
-     2. [Project: syslog-ng configuration editor web based](#project-syslog-ng-configuration-editor-web-based)
+     1. [Project: syslog-ng configuration editor web based](#project-syslog-ng-configuration-editor-web-based)
 
   3. [Language binding](#language-binding)
-     1. [Project: syslog-ng for java](#project-syslog-ng-for-java)
-     2. [Project: syslog-ng for python](#project-syslog-ng-for-python)
+     1. [Project: syslog-ng for python](#project-syslog-ng-for-python)
      
   4. [Helping troubleshooting](#helping-troubleshooting)
      1. [Project: Log Message flow visualization](#project-log-message-flow-visualization)
-     2. [Project: Configuration visualization](#project-configuration-visualization)
 
   5. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  6. [New destination](#new-destination)
-     1. [Project: Riak destination](#project-riak-destination)
+  6. [New soure](#new-source)
+     1. [Project: Wildcard file source](#project-wildcard-file-source)
 
 [gh:jviktor]: https://github.com/juhaszviktor
-[gh:ngergo]: https://github.com/gregory094
 [gh:pzolee]: https://github.com/pzoleex
-[gh:talien]: https://github.com/talien
 [gh:lmesz]: https://github.com/lmesz
-[gh:algernon]: https://github.com/algernon
-[gh:deirf]: https://github.com/deirf
 [gh:lbudai]: https://github.com/lbudai
 [gh:bazsi]: https://github.com/bazsi
 [gh:dnsjts]: https://github.com/dnsjts
@@ -284,3 +277,6 @@ This is an offline syslog-ng:
  * How to implement a source in syslog-ng (stdin source)
  * How to create a command line tool from an application designed for being a server app.
 
+New source
+-------------------
+### Project: Wildcard file source
