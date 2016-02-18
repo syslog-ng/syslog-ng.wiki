@@ -280,3 +280,22 @@ This is an offline syslog-ng:
 New source
 -------------------
 ### Project: Wildcard file source
+**Brief description**
+* syslog-ng has file source. This source make the syslog-ng to be able to read messages from a file. But if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably don't know the whole list of files. This goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given pattern (e.g.: directory is: /var/log/ pattern is: *.log)
+
+**Proposed by**: [Juhasz Viktor][gh:jviktor]
+**Mentor**: [Juhasz Viktor][gh:jviktor] (co-mentor: [Laszlo Budai][gh:lbudai])
+
+**Difficulty**: Medium
+
+**Deliverables of the project**:
+ * New kind of file source logging from many files
+
+**Desirable skills**:
+ * Familiarity with syslog-ng on at least a strong user level
+ * Familiarity with the C language
+ * Familiarity with some of file event handling methods (at least on Linux)
+
+**What the student will learn**:
+ * How to implement a source in syslog-ng (file source)
+ *  Simple, but efficient multi-threaded programming in C
