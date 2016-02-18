@@ -96,9 +96,9 @@ See the existing ideas below!
 Submitting a proposal
 ---------------------
 
-To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2015:proposal], and don't forget to record it on Melange too, with a link back to the created wiki page.
+To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2016:proposal], and don't forget to record it on Melange too, with a link back to the created wiki page.
 
- [wiki:gsoc2015:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposals
+ [wiki:gsoc2016:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposals
 
 ------------------------------------------------------------------------
 Ideas
@@ -137,60 +137,8 @@ The goal of this project is to create a WebSocket destination, which can push lo
 
 [websocket:rfc]: https://tools.ietf.org/html/rfc6455
 
-### Project: syslog-ng server monitoring with mobile app
-**Brief description**
-
-For syslog-ng administrators it is important to monitor the status of their managed servers from anywhere, at any time. A mobile application would be a perfect solution for this task. Administrators can track the status of their syslog-ng server using this mobile app. The syslog-ng application should open an SSL control socket and the mobile application (with appropriate certificate(s)) can communicate with it using this secure channel. The administrator could perform various actions, for example, reload syslog-ng, get statistics, and so on.
-
-**Proposed by**: [Zoltan Pallagi][gh:pzolee]
-
-**Mentor**: [Zoltan Pallagi][gh:pzolee] (co-mentor: [Laszlo Budai][gh:lbudai])
-
-**Difficulty**: Medium
-
-**Deliverables of the project**:
- * Configurable secure control socket for syslog-ng
- * Android application which is able to communicate with the given syslog-ng servers and show statistics about syslog-ng.
-
-**Desirable skills**:
- * Familiarity with syslog-ng on at least a strong user level
- * Familiarity with development Android applications
- * Familiarity with the C language (deep knowledge not required, but C
-   coding experience is strongly recommended)
- * Familiarity with SSL communication.
-
-**What the student will learn**:
- * Working with an existing, well-established software project
- * Developing Android applications, visualization of structured data
- * Developing secure communications using C and Java language on Linux and Android platforms.
-
 Configuration
 -------------
-### Project: syslog-ng configuration editor using Qt
-**Brief description**
-
-syslog-ng has a powerful configuration language. Powerful for administrators and sometimes difficult for users who are not familiar with it and have not read the documentation in detail.
-
-The goal of this project is to provide a standalone graphical tool for creating syslog-ng configuration files using drag&drop technique. The tool should be written in C++ and use the Qt framework. Data model is provided.
-
-**Proposed by**: [Laszlo Budai][gh:lbudai]
-
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Viktor Juhasz][gh:jviktor])
-
-**Difficulty**: Medium
-
-**Deliverables of the project**:
- * A user-friendly configuration creator tool for syslog-ng
- 
-**Desirable skills**:
- * UI design
- * C++
- * Qt
- * syslog-ng configuration file language
- 
-**What the student will learn**:
- * How to create complex but user friendly GUI application
- 
 ### Project: syslog-ng configuration editor web based
 **Brief description**
 
@@ -230,34 +178,6 @@ Implementing a destination/rewrite rule/etc. using the C programming language ca
 painful and slow, especially for those who cannot code in C.
 
 The goal of this project is to make it possible to implement elements of the message processing pipeline in other languages than C.
-
-### Project: syslog-ng for Java
-**Brief description**
-
-A Java destination is already available in the [syslog-ng-incubator](https://github.com/balabit/syslog-ng-incubator). The goal of this project is to extend this functionality, and make it possible to write filters, parsers, rewrite rules, template functions, and even sources in Java. To reach this goal there should be a connector for Java at every possible places in syslog-ng.
-
-**Proposed by**: [Viktor Juhasz][gh:jviktor]
-
-**Mentor**: [Viktor Juhasz][gh:jviktor] (co-mentor: [Laszlo Budai][gh:lbudai])
-
-**Difficulty**: Medium
-
-**Deliverables of the project**:
- * Java connectors for syslog-ng filters, rewrite rules, parsers, template functions, sources
- * Simple examples on using each connector.
-
-**Desirable skills**:
- * Familiarity with syslog-ng on at least a strong user level
- * Familiarity with the Java language (deep knowledge not required, but Java
-   coding experience is strongly recommended)
- * Familiarity with the C language (deep knowledge not required, but C
-   coding experience is strongly recommended)
- * Familiarity with JNI (Java Native Interface).
-
-**What the student will learn**:
- * Working with an existing, well-established software project
- * Development in a cross language project using JNI
- * Get experience on how to extend a legacy code with other programming languages.
 
 ### Project: syslog-ng for Python
 **Brief description**
@@ -334,38 +254,6 @@ Helping troubleshooting
  * What are the main elements when processing log messages
  * How to describe and visualize the internal state of an application
  
-### Project: Configuration visualization
-**Brief description**
-
-Creating a complicated configuration for syslog-ng, especially one that spans multiple configuration files and uses advanced features like blocks or junctions is no small task. Debugging them is even harder. The goal of this project is to write a tool that gives an overview of syslog-ng's configuration: a visual graph of how the different pieces are connected. This tool would consist of two parts: one embedded in syslog-ng that works on the instantiated internal structures of syslog-ng, and an external part that does the actual visualization.
-
-**Proposed by**: [Viktor Tusa][gh:talien]
-
-**Mentor**: [Viktor Tusa][gh:talien] (co-mentor: [Ádám Mózes][gh:dnsjts])
-
-**Difficulty**: Medium
-
-**Deliverables of the project**:
- * A new feature added to syslog-ng that can
-   * observe the configuration in use, and
-   * output enough information about the configuration that is
-     required for a meaningful visualization.
- * An external tool that turns the raw information into something visible.
-
-**Desirable skills**:
- * Familiarity with syslog-ng on at least a strong user level
- * Familiarity with the C language (deep knowledge not required, but C
-   coding experience is strongly recommended)
- * Familiarity with (or willingness to learn) data structures in C and
-   Glib (trees, hash maps, arrays, and so on)
- * Fundamental skills in graph theory, and theory of graph drawing
- * Prior knowledge of the syslog-ng code base is recommended, but not required
-
-**What the student will learn**:
- * Working with an existing, well-established software project
- * How complex configuration is read and stored in syslog-ng
- * How to graphically display the complex internal state of an application
-
 New tool
 -------------------
 
@@ -396,34 +284,3 @@ This is an offline syslog-ng:
  * How to implement a source in syslog-ng (stdin source)
  * How to create a command line tool from an application designed for being a server app.
 
-New destination
----------------
-
-### Project: Riak destination
-**Brief description**
-
-[Riak](https://basho.com/riak/) is a distributed database. It is a nice fit for scale-able, reliable and analyzable log storage, due to its integration with Solr and the built-in Map/Reduce capabilities.
-
-**Proposed by**: [Gergely Nagy][gh:algernon]
-
-**Mentor**: [Gergely Nagy][gh:algernon] (co-mentor: [Viktor Tusa][gh:talien])
-
-**Difficulty**: Easy-Medium
-
-**Deliverables of the project**:
- * At first, a simple destination that places each log message in its own, unique key, under a configurable (template-able) bucket.
- * Later, added support for data types (most likely Sets), including batching.
- * Support for HTTP and/or Protocol Buffer APIs.
- * Riak Security (authentication & encryption) support.
-
-**Desirable skills**:
- * Familiarity with syslog-ng on at least a strong user level
- * Familiarity with the C, Java or Python languages
- * Familiarity with key-value databases, not necessarily with Riak
-
-**What the student will learn**:
- * How to implement a destination driver in the chosen language (Java and Python have limitations, but there is no official C driver for Riak - although libcurl could work).
- * How to model log data for a key-value stores
- * How to set up and configure Solr Schemas for log search
- * A bit of Erlang, to play with Riak Map/Reduce
- * How to work with REST APIs
