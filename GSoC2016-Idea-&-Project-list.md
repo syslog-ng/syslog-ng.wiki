@@ -278,8 +278,8 @@ This could be a first step for horizontal scaling of syslog-ng.
  - Programming with Java (or C) 
  - TDD
 
-### Project: Implement JDBC or ODBC source and destination drivers
 
+### Project: Implement JDBC or ODBC source and destination drivers
 **Brief description**
 
 The goal is to connect to database servers that are directly not supported by syslog-ng.
