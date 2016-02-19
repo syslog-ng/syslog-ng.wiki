@@ -20,7 +20,7 @@ Table of contents
   4. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  5. [New sources and destinations](#new-source-destination)
+  5. [New sources and destinations](#new-sources-and-destinations)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
      2. [Project: Kafka source](#project-kafka-source)
      3. [Project: Implement JDBC or ODBC source and destination drivers for syslog-ng](#implement-jdbc-or-odbc-source-and-destination-drivers-for-syslog-ng)
