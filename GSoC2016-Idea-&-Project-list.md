@@ -13,17 +13,14 @@ Table of contents
 
   2. [Configuration](#configuration)
      1. [Project: syslog-ng configuration editor web based](#project-syslog-ng-configuration-editor-web-based)
-
-  3. [Language binding](#language-binding)
-     1. [Project: syslog-ng for python](#project-syslog-ng-for-python)
      
-  4. [Helping troubleshooting](#helping-troubleshooting)
+  3. [Helping troubleshooting](#helping-troubleshooting)
      1. [Project: Log Message flow visualization](#project-log-message-flow-visualization)
 
-  5. [New tool](#new-tool)
+  4. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  6. [New soure](#new-source)
+  5. [New soure](#new-source)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
 
 [gh:jviktor]: https://github.com/juhaszviktor
@@ -156,59 +153,6 @@ The goal of this project is to provide a web based application for creating sysl
 
 **What the student will learn**:
  * How to create complex but user friendly web application
-
-Language binding
-----------------
-syslog-ng has a message processing pipe-line built up from: 
- * sources
- * parsers
- * filters
- * rewrite rules
- * template functions
- * destinations
-
-Implementing a destination/rewrite rule/etc. using the C programming language can be 
-painful and slow, especially for those who cannot code in C.
-
-The goal of this project is to make it possible to implement elements of the message processing pipeline in other languages than C.
-
-### Project: syslog-ng for Python
-**Brief description**
-
-syslog-ng has a message processing pipeline built up from : 
- * sources
- * parsers
- * filters
- * rewrite rules
- * template functions
- * destinations
-
-Implementing a destination/rewrite rule/etc. using the C programming language 
-can be painful and slow, especially for those who cannot code in C.
-
-Supporting Python is extremely useful: it is one of the most widespread script languages. The goal of this project is to make it possible to implement elements of the message processing pipeline in Python. Implementing some examples will be required (these examples can be reimplementations of existing features).
-
-
-**Proposed by**: [Laszlo Budai][gh:lbudai]
-
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Juhasz Viktor][gh:jviktor])
-
-**Difficulty**: Medium
-
-**Deliverables of the project**:
- * Python connectors for syslog-ng filters, rewrite rules, parsers, template functions, sources
- * Simple examples on using each connector.
-
-**Desirable skills**:
- * Familiarity with syslog-ng on at least a strong user level
- * Familiarity with the Python language
- * Familiarity with the C language
- * Familiarity with the topic of Python and C integration
-
-**What the student will learn**:
- * How a message processing pipeline is built up.
- * How to export internal interfaces to other programming languages.
- * How to build a multi-language project
 
 Helping troubleshooting
 -------------------
