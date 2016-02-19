@@ -91,6 +91,46 @@ To submit a proposal, please create a new Wiki page for it, as described [here][
 Ideas
 =====
 
+Releasing
+---------
+### Project: Automated release generation for syslog-ng
+**Brief description**
+
+It would be nice if we could release syslog-ng in a fully automated way.
+
+My idea is to create a Python script which then do the work:
+ * prepare new release on the Release branch
+   * increase version number
+   * generate changelog (collect contributors, closed issues, commit messages, etc...)
+ * create syslog-ng dist tarball
+ * tag syslog-ng release in GitHub
+ * prepare a release draft in GitHub
+   * attach changelog
+   * attach dist tarball to the release draft
+ * upload dist tarball to my OBS[https://build.opensuse.org/project/show/home:laszlo_budai:syslog-ng] project
+ * test the packages
+ * when OBS succesfully finished, publish the release (and also send a mail to the mail list)
+ 
+**Proposed by**: [Laszlo Budai][gh:lbudai]
+
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: []??? )
+
+**Difficulty**: Easy/Medium (changelog generation could be an issue :-) )
+
+**Deliverables of the project**:
+ * A tool that can help us to release syslog-ng more often.
+
+**Desirable skills**:
+ * Familiarity with syslog-ng on at least a user level
+ * Familiarity with github
+ * Python
+
+**What the student will learn**:
+ * How to release an open source project with open source tools.
+ * GitHub API.
+ * Basics of Debian packaging.
+
+
 Monitoring
 ----------
 ### Project: WebSocket for syslog-ng
