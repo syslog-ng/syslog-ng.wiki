@@ -136,7 +136,7 @@ syslog-ng has a powerful configuration language. Powerful for administrators and
 
 The goal of this project is to provide a web based application for creating syslog-ng configuration files using drag&drop technique. The application should be written using an arbitrary web framework with javascript. Data model is provided.
 
-**Proposed by**: [Fried Zoltan]
+**Proposed by**: [Juhasz Viktor][gh:jviktor]
 
 **Mentor**: [Juhasz Viktor][gh:jviktor]
 
