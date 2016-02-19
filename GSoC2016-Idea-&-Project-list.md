@@ -9,7 +9,7 @@ Table of contents
 
 2. [Ideas](#ideas)
   1. [Releasing](#releasing)
-     1. [Project: Automated release generation for syslog-ng](#automated-release-generation-for-syslog-ng)
+     1. [Project: Automated release generation for syslog-ng](#project-automated-release-generation-for-syslog-ng)
 
   2. [Monitoring](#monitoring)
      1. [Project: Websocket for syslog-ng](#project-websocket-for-syslog-ng)
@@ -100,6 +100,7 @@ Ideas
 Releasing
 ---------
 ### Project: Automated release generation for syslog-ng
+
 **Brief description**
 
 It would be nice if we could release syslog-ng in a fully automated way.
