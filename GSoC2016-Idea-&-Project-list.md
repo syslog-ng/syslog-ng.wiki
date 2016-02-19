@@ -269,3 +269,40 @@ This could be a first step for horizontal scaling of syslog-ng.
  - Kafka technic (especially the consumer side)
  - Programming with Java (or C) 
  - TDD
+
+Core features
+-------------
+### Project: Extend syslog-ng Java language binding with late acknowledgement mechanism
+
+**Brief description**
+
+Late ACK is needed by Java destinations that supports asynchronous/bulk message sending.
+Currently when a message is delivered to a Java destination which forwards messages in 
+asynchronous way, it as acknowledged immediately and the LogMessage at C side will be destroyed.
+When the async/bulk message sending finished at Java side, we cannot send and ACK/nACK
+to C side.
+
+Tasks:
+ * extend Java language binding with ACK 
+ * connect Java LogMessages to C LogMessages (keep the reference)
+ * use ACK mechanism in existing Java destinations
+ 
+**Proposed by**: [Laszlo Budai][gh:lbudai]
+
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: []??? )
+
+**Difficulty**: Easy/Medium (understanding ACK mechanism is not an easy task)
+
+**Deliverables of the project**:
+ * Improving reliable message sending to Java destinations.
+ * Support reliable message sending when using Kafka in asynchronous mode
+ * Support reliable message sending when using ElasticSearch in bulk mode
+
+**Desirable skills**:
+ * Familiarity with syslog-ng
+ * Familiarity with C and Java (JNI)
+
+**What the student will learn**:
+ * syslog-ng acknowledgment mechanism
+ * how to develop a multi-language project
+ * how to implement Java extensions to C code
