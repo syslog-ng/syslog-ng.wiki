@@ -8,18 +8,23 @@ Table of contents
   3. [Submitting a proposal](#submitting-a-proposal)
 
 2. [Ideas](#ideas)
-  1. [Monitoring](#monitoring)
+  1. [Releasing](#releasing)
+     1. [Project: Automated release generation for syslog-ng](#automated-release-generation-for-syslog-ng)
+
+  2. [Monitoring](#monitoring)
      1. [Project: Websocket for syslog-ng](#project-websocket-for-syslog-ng)
 
-  2. [Configuration](#configuration)
+  3. [Configuration](#configuration)
      1. [Project: syslog-ng configuration editor web based](#project-syslog-ng-configuration-editor-web-based)
     
-  3. [New tool](#new-tool)
+  4. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  4. [New soures](#new-source)
+  5. [New soures](#new-source)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
      2. [Project: Kafka source](#project-kafka-source)
+
+  6. [Core features](#core features)
 
 [gh:jviktor]: https://github.com/juhaszviktor
 [gh:pzolee]: https://github.com/pzoleex
