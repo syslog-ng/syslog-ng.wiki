@@ -226,7 +226,8 @@ New source
 -------------------
 ### Project: Wildcard file source
 **Brief description**
-* syslog-ng has file source. This source make the syslog-ng to be able to read messages from a file. But if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably don't know the whole list of files. The goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given filename pattern (e.g.: directory is: /var/log/ pattern is: *.log)
+
+syslog-ng has file source. This source make the syslog-ng to be able to read messages from a file. But if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably don't know the whole list of files. The goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given filename pattern (e.g.: directory is: /var/log/ pattern is: *.log)
 
 **Proposed by**: [Juhasz Viktor][gh:jviktor]
 
@@ -249,11 +250,12 @@ New source
 
 ### Kafka source
 **Brief Description**
-* Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from kafka.
+
+Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from kafka.
 Reading messages from kafka makes possible to use the kafka as the queue between syslog-ng instances.
 This could be a first step for horizontal scaling of syslog-ng. 
 
-**Propesed by  [Juhasz Viktor][gh:jviktor]
+**Propesed by**  [Juhasz Viktor][gh:jviktor]
 
 **Mentor**: [Juhasz Viktor][gh:jviktor]
 
