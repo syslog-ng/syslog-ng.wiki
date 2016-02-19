@@ -13,14 +13,11 @@ Table of contents
 
   2. [Configuration](#configuration)
      1. [Project: syslog-ng configuration editor web based](#project-syslog-ng-configuration-editor-web-based)
-     
-  3. [Helping troubleshooting](#helping-troubleshooting)
-     1. [Project: Log Message flow visualization](#project-log-message-flow-visualization)
-
-  4. [New tool](#new-tool)
+    
+  3. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  5. [New soure](#new-source)
+  4. [New soure](#new-source)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
 
 [gh:jviktor]: https://github.com/juhaszviktor
@@ -153,43 +150,6 @@ The goal of this project is to provide a web based application for creating sysl
 
 **What the student will learn**:
  * How to create complex but user friendly web application
-
-Helping troubleshooting
--------------------
-### Project: Log Message flow visualization
-
-**Brief description**
-
-* syslog-ng has a message-processing pipeline: sources, filters, destinations, etc... . What we do not have is a tool that shows what happens under the hood.
-
-* When a pipeline-element receives a message, it could log its state in a well-defined format. Those logs could be delivered to a standalone GUI application which then parses them and displays the whole pipeline: shows where the message is, shows queues, ACKs, etc...
-
-* The goal of this project is to create a standalone tool which can help to understand what happens (and when) with a message inside syslog-ng (it can be very useful for educational and/or debugging purposes).
-
-
-**Proposed by**: [Laszlo Budai][gh:lbudai]
-
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor [Nagy Gergo][gh:ngergo])
-
-**Difficulty**: Medium
-
-**Deliverables of the project**:
- * New syslog-ng feature which can log the state of the message in the processing pipeline.
- * Common message format which can describe the internal state of syslog-ng.
- * An external tool that can visualize the internal state of syslog-ng
-   by parsing that common format (online and offline).
-
-**Desirable skills**:
- * Familiarity with how syslog-ng handles the messages 
-   (knowing what are the main elements of the processing pipeline is enough)
- * Familiarity with the C language
- * Experience in UI design (preferred GUI toolkit is Qt, but this is 
-   not mandatory)
-
-**What the student will learn**:
- * How a log message is delivered to its destination within syslog-ng
- * What are the main elements when processing log messages
- * How to describe and visualize the internal state of an application
  
 New tool
 -------------------
