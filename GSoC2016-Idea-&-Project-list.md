@@ -20,9 +20,10 @@ Table of contents
   4. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  5. [New soures](#new-source)
+  5. [New sources and destinations](#new-source-destination)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
      2. [Project: Kafka source](#project-kafka-source)
+     3. [Project: Implement JDBC or ODBC source and destination drivers for syslog-ng](#implement-jdbc-or-odbc-source-and-destination-drivers-for-syslog-ng)
 
   6. [Core features](#core features)
      1. [Project: Extend syslog-ng Java language binding with late acknowledgement mechanism](#project-extend-syslog-ng-java-language-binding-with-late-acknowledgement-mechanism)
@@ -229,8 +230,8 @@ This is an offline syslog-ng:
  * How to implement a source in syslog-ng (stdin source)
  * How to create a command line tool from an application designed for being a server app.
 
-New source
--------------------
+New sources and destinations
+----------------------------
 ### Project: Wildcard file source
 **Brief description**
 
@@ -276,6 +277,48 @@ This could be a first step for horizontal scaling of syslog-ng.
  - Kafka technic (especially the consumer side)
  - Programming with Java (or C) 
  - TDD
+
+### Project: Implement JDBC or ODBC source and destination drivers for syslog-ng
+
+**Brief description**
+
+The goal is to connect to database servers that are directly not supported by syslog-ng.
+Not only the traditional SQL databases have JDBC or ODBC drivers, some of the 
+BigData players also have.
+
+As we have a Java language binding, it is possible to support JDBC drivers.
+ODBC could be a better solution from performance/resource point of view.
+Part of the task is to provide a detailed performance measurement.
+
+Tasks:
+ * implement JDBC or ODBC destination driver
+ * implement JDBC or ODBC source driver
+ * performance measurement that help you tho choose between JDBC and ODBC
+ * performance measurement on the final result (ODBC/JDBC vs. libdbi)
+
+ Please note, that if you choose JDBC for source, then choosing ODBC for destination
+ is not an option :-)
+  
+**Proposed by**: [Laszlo Budai][gh:lbudai]
+
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: []??? )
+
+**Difficulty**: Medium
+
+**Deliverables of the project**:
+ * support a wider range of databases
+ 
+
+**Desirable skills**:
+ * Familiarity with syslog-ng
+ * Familiarity with C and Java
+ * Familiarity with ODBC and JDBC
+
+**What the student will learn**:
+ * how to implement a syslog-ng source
+ * how to implement a syslog-ng destination
+ * how to use SQL source and destinations in syslog-ng
+
 
 Core features
 -------------
