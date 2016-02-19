@@ -25,6 +25,7 @@ Table of contents
      2. [Project: Kafka source](#project-kafka-source)
 
   6. [Core features](#core features)
+     1. [Project: Extend syslog-ng Java language binding with late acknowledgement mechanism](#project-extend-syslog-ng-java-language-binding-with-late-acknowledgement-mechanism)
 
 [gh:jviktor]: https://github.com/juhaszviktor
 [gh:pzolee]: https://github.com/pzoleex
