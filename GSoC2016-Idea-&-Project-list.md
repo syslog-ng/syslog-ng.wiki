@@ -231,7 +231,7 @@ New source
 
 **Mentor**: [Juhasz Viktor][gh:jviktor] (co-mentor: [Laszlo Budai][gh:lbudai])
 
-**Difficulty**: Medium
+**Difficulty**: Hard
 
 **Deliverables of the project**:
  * New kind of file source logging from many files
