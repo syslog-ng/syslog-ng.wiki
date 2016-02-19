@@ -17,8 +17,9 @@ Table of contents
   3. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
 
-  4. [New soure](#new-source)
+  4. [New soures](#new-source)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
+     2. [Project: Kafka source](#project-kafka-source)
 
 [gh:jviktor]: https://github.com/juhaszviktor
 [gh:pzolee]: https://github.com/pzoleex
@@ -244,3 +245,25 @@ New source
 **What the student will learn**:
  * How to implement a source in syslog-ng (file source)
  *  Simple, but efficient multi-threaded programming in C
+
+
+### Kafka source
+**Brief Description**
+* Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from kafka.
+Reading messages from kafka makes possible to use the kafka as the queue between syslog-ng instances.
+This could be a first step for horizontal scaling of syslog-ng. 
+
+**Propesed by  [Juhasz Viktor][gh:jviktor]
+
+**Mentor**: [Juhasz Viktor][gh:jviktor]
+
+**Difficulty**: Medium
+
+**Deliverables of the project:**
+ - syslog-ng instances can read messages from kafka without duplicating them.
+ - flexibly configuration
+
+**Desirable skills:**
+ - Kafka technic (especially the consumer side)
+ - Programming with Java (or C) 
+ - TDD
