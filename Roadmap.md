@@ -1,5 +1,5 @@
 This page is a very draft roadmap for syslog-ng.
-It lists the currently planned versions and planned content.
+It lists the currently planned versions and links to the planned content.
 
 [Get the list of currently planned releases](https://github.com/balabit/syslog-ng/milestones)
 
