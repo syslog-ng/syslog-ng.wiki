@@ -339,7 +339,7 @@ Tasks:
  
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: []??? )
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Viktor Juhasz][gh:jviktor] )
 
 **Difficulty**: Easy/Medium (understanding ACK mechanism is not an easy task)
 
