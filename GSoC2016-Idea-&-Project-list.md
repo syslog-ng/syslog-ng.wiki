@@ -28,12 +28,16 @@ Table of contents
   6. [Core features](#core-features)
      1. [Project: Extend syslog-ng Java language binding with late acknowledgement mechanism](#project-extend-syslog-ng-java-language-binding-with-late-acknowledgement-mechanism)
 
+  7. [Library ecosystem](#library-ecosystem)
+     1. [Project: Implement a template library for syslog-ng's correlation library](#project-implement-a-template-library-for-syslog-ngs-correlation-library)
+
 [gh:jviktor]: https://github.com/juhaszviktor
 [gh:pzolee]: https://github.com/pzoleex
 [gh:lmesz]: https://github.com/lmesz
 [gh:lbudai]: https://github.com/lbudai
 [gh:bazsi]: https://github.com/bazsi
 [gh:dnsjts]: https://github.com/dnsjts
+[gh:ihrwein]: https://github.com/ihrwein
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
 [sng-irc]: irc://chat.freenode.net/#syslog-ng
 
@@ -356,3 +360,43 @@ Tasks:
  * syslog-ng acknowledgment mechanism
  * how to develop a multi-language project
  * how to implement Java extensions to C code
+
+Library ecosystem
+-------------
+### Project: Implement a template library for syslog-ng's correlation library
+
+**Brief description**
+
+Syslog-ng has an [external library](https://github.com/ihrwein/correlation) for log message correlation. Basically, log messages can be grouped and operations can be executed on the grouped messages. These operations can generate artificial messages, which can contain information
+about the whole group (e.g. the number of messages, the value of the "HOST" key in the last message, etc.).
+
+The artificial messages are built with the Handlebars templating library.
+Although it served well for the initial purposes, its syntax is alien to system administrators
+and we do not have any consolidations function implemented (e.g `avg`, `min`, `max`).
+
+The aim of this project is to implement a template library and integrate it into the correlation
+library.
+
+Tasks:
+ * implement template library
+ * implement consolidation functions
+ * integration into the correlation library
+
+**Proposed by**: [Tibor Benke]][gh:ihrwein]
+
+**Mentor**: [Tibor Benke][gh:ihrwein] (co-mentor: []??? )
+
+**Difficulty**: Medium
+
+**Deliverables of the project**:
+ * Improving data enrichment capabilities of syslog-ng's correlation library
+ * Improving the template syntax of syslog-ng's correlation library
+ * Improving the performance of alert generation in syslog-ng's correlation library
+
+**Desirable skills**:
+ * Familiarity with grammars
+ * Familiarity with Rust
+
+**What the student will learn**:
+ * development in Rust
+ * how to write memory safe code
