@@ -283,29 +283,25 @@ This could be a first step for horizontal scaling of syslog-ng.
  - TDD
 
 
-### Project: Implement JDBC or ODBC source and destination drivers
+### Project: Implement JDBC source and destination drivers
 **Brief description**
 
 The goal is to connect to database servers that are directly not supported by syslog-ng.
-Not only the traditional SQL databases have JDBC or ODBC drivers, some of the 
+Not only the traditional SQL databases have JDBC drivers, some of the 
 BigData players also have.
 
 As we have a Java language binding, it is possible to support JDBC drivers.
-ODBC could be a better solution from performance/resource point of view.
 Part of the task is to provide a detailed performance measurement.
 
 Tasks:
- * implement JDBC or ODBC destination driver
- * implement JDBC or ODBC source driver
- * performance measurement that help you tho choose between JDBC and ODBC
- * performance measurement on the final result (ODBC/JDBC vs. libdbi)
-
- Please note, that if you choose JDBC for source, then choosing ODBC for destination
- is not an option :-)
+ * implement JDBC destination driver
+ * implement JDBC source driver
+ * performance measurement
+ * performance measurement on the final result (JDBC vs. libdbi)
   
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: []??? )
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Viktor Juhasz][gh:jviktor] )
 
 **Difficulty**: Medium
 
@@ -316,7 +312,44 @@ Tasks:
 **Desirable skills**:
  * Familiarity with syslog-ng
  * Familiarity with C and Java
- * Familiarity with ODBC and JDBC
+ * Familiarity with JDBC
+
+**What the student will learn**:
+ * how to implement a syslog-ng source
+ * how to implement a syslog-ng destination
+ * how to use SQL source and destinations in syslog-ng
+
+
+### Project: Implement ODBC source and destination drivers
+**Brief description**
+
+The goal is to connect to database servers that are directly not supported by syslog-ng.
+Not only the traditional SQL databases have ODBC drivers, some of the 
+BigData players also have.
+
+As we have a existing libdbi based sql destination, it could be a good starting point
+Part of the task is to provide a detailed performance measurement.
+
+Tasks:
+ * implement ODBC destination driver
+ * implement ODBC source driver
+ * performance measurement
+ * performance measurement on the final result (ODBC vs. libdbi)
+  
+**Proposed by**: [Laszlo Budai][gh:lbudai]
+
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Viktor Juhasz][gh:jviktor] )
+
+**Difficulty**: Medium
+
+**Deliverables of the project**:
+ * support a wider range of databases
+ 
+
+**Desirable skills**:
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Familiarity with ODBC
 
 **What the student will learn**:
  * how to implement a syslog-ng source
