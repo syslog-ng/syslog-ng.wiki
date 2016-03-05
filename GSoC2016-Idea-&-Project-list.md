@@ -23,7 +23,8 @@ Table of contents
   5. [New sources and destinations](#new-sources-and-destinations)
      1. [Project: Wildcard file source](#project-wildcard-file-source)
      2. [Project: Kafka source](#project-kafka-source)
-     3. [Project: Implement JDBC or ODBC source and destination drivers](#project-implement-jdbc-or-odbc-source-and-destination-drivers)
+     3. [Project: Implement JDBC source and destination drivers](#project-implement-jdbc-source-and-destination-drivers)
+     4. [Project: Implement ODBC source and destination drivers](#project-implement-odbc-source-and-destination-drivers)
 
   6. [Core features](#core-features)
      1. [Project: Extend syslog-ng Java language binding with late acknowledgement mechanism](#project-extend-syslog-ng-java-language-binding-with-late-acknowledgement-mechanism)
