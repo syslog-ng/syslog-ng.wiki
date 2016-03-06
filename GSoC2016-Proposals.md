@@ -11,3 +11,5 @@ And as a final step, when the proposal wiki page is created, add it to this page
 
 Submitted proposals
 -------------------
+
+[GSoC2016 Proposal: syslog-ng configuration editor web based using ASP.NET MVC (srajat)](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposal:-syslog-ng-configuration-editor-web-based-using-ASP.NET-MVC-(srajat))
