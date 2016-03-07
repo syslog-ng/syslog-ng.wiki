@@ -11,7 +11,7 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 - Develop a web app in MVC framework using ASP.NET with coding in C#.
 - The development part will be done in Visual Studio 2015 IDE using .NET Framework 4.6.
 - The setup is controlled by a yaml file. Yaml library is very well supported in C# and has close integration with .NET framework 3.5 and above. (See parser for yaml in C# here <http://www.codeproject.com/Articles/28720/YAML-Parser-in-C>)
-
+- An example of ASP.NET drag and drop in ASP.NET is [here](http://demos.telerik.com/aspnet-ajax/listview/examples/itemdragdrop/defaultcs.aspx).
 - Data model will be given hence it will fit in easily into MVC framework.
 
 ## Timeline
