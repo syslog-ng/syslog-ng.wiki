@@ -23,7 +23,7 @@ Contents
 * [OSE Maintenance Workflow][ose:maintenance_workflow]
 * [Statistics][statistics]
 
- [gsoc:2016:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Idea-&-Project-list
+ [gsoc:2016:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Idea-&-Project-list
  [gsoc:2015:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Idea-&-Project-list
  [gsoc:2015:proposals]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposals
  [gsoc:2014:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Idea-&-Project-list
