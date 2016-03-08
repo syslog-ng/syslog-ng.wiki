@@ -397,7 +397,7 @@ Tasks:
 
 Library ecosystem
 -------------
-### Project: Implement a template library for syslog-ng's correlation library
+### Project: Implement Python support in syslog-ng's correlation library
 
 **Brief description**
 
@@ -406,15 +406,18 @@ about the whole group (e.g. the number of messages, the value of the "HOST" key 
 
 The artificial messages are built with the Handlebars templating library.
 Although it served well for the initial purposes, its syntax is alien to system administrators
-and we do not have any consolidations function implemented (e.g `avg`, `min`, `max`).
+and we do not have any consolidation function implemented (e.g `avg`, `min`, `max`).
 
-The aim of this project is to implement a template library and integrate it into the correlation
+The aim of this project is to use the Python language as a template library and integrate it into the correlation
 library.
 
 Tasks:
- * implement template library
- * implement consolidation functions
+ * implement Python bindings for the relevant types (e.g. `LogMessage`)
+ * implement the consolidation functions
  * integration into the correlation library
+
+Bonus: support SQL like syntax where the performance critical functions are written in
+Rust, e.g.: `select(max("foo"), where=streq("bar", "beer"))`
 
 **Proposed by**: [Tibor Benke][gh:ihrwein]
 
@@ -425,12 +428,12 @@ Tasks:
 **Deliverables of the project**:
  * Improving data enrichment capabilities of syslog-ng's correlation library
  * Improving the template syntax of syslog-ng's correlation library
- * Improving the performance of alert generation in syslog-ng's correlation library
+ * Improving the flexibility of syslog-ng's correlation library
 
 **Desirable skills**:
- * Familiarity with grammars
- * Familiarity with Rust
+ * Familiarity with Rust and Python
 
 **What the student will learn**:
- * development in Rust
- * how to write memory safe code
+ * Development in Rust
+ * Using Python from other languages through FFI
+ * How to write memory safe code
