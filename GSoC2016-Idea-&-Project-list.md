@@ -30,7 +30,7 @@ Table of contents
      1. [Project: Extend syslog-ng Java language binding with late acknowledgement mechanism](#project-extend-syslog-ng-java-language-binding-with-late-acknowledgement-mechanism)
 
   7. [Library ecosystem](#library-ecosystem)
-     1. [Project: Implement a template library for syslog-ng's correlation library](#project-implement-a-template-library-for-syslog-ngs-correlation-library)
+     1. [Project: Implement Python support in syslog-ng's correlation library](#project-implement-python-support-in-syslog-ngs-correlation-library)
 
 [gh:jviktor]: https://github.com/juhaszviktor
 [gh:pzolee]: https://github.com/pzoleex
