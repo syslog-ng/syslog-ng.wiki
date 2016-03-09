@@ -13,7 +13,8 @@ Contents
 --------
 * [Google Summer of Code 2016][gsoc:2016]
   - [Idea page][gsoc:2016:ideas]
-  - [Proposals][gsoc:2016:proposals]
+  - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Student-Guideline)
+  - [Proposals](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposals)
 * [Syslog-ng Universe - QPA 2015][universe:qpa-2015]
 * [Google Summer of Code 2015][gsoc:2015]
   - [Idea page][gsoc:2015:ideas]
