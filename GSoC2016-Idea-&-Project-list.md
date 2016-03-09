@@ -42,7 +42,7 @@ Table of contents
 [gh:ihrwein]: https://github.com/ihrwein
 [gh:MrAnno]: https://github.com/MrAnno
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
-[sng-irc]: irc://chat.freenode.net/#syslog-ng
+[sng-gitter]: https://gitter.im/balabit/syslog-ng
 
 ------------------------------------------------------------------------
 
@@ -63,7 +63,7 @@ be a mentor for the project, if selected.
  
 In case no specific contact is given for a particular idea,
 questions can be asked on the [mailing list][sng-ose-list] or on
-[IRC][sng-irc].
+[Gitter][sng-gitter].
 
 Hosting, license and other bits of information
 ----------------------------------------------
@@ -79,7 +79,7 @@ Consult the mentor of the idea for details.
  [lgpl]: http://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
 
 We also prefer to do development in the open, with communication
-happening on the [mailing list][sng-ose-list] or on [IRC][sng-irc],
+happening on the [mailing list][sng-ose-list] or on [Gitter][sng-gitter],
 and code hosted on GitHub, where the [main repository][sng:repo] is.
 Depending on the proposal, students will be asked to fork either 
 [syslog-ng][sng:repo] itself, or the [syslog-ng Incubator][sng:repo:incubator].
