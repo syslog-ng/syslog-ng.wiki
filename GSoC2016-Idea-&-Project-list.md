@@ -39,6 +39,7 @@ Table of contents
 [gh:bazsi]: https://github.com/bazsi
 [gh:dnsjts]: https://github.com/dnsjts
 [gh:ihrwein]: https://github.com/ihrwein
+[gh:MrAnno]: https://github.com/MrAnno
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
 [sng-irc]: irc://chat.freenode.net/#syslog-ng
 
