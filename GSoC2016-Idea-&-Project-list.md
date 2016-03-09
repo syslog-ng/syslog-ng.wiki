@@ -113,7 +113,7 @@ Releasing
 
 It would be nice if we could release syslog-ng in a fully automated way.
 
-My idea is to create a Python script which then do the work:
+My idea is to create a Python project which then do the work:
  * prepare new release on the Release branch
    * increase version number
    * generate changelog (collect contributors, closed issues, commit messages, etc...)
