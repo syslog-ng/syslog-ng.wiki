@@ -222,7 +222,7 @@ This is an offline syslog-ng:
 
 **Proposed by**: [Balazs Scheidler][gh:bazsi]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Balazs Scheidler][gh:bazsi] )
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Viktor Juhasz][gh:jviktor] )
 
 **Difficulty**: Medium
 
