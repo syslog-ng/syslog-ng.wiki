@@ -233,6 +233,7 @@ This is an offline syslog-ng:
 
 **Deliverables of the project**:
  * Extending syslog-ng functionality to the command line world 
+ * Make it possible to use [AFL](http://lcamtuf.coredump.cx/afl/) with syslog-ng.
 
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a strong user level
