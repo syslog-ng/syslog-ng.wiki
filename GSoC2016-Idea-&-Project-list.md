@@ -125,7 +125,8 @@ My idea is to create a Python project which then do the work:
  * upload dist tarball to my [OBS project](https://build.opensuse.org/project/show/home:laszlo_budai:syslog-ng)
  * test the packages
  * when OBS succesfully finished, publish the release (and also send a mail to the mail list)
- * generate standalone deb packages
+ * generate standalone Debian packages
+ * nice to have: support RPM packages
 
 Please, keep in mind that this is not a simple Python script: it should follow SOLID principles, you should create classes (eg.: Release class, etc...). If you have the time, you can also implement a web interface on top of the Python code (by using Django, for example, but other).
 
