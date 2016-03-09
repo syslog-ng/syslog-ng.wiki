@@ -270,7 +270,7 @@ syslog-ng has file source. This source make the syslog-ng to be able to read mes
  * Simple, but efficient multi-threaded programming in C
 
 
-### Project: Kafka source
+### Project: Kafka source in Java
 **Brief Description**
 
 Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from Kafka.
@@ -292,6 +292,28 @@ This could be a first step for horizontal scaling of syslog-ng.
  - Programming with Java (or C) 
  - TDD
 
+### Project: Kafka source using librdkafka
+**Brief Description**
+
+Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from Kafka.
+Reading messages from Kafka makes possible to use the Kafka as the queue between syslog-ng instances.
+This could be a first step for horizontal scaling of syslog-ng. 
+
+**Propesed by**  [Viktor Juhasz][gh:jviktor]
+
+**Mentor**: [Viktor Juhasz][gh:jviktor]
+
+**Difficulty**: Medium
+
+**Deliverables of the project:**
+ - syslog-ng instances can read messages from Kafka without duplicating them.
+ - flexibly configuration
+
+**Desirable skills:**
+ - Kafka Technic (especially the consumer side)
+ - Programming with C
+ - librdkafka knowledge 
+ - TDD
 
 ### Project: Implement JDBC source and destination drivers
 **Brief description**
