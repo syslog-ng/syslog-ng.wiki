@@ -97,7 +97,7 @@ See the existing ideas below!
 Submitting a proposal
 ---------------------
 
-To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2016:proposal], and don't forget to record it on summerofcode with google page, with a link back to the created wiki page.
+To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2016:proposal], and don't forget to record it on [summerofcode with google page](https://summerofcode.withgoogle.com), with a link back to the created wiki page.
 
  [wiki:gsoc2016:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposals
 
