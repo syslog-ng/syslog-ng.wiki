@@ -96,7 +96,7 @@ See the existing ideas below!
 Submitting a proposal
 ---------------------
 
-To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2016:proposal], and don't forget to record it on Melange too, with a link back to the created wiki page.
+To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2016:proposal], and don't forget to record it on summerofcode with google page, with a link back to the created wiki page.
 
  [wiki:gsoc2016:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposals
 
@@ -127,9 +127,9 @@ My idea is to create a Python script which then do the work:
  
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: []??? )
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [] )
 
-**Difficulty**: Easy/Medium (changelog generation could be an issue :-) )
+**Difficulty**: Medium (changelog generation could be an issue :-) )
 
 **Deliverables of the project**:
  * A tool that can help us to release syslog-ng more often.
@@ -137,12 +137,14 @@ My idea is to create a Python script which then do the work:
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a user level
  * Familiarity with github
+ * Familiarity with debian packaging
  * Python
 
 **What the student will learn**:
  * How to release an open source project with open source tools.
  * GitHub API.
  * Basics of Debian packaging.
+ * OBS (open build system) knowledge
 
 
 Monitoring
@@ -185,11 +187,11 @@ Configuration
 
 syslog-ng has a powerful configuration language. Powerful for administrators and sometimes difficult for users who are not familiar with it, and have not read the documentation in detail.
 
-The goal of this project is to provide a web based application for creating syslog-ng configuration files using drag&drop technique. The application should be written using an arbitrary web framework with javascript. Data model is provided.
+The goal of this project is to provide a web based application for creating syslog-ng configuration files using drag&drop technique. The application should be written using an arbitrary web framework with javascript. Data model will be provided.
 
-**Proposed by**: [Juhasz Viktor][gh:jviktor]
+**Proposed by**: [Viktor Juhasz][gh:jviktor]
 
-**Mentor**: [Juhasz Viktor][gh:jviktor]
+**Mentor**: [Viktor Juhasz][gh:jviktor]
 
 **Difficulty**: Medium
 
@@ -242,9 +244,9 @@ New sources and destinations
 
 syslog-ng has file source. This source make the syslog-ng to be able to read messages from a file. But if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably don't know the whole list of files. The goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given filename pattern (e.g.: directory is: /var/log/ pattern is: *.log)
 
-**Proposed by**: [Juhasz Viktor][gh:jviktor]
+**Proposed by**: [Viktor Juhasz][gh:jviktor]
 
-**Mentor**: [Juhasz Viktor][gh:jviktor] (co-mentor: [Laszlo Budai][gh:lbudai])
+**Mentor**: [Viktor Juhasz][gh:jviktor] (co-mentor: [Laszlo Budai][gh:lbudai])
 
 **Difficulty**: Hard
 
@@ -257,29 +259,29 @@ syslog-ng has file source. This source make the syslog-ng to be able to read mes
  * Familiarity with some of file event handling methods (at least on Linux)
 
 **What the student will learn**:
- * How to implement a source in syslog-ng (file source)
- *  Simple, but efficient multi-threaded programming in C
+ * How to implement a source driver in syslog-ng (file source)
+ * Simple, but efficient multi-threaded programming in C
 
 
 ### Project: Kafka source
 **Brief Description**
 
-Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from kafka.
-Reading messages from kafka makes possible to use the kafka as the queue between syslog-ng instances.
+Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from Kafka.
+Reading messages from Kafka makes possible to use the Kafka as the queue between syslog-ng instances.
 This could be a first step for horizontal scaling of syslog-ng. 
 
-**Propesed by**  [Juhasz Viktor][gh:jviktor]
+**Propesed by**  [Viktor Juhasz][gh:jviktor]
 
-**Mentor**: [Juhasz Viktor][gh:jviktor]
+**Mentor**: [Viktor Juhasz][gh:jviktor]
 
 **Difficulty**: Medium
 
 **Deliverables of the project:**
- - syslog-ng instances can read messages from kafka without duplicating them.
+ - syslog-ng instances can read messages from Kafka without duplicating them.
  - flexibly configuration
 
 **Desirable skills:**
- - Kafka technic (especially the consumer side)
+ - Kafka Technic (especially the consumer side)
  - Programming with Java (or C) 
  - TDD
 
@@ -379,7 +381,7 @@ Tasks:
 
 **Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Viktor Juhasz][gh:jviktor] )
 
-**Difficulty**: Easy/Medium (understanding ACK mechanism is not an easy task)
+**Difficulty**: Medium (understanding ACK mechanism is not an easy task)
 
 **Deliverables of the project**:
  * Improving reliable message sending to Java destinations.
@@ -421,7 +423,7 @@ Rust, e.g.: `select(max("foo"), where=streq("bar", "beer"))`
 
 **Proposed by**: [Tibor Benke][gh:ihrwein]
 
-**Mentor**: [Tibor Benke][gh:ihrwein] (co-mentor: []??? )
+**Mentor**: [Tibor Benke][gh:ihrwein] (co-mentor: [Viktor Juhasz][gh:jviktor] )
 
 **Difficulty**: Medium
 
