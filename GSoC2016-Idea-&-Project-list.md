@@ -126,6 +126,8 @@ My idea is to create a Python script which then do the work:
  * test the packages
  * when OBS succesfully finished, publish the release (and also send a mail to the mail list)
  
+Please, keep in mind that this is not a simple Python script: it should follow SOLID principles, you should create classes (eg.: Release class, etc...). If you have the time, you can also implement a web interface on top of the Python code (by using Django, for example, but other).
+
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
 **Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Laszlo Várady][gh:MrAnno])
