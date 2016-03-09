@@ -127,7 +127,7 @@ My idea is to create a Python script which then do the work:
  
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
-**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [] )
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Laszlo Várady][gh:MrAnno])
 
 **Difficulty**: Medium (changelog generation could be an issue :-) )
 
