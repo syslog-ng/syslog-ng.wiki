@@ -129,7 +129,7 @@ My idea is to create a Python project that performs the following tasks:
  * generate standalone Debian packages
  * nice to have: support RPM packages
 
-Keep in mind that this is not a simple Python script: it should follow SOLID principles, you should create classes (for example: Release class, and so on). If you have the time, you can also implement a web interface on top of the Python code (by using Django, for example, but other).
+Keep in mind that this is not a simple Python script: it should follow SOLID principles, you should create classes (for example: Release class, and so on). If you have the time, you can also implement a web interface on top of the Python code (by using Django, for example).
 
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
@@ -219,7 +219,7 @@ New tool
 ### Project: syslog-ng as a command line tool
 **Brief description**
 
-There are situations when users need a tool that is able to transform log messages read from from stdin, write to stdout: no need to run as a daemon process, no need to collect messages (like several standard UNIX command-line tools).
+There are situations when users need a tool that is able to read log messages from stdin, transform them, and then write them to to stdout without having to run a daemon process or collect logs (like several standard UNIX command-line tools).
 
 This is an offline syslog-ng:
  * reads input from stdin (that is, stdin source)
@@ -249,7 +249,7 @@ New sources and destinations
 ### Project: Wildcard file source
 **Brief description**
 
-The syslog-ng application already has file source. This way, syslog-ng can collect messages from a plain-text file. However, if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably do not know the whole list of files. The goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given filename pattern (e.g.: directory is: /var/log/ pattern is: *.log)
+The syslog-ng application already has file source. This way, syslog-ng can collect messages from a plain-text file. However, if you want to read more than one file, you have to create a source for each file. This is not really comfortable and you probably do not know the all the file names either. The goal of this project is to create a new file source that is able to read from several files in a directory (and its sub-directories) matching the given filename pattern (for example: directory is: /var/log/ pattern is: *.log)
 
 **Proposed by**: [Viktor Juhasz][gh:jviktor]
 
@@ -258,7 +258,7 @@ The syslog-ng application already has file source. This way, syslog-ng can colle
 **Difficulty**: Hard
 
 **Deliverables of the project**:
- * New kind of file source logging from many files
+ * New type of file source logging from several files
 
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a strong user level
@@ -273,11 +273,11 @@ The syslog-ng application already has file source. This way, syslog-ng can colle
 ### Project: Kafka source in Java
 **Brief Description**
 
-Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from Kafka.
-Reading messages from Kafka makes possible to use the Kafka as the queue between syslog-ng instances.
-This could be a first step for horizontal scaling of syslog-ng. 
+The syslog-ng application can send messages into Kafka. However, it cannot read messages from Kafka. The goal of this project is to be able to read messages from Kafka.
+Reading messages from Kafka makes it possible to use Kafka as the queue between syslog-ng instances.
+This could be a first step for the horizontal scalability of syslog-ng. 
 
-**Propesed by**  [Viktor Juhasz][gh:jviktor]
+**Proposed by**  [Viktor Juhasz][gh:jviktor]
 
 **Mentor**: [Viktor Juhasz][gh:jviktor]
 
@@ -285,7 +285,7 @@ This could be a first step for horizontal scaling of syslog-ng.
 
 **Deliverables of the project:**
  - syslog-ng instances can read messages from Kafka without duplicating them.
- - flexibly configuration
+ - flexible configuration
 
 **Desirable skills:**
  - Kafka Technic (especially the consumer side)
@@ -295,11 +295,11 @@ This could be a first step for horizontal scaling of syslog-ng.
 ### Project: Kafka source using librdkafka
 **Brief Description**
 
-Syslog-ng can send messages into Kafka. But It can't read messages from Kafka. The goal of this project reading messages from Kafka.
-Reading messages from Kafka makes possible to use the Kafka as the queue between syslog-ng instances.
-This could be a first step for horizontal scaling of syslog-ng. 
+The syslog-ng application can send messages into Kafka. However, it cannot read messages from Kafka. The goal of this project is to be able to read messages from Kafka.
+Reading messages from Kafka makes it possible to use Kafka as the queue between syslog-ng instances.
+This could be a first step for the horizontal scalability of syslog-ng. 
 
-**Propesed by**  [Viktor Juhasz][gh:jviktor]
+**Proposed by**  [Viktor Juhasz][gh:jviktor]
 
 **Mentor**: [Viktor Juhasz][gh:jviktor]
 
@@ -307,7 +307,7 @@ This could be a first step for horizontal scaling of syslog-ng.
 
 **Deliverables of the project:**
  - syslog-ng instances can read messages from Kafka without duplicating them.
- - flexibly configuration
+ - flexible configuration
 
 **Desirable skills:**
  - Kafka Technic (especially the consumer side)
@@ -320,7 +320,7 @@ This could be a first step for horizontal scaling of syslog-ng.
 
 The goal is to connect to database servers that are directly not supported by syslog-ng.
 Not only the traditional SQL databases have JDBC drivers, some of the 
-BigData players also have.
+BigData players also have them.
 
 As we have a Java language binding, it is possible to support JDBC drivers.
 Part of the task is to provide a detailed performance measurement.
@@ -359,7 +359,7 @@ The goal is to connect to database servers that are directly not supported by sy
 Not only the traditional SQL databases have ODBC drivers, some of the 
 BigData players also have.
 
-As we have a existing libdbi based sql destination, it could be a good starting point
+As we have a existing libdbi-based SQL destination, it could be a good starting point
 Part of the task is to provide a detailed performance measurement.
 
 Tasks:
@@ -395,11 +395,11 @@ Core features
 
 **Brief description**
 
-Late ACK is needed by Java destinations that supports asynchronous/bulk message sending.
-Currently when a message is delivered to a Java destination which forwards messages in 
-asynchronous way, it as acknowledged immediately and the LogMessage at C side will be destroyed.
-When the async/bulk message sending finished at Java side, we cannot send and ACK/nACK
-to C side.
+Late acknowledgement (ACK) is needed by Java destinations that support asynchronous/bulk message sending.
+Currently when a message is delivered to a Java destination that forwards messages in 
+asynchronous way, it is acknowledged immediately and the LogMessage at C side will be destroyed.
+When the asynchronous/bulk message sending is finished at Java side, we cannot send and ACK/nACK
+to the C side.
 
 Tasks:
  * extend Java language binding with ACK 
@@ -432,23 +432,23 @@ Library ecosystem
 
 **Brief description**
 
-Syslog-ng has an [external library](https://github.com/ihrwein/correlation) for log message correlation. Basically, log messages can be grouped and operations can be executed on the grouped messages. These operations can generate artificial messages, which can contain information
-about the whole group (e.g. the number of messages, the value of the "HOST" key in the last message, etc.).
+The syslog-ng application has an [external library](https://github.com/ihrwein/correlation) for log message correlation. Basically, log messages can be grouped and operations can be executed on the grouped messages. These operations can generate artificial messages that can contain information
+about the whole group (for example the number of messages, the value of the "HOST" key in the last message, and so on).
 
 The artificial messages are built with the Handlebars templating library.
 Although it served well for the initial purposes, its syntax is alien to system administrators
-and we do not have any consolidation function implemented (e.g `avg`, `min`, `max`).
+and we do not have any consolidation function implemented (for example `avg`, `min`, `max`).
 
 The aim of this project is to use the Python language as a template library and integrate it into the correlation
 library.
 
 Tasks:
- * implement Python bindings for the relevant types (e.g. `LogMessage`)
+ * implement Python bindings for the relevant types (for example `LogMessage`)
  * implement the consolidation functions
  * integration into the correlation library
 
-Bonus: support SQL like syntax where the performance critical functions are written in
-Rust, e.g.: `select(max("foo"), where=streq("bar", "beer"))`
+Bonus: support SQL-like syntax where the performance-critical functions are written in
+Rust, for exaple: `select(max("foo"), where=streq("bar", "beer"))`
 
 **Proposed by**: [Tibor Benke][gh:ihrwein]
 
