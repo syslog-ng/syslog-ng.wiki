@@ -15,7 +15,7 @@ Table of contents
      1. [Project: Websocket for syslog-ng](#project-websocket-for-syslog-ng)
 
   3. [Configuration](#configuration)
-     1. [Project: syslog-ng configuration editor web based](#project-syslog-ng-configuration-editor-web-based)
+     1. [Project: Web-based syslog-ng configuration editor](#project-syslog-ng-configuration-editor-web-based)
     
   4. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
@@ -55,7 +55,7 @@ vague or incomplete. If you are a student and would like to apply
 to the Google Summer of Code, ask about any of these ideas either 
 on the [mailing list][sng-ose-list], or contact the person proposing it.
 
-Being accepted as a Google Summer of Code (GSoC) student isn't an easy task, 
+Being accepted as a Google Summer of Code (GSoC) student is not an easy task, 
 it is competitive. Research the desired topic in depth, and contact the mentor 
 and the community. If you have a new idea and would like to add it to the list, 
 talk to the community at large, and the developers too, to ensure that there will 
@@ -93,14 +93,14 @@ Adding a new idea
 Before adding a new idea, consult the community and the mentors (see above), 
 then follow the template set by other ideas: A title, a brief description, 
 expected results, skills required, difficulty, and topics the student may learn. 
-See the existing ideas below!
+See the existing ideas below.
 
 Submitting a proposal
 ---------------------
 
-To submit a proposal, please create a new Wiki page for it, as described [here][wiki:gsoc2016:proposal], and don't forget to record it on [summerofcode with google page](https://summerofcode.withgoogle.com), with a link back to the created wiki page.
+To submit your proposal, create a new Wiki page for it, as described [in the GSoC 2016 Proposals][wiki:gsoc2016:proposal] document. Do not forget to also record your proposal on the [Google Summer of Code page](https://summerofcode.withgoogle.com) by posting a link to the previously created Wiki page.
 
- [wiki:gsoc2016:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposals
+[wiki:gsoc2016:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposals
 
 ------------------------------------------------------------------------
 Ideas
@@ -112,24 +112,24 @@ Releasing
 
 **Brief description**
 
-It would be nice if we could release syslog-ng in a fully automated way.
+We want to be able to release syslog-ng in a fully automated way.
 
-My idea is to create a Python project which then do the work:
- * prepare new release on the Release branch
-   * increase version number
-   * generate changelog (collect contributors, closed issues, commit messages, etc...)
- * create syslog-ng dist tarball
+My idea is to create a Python project that performs the following tasks:
+ * prepare a new release on the Release branch
+   * increase the version number
+   * generate changelog (collect contributors, closed issues, commit messages, and so on)
+ * create syslog-ng distribution tarball
  * tag syslog-ng release in GitHub
  * prepare a release draft in GitHub
    * attach changelog
-   * attach dist tarball to the release draft
- * upload dist tarball to my [OBS project](https://build.opensuse.org/project/show/home:laszlo_budai:syslog-ng)
+   * attach distribution tarball to the release draft
+ * upload distribution tarball to my [OBS project](https://build.opensuse.org/project/show/home:laszlo_budai:syslog-ng)
  * test the packages
- * when OBS succesfully finished, publish the release (and also send a mail to the mail list)
+ * when OBS has succesfully finished the build, publish the release (and also send a mail to the mail list)
  * generate standalone Debian packages
  * nice to have: support RPM packages
 
-Please, keep in mind that this is not a simple Python script: it should follow SOLID principles, you should create classes (eg.: Release class, etc...). If you have the time, you can also implement a web interface on top of the Python code (by using Django, for example, but other).
+Keep in mind that this is not a simple Python script: it should follow SOLID principles, you should create classes (for example: Release class, and so on). If you have the time, you can also implement a web interface on top of the Python code (by using Django, for example, but other).
 
 **Proposed by**: [Laszlo Budai][gh:lbudai]
 
@@ -142,15 +142,15 @@ Please, keep in mind that this is not a simple Python script: it should follow S
 
 **Desirable skills**:
  * Familiarity with syslog-ng on at least a user level
- * Familiarity with github
- * Familiarity with debian packaging
+ * Familiarity with GitHub
+ * Familiarity with Debian packaging
  * Python
 
 **What the student will learn**:
  * How to release an open source project with open source tools.
  * GitHub API.
  * Basics of Debian packaging.
- * OBS (open build system) knowledge
+ * OBS (Open Build Service) knowledge
 
 
 Monitoring
@@ -167,8 +167,8 @@ The goal of this project is to create a WebSocket destination, which can push lo
 **Difficulty**: Easy-Medium
 
 **Deliverables of the project**:
- * A sample webserver which is able to receive and handle messages coming from syslog-ng
- * A simple WebSocket destination to communicate with the sample webserver and to
+ * A sample Web server that is able to receive and handle messages coming from syslog-ng
+ * A simple WebSocket destination to communicate with the sample Web server and to
    deliver messages.
 
 **Desirable skills**:
@@ -188,12 +188,12 @@ The goal of this project is to create a WebSocket destination, which can push lo
 
 Configuration
 -------------
-### Project: syslog-ng configuration editor web based
+### Project: Web-based syslog-ng configuration editor
 **Brief description**
 
-syslog-ng has a powerful configuration language. Powerful for administrators and sometimes difficult for users who are not familiar with it, and have not read the documentation in detail.
+The syslog-ng application has a powerful configuration language. Powerful for administrators and sometimes difficult for users who are not familiar with it, and have not read the documentation in detail.
 
-The goal of this project is to provide a web based application for creating syslog-ng configuration files using drag&drop technique. The application should be written using an arbitrary web framework with javascript. Data model will be provided.
+The goal of this project is to provide a Web-based application for creating syslog-ng configuration files using drag&drop technique. The application should be written using an arbitrary Web framework with JavaScript. Data model will be provided.
 
 **Proposed by**: [Viktor Juhasz][gh:jviktor]
 
@@ -202,16 +202,16 @@ The goal of this project is to provide a web based application for creating sysl
 **Difficulty**: Medium
 
 **Deliverables of the project**:
- * A user-friendly configuration creator web based application.
+ * A user-friendly configuration creator Web-based application.
  
 **Desirable skills**:
  * UI design
  * JavaScript
- * web frameworks (e.g.: django)
+ * Web frameworks (for example Django)
  * syslog-ng configuration file language
 
 **What the student will learn**:
- * How to create complex but user friendly web application
+ * How to create complex but user-friendly Web application
  
 New tool
 -------------------
@@ -219,11 +219,11 @@ New tool
 ### Project: syslog-ng as a command line tool
 **Brief description**
 
-There are situations when users need a tool which is able to transform log messages read from from stdin, write to stdout: no need to run as a daemon process, no need to collect messages (like several standard UNIX command-line tools).
+There are situations when users need a tool that is able to transform log messages read from from stdin, write to stdout: no need to run as a daemon process, no need to collect messages (like several standard UNIX command-line tools).
 
 This is an offline syslog-ng:
- * reads input from stdin (ie. stdin source)
- * writes output to stdout (ie. stdout destination)
+ * reads input from stdin (that is, stdin source)
+ * writes output to stdout (that is, stdout destination)
  * can read the syslog-ng configuration file from command line
 
 **Proposed by**: [Balazs Scheidler][gh:bazsi]
@@ -249,7 +249,7 @@ New sources and destinations
 ### Project: Wildcard file source
 **Brief description**
 
-syslog-ng has file source. This source make the syslog-ng to be able to read messages from a file. But if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably don't know the whole list of files. The goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given filename pattern (e.g.: directory is: /var/log/ pattern is: *.log)
+The syslog-ng application already has file source. This way, syslog-ng can collect messages from a plain-text file. However, if you want to read more than one file, you have to create a source for each file. This is not so comfortable and you probably do not know the whole list of files. The goal of this project is to create new file source which is able to read from many files in a directory (and its sub-directories) matching the given filename pattern (e.g.: directory is: /var/log/ pattern is: *.log)
 
 **Proposed by**: [Viktor Juhasz][gh:jviktor]
 
