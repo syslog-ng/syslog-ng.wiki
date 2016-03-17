@@ -1,0 +1,1 @@
+Description is moved, please find it [here](https://github.com/balabit/syslog-ng/wiki/Creating-a-proposal-for-GSoC-2016)
