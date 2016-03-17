@@ -15,7 +15,7 @@ Table of contents
      1. [Project: Websocket for syslog-ng](#project-websocket-for-syslog-ng)
 
   3. [Configuration](#configuration)
-     1. [Project: Web-based syslog-ng configuration editor](#project-syslog-ng-configuration-editor-web-based)
+     1. [Project: Web-based syslog-ng configuration editor](#project-web-based-syslog-ng-configuration-editor)
     
   4. [New tool](#new-tool)
      1. [Project: syslog-ng as a command line tool](#project-syslog-ng-as-a-command-line-tool)
