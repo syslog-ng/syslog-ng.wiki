@@ -96,6 +96,8 @@ I would use libwebsockets library designed for C language which consumes minimal
 
         ws_init()
 
+        ws_add_host_and_port()
+
         Ws_connect()
 
         Ws_addheader()
@@ -126,6 +128,15 @@ E-mail: sri_ram@pitt.edu
 
 Phone: +1-(412)-608-7691
 
+## References
+
+1. https://www.balabit.com/sites/default/files/documents/syslog-ng-ose-latest-guides/en/syslog-ng-ose-guide-admin/html-single/index.html#reference-destination-http
+
+2. https://libwebsockets.org/libwebsockets-api-doc.html
+
+3. https://en.wikipedia.org/wiki/WebSocket
+
+4. http://lucumr.pocoo.org/2012/9/24/websockets-101/
 
 Finally I would like to thank Laci Mészáros and Viktor Juhász for extending their thoughts on this project. 
 
