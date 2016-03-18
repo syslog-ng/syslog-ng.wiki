@@ -22,7 +22,7 @@ The purpose of using Websocket protocol is enable full duplex communication betw
 
 Organizations using Syslog-ng client-webserver mechanism will definitely benefit from using Websocket protocol. The throughput will definitely be increased when compared to the normal HTTP connection. As Websockets are already being implemented worldwide, the chances of experiencing compatibility issues are very less. 
 
-When organizations use the concept of centralized logging system, some Syslog-ng servers can act as relay hosts. Servers can also request clients to resend log messages, if there is an error in the logs at the application layer.  
+When organizations use the concept of centralized logging system, some Syslog-ng servers can act as relay hosts. Servers can also request clients to resend log messages over Websocket, if there is an error in the logs at the application layer.  
 
 # Motivation
 
@@ -76,7 +76,7 @@ I am familiar with socket programming and working of Websocket protocol. I have 
 
         o Writing unit tests and functional tests. 
 
-        o Finding memory leaks using Valgrind.
+        o Finding memory leaks using Valgrind and fixing it.
 
      • July 25th – August 15th
 
