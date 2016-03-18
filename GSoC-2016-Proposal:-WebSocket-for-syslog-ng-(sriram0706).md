@@ -118,7 +118,9 @@ I'll be adding more functions after having a proper discussion with mentors.
 
 I am Sriram Raghunathan, a graduate student studying Master's in Computer systems networking and Information security at University of Pittsburgh, USA. I am familiar with C, Java and Python programming languages. I have been using Syslog-ng for the past one year for an academic research project.  I have configured syslog-ng to meet our project needs. I just started understanding the syslog-ng code base and I am confident that I’ll be able to take up this role. 
 
-I enjoy contributing to open source projects where I made some significant contribution to the project on location privacy done by researchers at Georgia Institute of Technology, USA. Once I complete the task, I foresee myself by further enhancing the work done during GSoC 2016. I’ll also be a part of syslog-ng community to share ideas for further improvement. 
+I enjoy contributing to open source projects where I made some significant contribution to the project on location privacy done by researchers at Georgia Institute of Technology, USA. 
+
+Once I complete the task, I foresee myself by further enhancing the work done during GSoC 2016. I’ll also be a part of Syslog-ng community to share and work on ideas for further improvement. 
 
 ## Availability
 
