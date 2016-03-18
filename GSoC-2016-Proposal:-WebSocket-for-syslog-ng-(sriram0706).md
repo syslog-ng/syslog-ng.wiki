@@ -122,6 +122,8 @@ I enjoy contributing to open source projects where I made some significant contr
 
 Once I complete the task, I foresee myself by further enhancing the work done during GSoC 2016. I’ll also be a part of Syslog-ng community to share and work on ideas for further improvement. 
 
+My previous work on Sockets could be found [here](https://github.com/sriram0706/SFTP-using-java).
+
 ## Availability
 
 I am available to spend approximately 35 to 40 hours a week throughout the summer. I do not have any other commitments apart from this project.
