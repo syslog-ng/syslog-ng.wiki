@@ -120,6 +120,10 @@ I am Sriram Raghunathan, a graduate student studying Master's in Computer system
 
 I enjoy contributing to open source projects where I made some significant contribution to the project on location privacy done by researchers at Georgia Institute of Technology, USA. Once I complete the task, I foresee myself by further enhancing the work done during GSoC 2016. I’ll also be a part of syslog-ng community to share ideas for further improvement. 
 
+## Availability
+
+I am available to spend approximately 35 to 40 hours a week throughout the summer. I do not have any other commitments apart from this project.
+
 ## Contact
 
 Name: Sriram Raghunathan
