@@ -118,5 +118,14 @@ I am Sriram Raghunathan, a graduate student studying Master's in Computer system
 
 I enjoy contributing to open source projects where I made some significant contribution to the project on location privacy done by researchers at Georgia Institute of Technology, USA. Once I complete the task, I foresee myself by further enhancing the work done during GSoC 2016. I’ll also be a part of syslog-ng community to share ideas for further improvement. 
 
+## Contact
+
+Name: Sriram Raghunathan
+
+E-mail: sri_ram@pitt.edu
+
+Phone: +1-(412)-608-7691
+
+
 Finally I would like to thank Laci Mészáros and Viktor Juhász for extending their thoughts on this project. 
 
