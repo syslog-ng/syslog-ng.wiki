@@ -12,7 +12,7 @@ The main objective of this project is
 
      3. A Websocket source to which is wired with the destination.
 
-     4. A long term objective would be to make Syslog-ng support TLS.
+     4. A long term objective would be to make Syslog-ng support TLS while using Websocket communication.
 
 ## Purpose of this project
 
