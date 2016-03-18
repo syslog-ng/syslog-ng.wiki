@@ -16,9 +16,9 @@ The main objective of this project is
 
 # Purpose of this project
 
-The purpose of using Websocket protocol is enable full duplex communication between client and webserver. In the traditional method, the client has to establish an HTTP connection with the web server using TCP three way handshake and close the connection gracefully using FIN/ACK messages. Syslog-ng clients will have to send logs constantly to web servers and the overhead of using http over TCP is tremendous. When a web socket connection is established between client and server, the server can keep the web socket connection open for a specific time to receive log messages before closing the connection.  
+The purpose of using Websocket protocol is enable full duplex communication between client and webserver. In the traditional method, the client has to establish an HTTP connection with the web server using TCP three way handshake and close the connection gracefully using FIN/ACK messages. Syslog-ng clients will have to send logs constantly to web servers and the overhead of using HTTP over TCP is tremendous. When a web socket connection is established between client and server, the server can keep the web socket connection open for a specific time to receive log messages before closing the connection.  
 
-# Benefit for the community
+# Benefit to the community
 
 Organizations using Syslog-ng client-webserver mechanism will definitely benefit from using Websocket protocol. The throughput will definitely be increased when compared to the normal HTTP connection. As Websockets are already being implemented worldwide, the chances of experiencing compatibility issues are very less. 
 
