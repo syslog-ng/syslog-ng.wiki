@@ -1,5 +1,5 @@
 
-# Intoduction
+# Introduction
 
 ## WebSocket for syslog-ng
 [syslog-ng](https://github.com/balabit/syslog-ng/) is an famous log management infrastructure for users all over the world. Syslog-ng is rightly known as the "Swiss Army Knife of logging" because of its rich filtering capabilities, flexible configuration options.
@@ -13,7 +13,7 @@ Having an abundance of destinations is one of the most important reason for Sysl
 - Unlike TCP, which is a streaming transport, WebSockets is a message based transport: messages are delimited on the wire and are re-assembled in-full before delivery to the application.  This mechanism is more suitable for log message transportation.
 - After the initial handshake request/response, there is very little per message overhead.  This makes it much better than HTTP protocol to act as a destination transport protocol for Syslog-ng.
 
-With the two-way communication enabled, we can interact with the WebSocket destination and achieve some goals other destination couldn't achieve, such as allowing WebSocket clients to subscribe to the log messages by itself and to send message to the WebSocket destination to filter log messages.  This is a feature that I discussed with mentor @Laci Mészáros  and  our  earnest user @Fabien Wernli.  You can found it in the mailist ([mail 1](https://lists.balabit.hu/pipermail/syslog-ng/2016-February/022686.html) and [mail 2](https://lists.balabit.hu/pipermail/syslog-ng/2016-March/022750.html)). This is **extactly what our users want**.
+With the two-way communication enabled, we can interact with the WebSocket destination and achieve some goals other destination couldn't achieve, such as allowing WebSocket clients to subscribe to the log messages by itself and to send message to the WebSocket destination to filter log messages.  This is a feature that I discussed with mentor @Laci Mészáros  and  our  earnest user @Fabien Wernli.  You can found it in the mail list([mail 1](https://lists.balabit.hu/pipermail/syslog-ng/2016-February/022686.html) and [mail 2](https://lists.balabit.hu/pipermail/syslog-ng/2016-March/022750.html)). This is **exactly what our users want**.
 
 I also plan to provide a WebSocket source.  One of the used protocol in IoT world is websocket, so the devices could send log messages directly to a syslog-ng server. This will bring great convenience for IoT world. So syslog-ng will be more welcome in IoT world.
 
@@ -47,7 +47,7 @@ This section will list the tools, libraries and knowledge needed to implement th
 - I will use javascript to implement a WebSocket client to subscribe and filter log messages.
 - I'll use [syslog-ng module incubator](https://github.com/balabit/syslog-ng-incubator) as my staging ground.
 - I should be familiar with [WebSocket protocol](https://tools.ietf.org/html/rfc6455).
-- The C language to implement the WebServer Destination and GDB for debuging.
+- The C language to implement the WebServer Destination and GDB for debugging.
 - I should learn Flex and Bison to define how syslog-ng parse the options of the WebServer Destination. 
 - Automake will used to make the new destination and source compiled correctly.
 - Git and github are used to manage the code.
@@ -116,8 +116,7 @@ The syslog-ng community is much more friendly than many other community. I can f
     - 2014.09-present: [Institute of Software Chinese Academy of Sciences](http://english.is.cas.cn/), Master, Computer Software and Theory
 - Email: liyilin1214@gmail.com
 
-My name is Yilin Li, I am a postgraduate student in  Graduate School of Chinese Academy of Science studying Computer Software and Theory. I've developed many systems with C and python during my campus life career.   I love open source software. GSoC is a precious opportunity for me to contribute to a open source software that  will be used by users all over the world. During entire GSOC time-line, I will take feedback and suggestions from my mentor and community.  The code and entire process is public. With the help of intelligent developers and enthusiastic users , I'm confident that this project will be completed successfully!!!
+My name is Yilin Li, I am a postgraduate student in  Graduate School of Chinese Academy of Science studying Computer Software and Theory. I've developed many systems with C and python during my campus life career.   I love open source software. GSoC is a precious opportunity for me to contribute to a open source software that  will be used by users all over the world. During entire GSoC time-line, I will take feedback and suggestions from my mentor and community.  The code and entire process is public. With the help of intelligent developers and enthusiastic users , I'm confident that this project will be completed successfully!!!
 
 ## Other commitments
 During the project time-line,  sometimes I will take some time to read some papers and maintain some servers. These tasks will take me about 15 hours a week averagely.  I can handle them well and they won't affect the GSoC project. I have no other commitments in the GSoC period.
-
