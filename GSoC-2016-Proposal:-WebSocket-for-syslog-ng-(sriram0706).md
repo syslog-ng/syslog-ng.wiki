@@ -1,8 +1,8 @@
-# Introduction
+## Introduction
 
 Syslog-ng is an open source implementation of the syslogd model which is capable of receiving log messages from various sources, filtering and sending to destinations such as sql, tcp etc. It was developed by Balabit IT Security Ltd. The Syslog-ng Open Source Edition has a General Public License and the premium edition is under Proprietary License.
 
-# Objective
+## Objective
 
 The main objective of this project is 
 
@@ -14,21 +14,21 @@ The main objective of this project is
 
      4. A long term objective would be to make Syslog-ng support TLS.
 
-# Purpose of this project
+## Purpose of this project
 
 The purpose of using Websocket protocol is enable full duplex communication between client and webserver. In the traditional method, the client has to establish an HTTP connection with the web server using TCP three way handshake and close the connection gracefully using FIN/ACK messages. Syslog-ng clients will have to send logs constantly to web servers and the overhead of using HTTP over TCP is tremendous. When a web socket connection is established between client and server, the server can keep the web socket connection open for a specific time to receive log messages before closing the connection.  
 
-# Benefit to the community
+## Benefit to the community
 
 Organizations using Syslog-ng client-webserver mechanism will definitely benefit from using Websocket protocol. The throughput will definitely be increased when compared to the normal HTTP connection. As Websockets are already being implemented worldwide, the chances of experiencing compatibility issues are very less. 
 
 When organizations use the concept of centralized logging system, some Syslog-ng servers can act as relay hosts. Servers can also request clients to resend log messages over Websocket, if there is an error in the logs at the application layer.  
 
-# Motivation
+## Motivation
 
 I have already worked with socket programming where I created multiple clients, DNS and HTTP servers to reliably transfer files using Java programming language. I would like to extend my interests in working on creating Websocket destination for Syslog-ng. I feel motivated based on the fact that my contribution to this project will benefit thousands of open source Syslog-ng users.
 
-# Required knowledge areas
+## Required knowledge areas
 
      1. Familiarity with Syslog-ng code base.
 
@@ -40,7 +40,7 @@ I have already worked with socket programming where I created multiple clients, 
 
 I am familiar with socket programming and working of Websocket protocol. I have to focus on getting used to the Syslog-ng code base. 
 
-# Timeline
+## Timeline
 
      • Apr 22nd – May 22nd
 
@@ -90,7 +90,7 @@ I am familiar with socket programming and working of Websocket protocol. I have 
 
 I am expecting to complete majority of the work for midterm evaluations.
 
-# Implementation
+## Implementation
 
 I would use libwebsockets library designed for C language which consumes minimal CPU and memory resources. The websocket destination module will typically have the following functions.
 
@@ -112,7 +112,7 @@ I would use libwebsockets library designed for C language which consumes minimal
 
 I'll be adding more functions after having a proper discussion with mentors. 
 
-# About me
+## About me
 
 I am Sriram Raghunathan, a graduate student studying Master's in Computer systems networking and Information security at University of Pittsburgh, USA. I am familiar with C, Java and Python programming languages. I have been using Syslog-ng for the past one year for an academic research project.  I have configured syslog-ng to meet our project needs. I just started understanding the syslog-ng code base and I am confident that I’ll be able to take up this role. 
 
