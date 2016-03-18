@@ -14,4 +14,5 @@ And as a final step, when the proposal Wiki page has been created, add it to thi
 Submitted proposals
 -------------------
 [GSoC 2016 Proposal: WebSocket for syslog ng (rohansharma777)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-WebSocket-for-syslog-ng-(rohansharma777))
+
 [GSoC 2016 Proposal: syslog-ng configuration editor web based using ASP.NET MVC (srajat)](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposal:-syslog-ng-configuration-editor-web-based-using-ASP.NET-MVC-(srajat))
