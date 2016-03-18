@@ -138,5 +138,7 @@ Phone: +1-(412)-608-7691
 
 4. http://lucumr.pocoo.org/2012/9/24/websockets-101/
 
+For any clarifications regarding the proposal, please reach out to me at sri_ram@pitt.edu.
+
 Finally I would like to thank Laci Mészáros and Viktor Juhász for extending their thoughts on this project. 
 
