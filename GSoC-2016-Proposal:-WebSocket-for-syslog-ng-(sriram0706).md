@@ -107,6 +107,8 @@ I would use libwebsockets library designed for C language which consumes minimal
         Ws_timeout()
 
         Ws_flowcontrol()
+        
+        Ws_callback()
 
         Ws_disconnect()
 
