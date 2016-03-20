@@ -29,7 +29,7 @@ Except Syslog-ng, I experienced all of them.
 **April 22, 2016 - May 22, 2016 (Community Bonding Period)**
 
 * Studying on syslog-ng
-* Install syslog-ng & Kafkas intances in Local machine
+* Install syslog-ng & Kafka intances in Local machine
 * Making development environment ready
 * Making test environment ready
 
