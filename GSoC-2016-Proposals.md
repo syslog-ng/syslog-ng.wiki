@@ -24,3 +24,5 @@ Submitted proposals
 [GSoC 2016 Proposal: syslog-ng configuration editor web based using ASP.NET MVC (srajat)](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposal:-syslog-ng-configuration-editor-web-based-using-ASP.NET-MVC-(srajat))
 
 [GSoC 2016 Proposal: Kafka source in Java (tugbadogan)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-Kafka-source-in-Java-(tugbadogan))
+
+[GSoC 2016 Proposal: Syslog-ng as command line tool](https://github.com/balabit/syslog-ng/wiki/syslog-ng-as-command-line-tool)
