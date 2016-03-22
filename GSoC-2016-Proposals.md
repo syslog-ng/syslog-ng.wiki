@@ -25,4 +25,4 @@ Submitted proposals
 
 [GSoC 2016 Proposal: Kafka source in Java (tugbadogan)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-Kafka-source-in-Java-(tugbadogan))
 
-[GSoC 2016 Proposal: Syslog-ng as command line tool](https://github.com/balabit/syslog-ng/wiki/syslog-ng-as-command-line-tool)
+[GSoC 2016 Proposal: Syslog-ng as command line tool](https://github.com/balabit/syslog-ng/wiki/syslog-ng-as-command-line-tool%28Amey-Jain%29)
