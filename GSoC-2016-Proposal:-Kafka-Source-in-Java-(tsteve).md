@@ -4,11 +4,11 @@
 Syslog-ng is an open-source management solution. One of it’s important characteristic is its near real timeliness. To increase on it’s speed horizontal scaling will be a very good option. Reading messages from apache kafka will go a long way to achieve this. 
 
 ##2.1. Why this Project will be useful to syslog-ng and/or the community 
-###Speed: Apache Kafka is a very fast messaging system. It can handle hundreds of megabytes of reads and writes per second from a great variety of clients. Enabling syslog-ng to consume messages from kafka will boost the speed of log transfers in the relay mode. 
+Speed: Apache Kafka is a very fast messaging system. It can handle hundreds of megabytes of reads and writes per second from a great variety of clients. Enabling syslog-ng to consume messages from kafka will boost the speed of log transfers in the relay mode. 
 
-###Scalability: Consuming messages from kafka will introduce the implementation of horizontal scaling in syslog-ng. Kafka will make it possible to increase then number of machines in a cluster transparently without downtime. This will be of great help when the number of log messages increase and scaling becomes primordial. 
+Scalability: Consuming messages from kafka will introduce the implementation of horizontal scaling in syslog-ng. Kafka will make it possible to increase then number of machines in a cluster transparently without downtime. This will be of great help when the number of log messages increase and scaling becomes primordial. 
 
-###Durability and Persistence. In the relay mode, even if the connections breaks , the logs ( data ) will still be available because there are replicated and persisted on disk. 
+Durability and Persistence. In the relay mode, even if the connections breaks , the logs ( data ) will still be available because there are replicated and persisted on disk. 
 
 ##Why the project is interesting to me. 
 I am a computer enthusiast, and I always like to keep in touch with lattest technologies. Kafka being one of the most recent and widely used technologies, increases my zeal to work with it. Also , I have used many open-source technologies like Linux, android, and I think succeeding in gsoc will be a great steeping stone for me to enter the open-source world. After successful completion of the project, I also intend to make the project my end of training project in my school. 
