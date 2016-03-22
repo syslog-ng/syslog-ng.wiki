@@ -1,5 +1,3 @@
-#GSoC 2016 - Kafka Source in Java 
-
 ##1. Brief Description of the project 
 Syslog-ng is an open-source management solution. One of it’s important characteristic is its near real timeliness. To increase on it’s speed horizontal scaling will be a very good option. Reading messages from apache kafka will go a long way to achieve this. 
 
@@ -37,49 +35,49 @@ Improvements
 Documentation
 Putting all of this into a time line. We have 
 
-###Before April 22, 2016
+####Before April 22, 2016
 Improve knowledge and usage of Syslog-ng as a user. 
 
 
-### April 22, 2016 - May 22, 2016       Community Bonding 
+#### April 22, 2016 - May 22, 2016       Community Bonding 
 Increase familiarity with syslog-ng 
 Clarify any doubt on proposal timeline and related Syslog-ng concepts
 Modeling of system ( sample UML diagrams )
 
-###May 23, 2016 - May 30, 2016        Working Period ( week 1 )
+####May 23, 2016 - May 30, 2016        Working Period ( week 1 )
 Defining and implementing consumer configuration to connect to Kafka 
 _deliverable_ : configuration files and code base 
 
-###May 30, 2016 – June 5, 2016        Working Period ( week 2 )
+####May 30, 2016 – June 5, 2016        Working Period ( week 2 )
 Implementation of consumer
 _deliverable_ : code base ( Zookeeper or producer should be able to acknowledge consumer has connected )
 
-###June 6, 2016 – June 20, 2016         Working Period ( week 3, 4 )
+####June 6, 2016 – June 20, 2016         Working Period ( week 3, 4 )
 Implementation of consumer continues
 _deliverable_: code base ( all if not most features of a high level consumer done )
 
-###June 21, 2016 – June 27, 2016        Midterm Evaluation ( week 5 )
+####June 21, 2016 – June 27, 2016        Midterm Evaluation ( week 5 )
 Completion of undone features on the consumer
 _deliverable_ : complete code of consumer , some unit tests
 
-###June 28, 2016 – July 8, 2016        Working continues ( week 7, 8 ) 
+####June 28, 2016 – July 8, 2016        Working continues ( week 7, 8 ) 
 Basic Unit Testing ( second semester examinations are in this period as indicated here )
 _deliverable_: basic tests of the application
 
-###July 9, 2016 – July 19, 2016         Working continues ( week 9, 10 ..)
+####July 9, 2016 – July 19, 2016         Working continues ( week 9, 10 ..)
 More Unit Testing
 _deliverable_: advanced unit tests
 
-### July 20, 2016 – July 31, 2016         Working continues ( week 10.. , 11 )
+#### July 20, 2016 – July 31, 2016         Working continues ( week 10.. , 11 )
 Improvement of any flaw based on Unit Tests
 _deliverable_: corrected consumer code with adjusted unit tests.
 
-###August 1, 2016 – August 9, 2016     Working continues ( week 12 )
+####August 1, 2016 – August 9, 2016     Working continues ( week 12 )
 Documentation of project
 _deliverable_: necessary documentation of the project
 
 
-###August 10, 2016 – August 15, 2016        Working continues ( week 13 )
+####August 10, 2016 – August 15, 2016        Working continues ( week 13 )
 Rounding up and Unforeseen
 _deliverable_: entire project code and related documentation
 
