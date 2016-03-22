@@ -98,9 +98,9 @@ Internship report document
 
 
 ###Contact Information 
-Name : Tcheutchoua S. Steve L. 
-Number : (+237 ) 671173895 
-Email : tcheutchouasteve@gmail.com 
-[Twitter](https://twitter.com/Tcsalist) 
+Name : Tcheutchoua S. Steve L.  
+Number : (+237 ) 671173895   
+Email : tcheutchouasteve@gmail.com  
+[Twitter](https://twitter.com/Tcsalist)   
 [LinkedIn](https://www.linkedin.com/in/tcheutchoua-steve-1bb0a2a0)
 
