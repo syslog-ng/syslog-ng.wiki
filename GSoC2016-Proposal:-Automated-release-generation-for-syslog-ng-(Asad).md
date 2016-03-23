@@ -8,7 +8,7 @@ The idea is to develop a Python module that creates a new release of **syslog-ng
 DevOps is a concept that has been employed to automate software deployments and we will be deploying relevant DevOps concepts (*release automation to be specific*) to syslog-ng as well. The core functionality will be implemented in a Python module with the possibility of utilizing [Atlassian tools](https://www.atlassian.com/software) for uniformity and hardening.
 
 # Project Breakdown:
-Currently the syslog-ng release process consists of preparing release on Github and Building packages on OBS. In the following section the breakdown of automation of each step is laid out. Our Python module will be utlizing [Github API](https://developer.github.com/v3/) & [OBS API](https://build.opensuse.org/apidocs/):
+Currently the syslog-ng release process consists of two parts i.e., "Preparing Release on Github" and "Building Packages on OBS". In the following section the breakdown of each part is given. Our Python module will be utlizing [Github API](https://developer.github.com/v3/) & [OBS API](https://build.opensuse.org/apidocs/) to automate these steps:
 ## Prepare Release on Github:
 
 This involves creating a new ("release")[https://help.github.com/articles/creating-releases/] on Github. My proposal is to utilize the [Github API](https://developer.github.com/v3/) to automate the release steps. 
