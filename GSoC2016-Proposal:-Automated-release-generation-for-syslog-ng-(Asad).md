@@ -44,3 +44,10 @@ The build results from OBS can be collected by using the following function: `GE
 Our python module will also provide templating of **.spec**/**.dsc** files for generating rpm/debian packages.
 
 _Once these results are correct the release will be published on Github. The target build will also generate standalone Debian and RPM packages which are also accessible via "GET". Hence completing the release._
+
+# About Me:
+Hi, Asad here and I am pursuing Master of Informatik at [Technical University Munich](http://www.tum.de/). I have done Bachelor in Electronics Engineering (Computer Networks) from [National University of Sciences & Technology, Pakistan](http://seecs.nust.edu.pk/). I have extensive experience in Software Development (C, Python) & Systems engineering. I've worked for 2 years on projects by Silicon Valley companies such as FireEye, Cavium, Dell and Intel from the platform of Ebryx & xFlow Research. I successfully participated in GSoC 2015 under the CentOS Project, where I developed an [OpenStack Addon](https://github.com/asadpiz/org_centos_cloud) for [Anaconda (redhat/fedora/centos installer)](https://fedoraproject.org/wiki/Anaconda) in Python. 
+
+I have been working as a DevOps Engineer at [T-Systems, Germany](https://www.t-systems.com/de/en) since last October. My team is developing a continuous integration pipeline by automating infrastructure and providing it as a service (IaaS) for development, test and operation. I have implemented release automation infrastructure via Puppet and this is why this project is so eye-catching for me. As I have experience of release automation pipeline by integrating tools like Git, Jenkins, Jira, Vagrant.
+
+The challenge of developing this pipeline for syslog-ng via Python is very exciting and my aim is to not only develop a Python module that executes release automation steps but to also enhance this process by automating the entire Continuous Delivery (CD) Infrastructure (Infrastructure as a code). The end goal is to create a Git repo that props up a simple "Box" (docker/vagrant/qemu) and executes the release automation inside this box from Git Checkout till mailing list emails.
