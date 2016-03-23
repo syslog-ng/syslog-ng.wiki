@@ -22,6 +22,8 @@ These function calls will help us implement the following steps:
 This can be achieved by the API call Block [Releases](https://developer.github.com/v3/repos/releases/#releases). Version can be incremented by getting the release number through ["Get Release"](https://developer.github.com/v3/repos/releases/#get-a-release-by-tag-name) and then incrementing it and pushing the new version via "Create Release". 
 * **Generate changelog (collect contributors, closed issues, commit messages, and so on):**
 Changelog generation is also possible by parsing data received from corresponding API calls for [collaborators](https://developer.github.com/v3/repos/collaborators/) , [commits](https://developer.github.com/v3/repos/commits/) , [issues](https://developer.github.com/v3/issues/) etc.
+
+The tricky part in this step would be to sort out info from the text dump returned by the API call. An overview of the API shows that all info is accessible but the challenge is in parsing this info a generating an meaningful log.
 * **Tag syslog-ng release in GitHub:**
 Fetch the "git tag" from source and Tagging done by "create release"
 * Create syslog-ng distribution tarball
