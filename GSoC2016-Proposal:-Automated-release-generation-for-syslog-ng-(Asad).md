@@ -9,13 +9,27 @@ DevOps is a concept that has been employed to automate deployments and we will b
 # Project Breakdown:
 Currently to release syslog-ng following steps are executed manually:
 ## Prepare Release:
-        increase the version number
-        generate changelog (collect contributors, closed issues, commit messages, and so on)
-        tag syslog-ng release in GitHub
-        prepare a release draft in GitHub
-              attach changelog
-              attach distribution tarball to the release draft
-        create syslog-ng distribution tarball       
+
+This involves creating a new "release" on Github, the specifications of this release are given below. My proposal is to utilize the [Github API](https://developer.github.com/v3/) to automate these steps. Python also has very handy [libraries](https://developer.github.com/libraries/) for the API. But when needed we also have the option of invoking API calls directly via requests or urllib modules of python. Let's map API functions to our specification
+
+[API Repositories](https://developer.github.com/v3/repos/):
+These function calls will help us implement the following steps:
+
+* Increase the version number:
+This can be done by simply getting the release number through "Get Release" and then incrementing it and pushing the new version via "Create Release". 
+* generate changelog (collect contributors, closed issues, commit messages, and so on)
+Changelog generation is also possible by parsing data received from corresponding API calls for [collaborators](https://developer.github.com/v3/repos/collaborators/) , [commits](https://developer.github.com/v3/repos/commits/) , [issues](https://developer.github.com/v3/issues/) etc.
+
+*Tag syslog-ng release in GitHub
+Fetch the "git tag" from source and Tagging done by "create release"
+
+* Create syslog-ng distribution tarball
+Python has a [library](https://docs.python.org/2/library/tarfile.html) for creating tarballs
+
+* Prepare a release draft in GitHub
+
+The API has a [function](https://developer.github.com/v3/repos/releases/#create-a-release) to generate a draft.
+      
 ## Build:    
     upload distribution tarball to OBS project
     test the packages
