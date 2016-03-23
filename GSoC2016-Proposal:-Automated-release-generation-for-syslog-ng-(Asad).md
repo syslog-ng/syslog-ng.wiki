@@ -8,7 +8,7 @@ The main idea is to develop a Python module that creates a new release of **sysl
 DevOps is a concept that has been employed to automate software deployments and we will be deploying relevant DevOps concepts (*release automation to be specific*) to syslog-ng as well. The core functionality will be implemented in a Python module with the possibility of utilizing [Atlassian tools](https://www.atlassian.com/software) for uniformity and hardening.
 
 # Project Breakdown:
-Currently the syslog-ng release process consists of preparing release on Github and Building packages on OBS:
+Currently the syslog-ng release process consists of preparing release on Github and Building packages on OBS. In the following section the breakdown of automation of each step is laid out. Our Python module will be utlizing [Github API](https://developer.github.com/v3/) & [OBS API](https://build.opensuse.org/apidocs/):
 ## Prepare Release on Github:
 
 This involves creating a new ("release")[https://help.github.com/articles/creating-releases/] on Github. My proposal is to utilize the [Github API](https://developer.github.com/v3/) to automate the release steps. 
@@ -37,8 +37,10 @@ Before publishing the release, we have to verify that it builds properly. For th
 
 For **syslog-ng** release we perform the following steps on OBS:
 * **Upload distribution tarball to OBS project:**
-The API has corresponding function to upload package files e.g., **PUT /source/<project>/<package>/<filename**
+The API has corresponding function to upload package files e.g., `PUT /source/<project>/<package>/<filename`
 * **Publish Release:**
-The build results from OBS can be collected by using the following function: **GET /result/<project>/<platform>/result**. Once these results are correct the release will be published on Github. The target build will also generate standalone Debian and RPM packages which are also accessible via "GET".
+The build results from OBS can be collected by using the following function: `GET /result/<project>/<platform>/result`.
+* **Generate Packages:**
+Our python module will also provide templating of **.spec**/**.dsc** files for generating rpm/debian packages.
 
-Test the packages
+_Once these results are correct the release will be published on Github. The target build will also generate standalone Debian and RPM packages which are also accessible via "GET". Hence completing the release._
