@@ -46,8 +46,33 @@ Our python module will also provide templating of **.spec**/**.dsc** files for g
 _Once these results are correct the release will be published on Github. The target build will also generate standalone Debian and RPM packages which are also accessible via "GET". Hence completing the release._
 
 # About Me:
-Hi, Asad here and I am pursuing Master of Informatik at [Technical University Munich](http://www.tum.de/). I have done Bachelor in Electronics Engineering (Computer Networks) from [National University of Sciences & Technology, Pakistan](http://seecs.nust.edu.pk/). I have extensive experience in Software Development (C, Python) & Systems engineering. I've worked for 2 years on projects by Silicon Valley companies such as FireEye, Cavium, Dell and Intel from the platform of Ebryx & xFlow Research. I successfully participated in GSoC 2015 under the CentOS Project, where I developed an [OpenStack Addon](https://github.com/asadpiz/org_centos_cloud) for [Anaconda (redhat/fedora/centos installer)](https://fedoraproject.org/wiki/Anaconda) in Python. 
-
-I have been working as a DevOps Engineer at [T-Systems, Germany](https://www.t-systems.com/de/en) since last October. My team is developing a continuous integration pipeline by automating infrastructure and providing it as a service (IaaS) for development, test and operation. I have implemented release automation infrastructure via Puppet and this is why this project is so eye-catching for me. As I have experience of release automation pipeline by integrating tools like Git, Jenkins, Jira, Vagrant.
+* Hi, Asad here and I am pursuing Master of Informatik at [Technical University Munich](http://www.tum.de/).
+* I have extensive experience in Software Development (C, Python) & Systems engineering. I've worked for 2 years on projects by Silicon Valley companies such as FireEye, Cavium, Dell and Intel from the platform of Ebryx & xFlow Research. 
+* I successfully participated in **GSoC 2015 under the CentOS Project**, where I developed an [OpenStack Addon](https://github.com/asadpiz/org_centos_cloud) for [Anaconda (redhat/fedora/centos installer)](https://fedoraproject.org/wiki/Anaconda) in Python. 
+* I have been working as a DevOps Engineer at [T-Systems, Germany](https://www.t-systems.com/de/en) since last October. My team is developing a continuous integration pipeline by automating infrastructure and providing it as a service (IaaS) for development, test and operation. I have implemented release automation infrastructure via Puppet and this is why this project is so eye-catching for me. As I have experience of release automation pipeline by integrating tools like Git, Jenkins, Jira, Vagrant.
 
 The challenge of developing this pipeline for syslog-ng via Python is very exciting and my aim is to not only develop a Python module that executes release automation steps but to also enhance this process by automating the entire Continuous Delivery (CD) Infrastructure (Infrastructure as a code). The end goal is to create a Git repo that props up a simple "Box" (docker/vagrant/qemu) and executes the release automation inside this box from Git Checkout till mailing list emails.
+ 
+# Timeline (tentative):
+
+My Proposed Timeline is as follows:
+
+* **(March 2016)** Familiarization with syslog-ng release automation . 
+
+    **Deliverable:** Ability to manually release syslog-ng, initiated by pull request till package generation on OBS.
+* **(April 1-15)** Familiarization with OBS Infrastructure and compare if a localized Jenkins is better. 
+
+    **Deliverable:** OBS feature list comparison with Jenkins build.
+* **(April 15-30)** Familiarization with Git API & OBS API. 
+
+    **Deliverable:** API Function Mapping to Each Release Step.
+* **(May 01-31)** Development of Prepare Release class 
+
+    **Deliverable:** Fully automated GitHub part of release. Mostly text parsing.
+* **(June 01-30)** Development of OBS Build class 
+
+    **Deliverable:** Fully automated release module.
+* **(July 1-7)** Integration with syslog-ng CI  /Bug Fixing
+* **(July 7- 20)** Development of standalone box for Testing 
+
+    **Deliverable:** A script that launches multiple Vagrant boxes which will build/test syslog-ng in different platform/OSes.
