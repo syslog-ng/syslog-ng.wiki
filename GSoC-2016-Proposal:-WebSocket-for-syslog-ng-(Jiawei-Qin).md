@@ -4,7 +4,7 @@
 2.　 Create a web page, the main purpose of this page is to receive websocket sent from the syslog-ng log data, then the data to the user. It is convenient for users to remotely view data.
 # Motivation Project
 　　
-　Although the current syslog-ng can also customize their own user to collect information, but the data are required for each file stored locally or sent to the network, but in a local file to view the data can not be updated in real time up to user, the user needs to update the contents of a file each time you refresh. Sent to the network port can also require the user to write client receives log data, this is very troublesome.
+Although the current syslog-ng can also customize their own user to collect information, but the data are required for each file stored locally or sent to the network, but in a local file to view the data can not be updated in real time up to user, the user needs to update the contents of a file each time you refresh. Sent to the network port can also require the user to write client receives log data, this is very troublesome.
 
 　　If a websocket is created so that not only can log data for real-time updates to the user, but also can send log information to any a listening service and the client (page). If users want tp monitor the data, then they can remotely open a browser page to see the syslog-ng information, so you can combine the characteristics of the web server to dynamically present real-time information to the user. 
 
@@ -35,19 +35,19 @@ The project mainly requires a knowledge of the following:
 
 　　Before the project official started, I'll  focusing on learning syslog-ng source code, understand it thoroughly. Also there is a focus on learning libwebsocket this library, because it will be used in the subsequent development, mainly to learn its api, etc., and then use it to write some demos. During this time, if you have any tasks to me, I will be very happy, because it will be helpful for me to from your tasks.
 
-Week 1-3：
+**Week 1-3**：
 
 Development the websocket, to enable it to collect log data and to transmit data.
 
-Week 4-5：
+**Week 4-5**：
 
 Design the display of web server page, it can effectively display data, but also to give the user a good user experience. Design data format that is to be sent to the page, and then the test.
 
-*Week 6：
+**Week 6**：
 
 Design data alarm function, once the monitoring error log information, page can  notify user immediately
 
-*Week 7-8：
+**Week 7-8**：
 
 Integration project, allowing the project to achieve the desired results.
 
