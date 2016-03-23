@@ -1,5 +1,5 @@
 # Summary: 
-The main idea is to develop a Python module that creates a new release of **syslog-ng**. Apart from pushing this release via **Github**, the module will also automate tasks like Building the source via OBS, Generation of Packages (Debian, Fedora) and their testing.
+The idea is to develop a Python module that creates a new release of **syslog-ng**. Apart from pushing this release via **Github**, the module will also automate tasks like Building the source via OBS, Generation of Packages (Debian, Fedora) and their testing.
 
 # Motivation:
 [**syslog-ng**](https://www.balabit.com/network-security/syslog-ng
