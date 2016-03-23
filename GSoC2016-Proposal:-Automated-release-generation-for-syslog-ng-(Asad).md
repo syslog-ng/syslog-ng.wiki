@@ -29,9 +29,16 @@ Python has a [library](https://docs.python.org/2/library/tarfile.html) for creat
 * **Prepare a release draft in GitHub:**
 The API has a [function](https://developer.github.com/v3/repos/releases/#create-a-release) to generate a draft.
       
-## Build:    
-Upload distribution tarball to OBS project
+## Build:
+
+Before publishing the release, we have to verify that it builds properly. For this purpose [openSUSE Build Service](https://build.opensuse.org/) (OBS) is utilized. OBS is an opensource online build system that allows users to build packages for different platforms. OBS can be used via Webclient, [Command Line Tool- OSC](https://en.opensuse.org/openSUSE:OSC) or [ REST API](https://build.opensuse.org/apidocs/) using [curl](https://en.opensuse.org/openSUSE:Build_Service_Curl). Our python module will be utilizing the [OBS API](https://build.opensuse.org/apidocs/) to build our source using simple POST/GET functions.
+
+> NOTE: We can also use a localized Jenkins instance to build our source.
+
+For **syslog-ng** release we perform the following steps on OBS:
+* **Upload distribution tarball to OBS project:**
+The API has corresponding function to upload package files e.g., **PUT /source/<project>/<package>/<filename**
+* **Publish Release:**
+The build results from OBS can be collected by using the following function: **GET /result/<project>/<platform>/result**. Once these results are correct the release will be published on Github. The target build will also generate standalone Debian and RPM packages which are also accessible via "GET".
+
 Test the packages
-When OBS has succesfully finished the build, publish the release (and also send a mail to the mail list)
-    generate standalone Debian packages
-    generate RPM packages
