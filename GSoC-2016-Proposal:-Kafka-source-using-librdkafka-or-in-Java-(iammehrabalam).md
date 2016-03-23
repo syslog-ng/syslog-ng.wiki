@@ -1,4 +1,4 @@
-# Kafka source using librdkafka or  in Java
+# Kafka source in Java
 
 ## Description
 Syslog-ng is used to manage log messages and implement centralized logging. It collects all log messages from different source to log server (i.e log aggregator). The log messages can be filtered and processed.
@@ -26,7 +26,7 @@ Key features of this project and using Kafka
 
 ## Knowledge Required
 
-1. Familiarity with C language or Java at a strong user level
+1. Java at a strong user level
 2. Knowledge of Apache Kafka
 3. Familiar with Syslog-ng 
 4. Git version control and Github
@@ -44,25 +44,23 @@ The Goal of this project is to write a consumer (Kafka terminology) which can  r
 * Getting familiar with Syslog-ng 
 * Setup Syslog-ng to know how Syslog-ng clients send and receive log messages
 * Discussion with mentor  and receive feedback how exactly we will proceed  
-* Java Kafka API or librdkafka (C/C++ library implementation for Kafka protocol)
-
+* Java Kafka API 
 
 ### May
-
-* Start coding
-* Incorporate all possible configuration for Kafka Consumer 
+* Setup Kafka cluster or broker(s) 
+* Start coding 
 * Review from mentor 
 
 ### June
-
-* Setup Kafka cluster or broker(s) 
+* Incorporate all possible configuration for Kafka Consumer
 * Testing and improving  consumer (receiving data and all other situation handle well)
 * Discussion with mentor
+* Integration of Kafka Consumer with Syslog-ng
 
 ### July
-
-* Integration of Kafka Consumer with Syslog-ng
-* Test, make sure working Refactor code and bug fixes
+* Testing
+* Refactor code and bug fixes
+* PreFinal release
 * Get feedback from mentor and discussion 
 
 ### August
@@ -100,5 +98,4 @@ Phone no: +91 9654835865
 [http://kafka.apache.org/documentation.html](http://kafka.apache.org/documentation.html)
 
 [https://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html](https://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html)
-
 
