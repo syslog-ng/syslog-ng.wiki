@@ -30,9 +30,8 @@ Python has a [library](https://docs.python.org/2/library/tarfile.html) for creat
 The API has a [function](https://developer.github.com/v3/repos/releases/#create-a-release) to generate a draft.
       
 ## Build:    
-    upload distribution tarball to OBS project
-    test the packages
-    when OBS has succesfully finished the build, 
-    publish the release (and also send a mail to the mail list)
+Upload distribution tarball to OBS project
+Test the packages
+When OBS has succesfully finished the build, publish the release (and also send a mail to the mail list)
     generate standalone Debian packages
     generate RPM packages
