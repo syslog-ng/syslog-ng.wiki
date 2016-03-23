@@ -1,10 +1,11 @@
 # Summary: 
-Automate syslog-ng release via Python. The main idea is to create a Python module that creates a new release along with related documentation Github. Apart from pushing this release via Github, the module will also automate tasks like Building the source via OBS, Generation of Debian, Fedora packages and their testing.
+The main idea is to develop a Python module that creates a new release of **syslog-ng**. Apart from pushing this release via **Github**, the module will also automate tasks like Building the source via OBS, Generation of Packages (Debian, Fedora) and their testing.
 
 # Motivation:
-syslog-ng is a widely used tool with multiple contributors. As with every organization the basic motivation is to deliver the releases more often and more reliably. Manual release generation and deployment is the major hurdle in achieving this goal. It is also prone to error and unreliability because different users may interpret release instructions differently, leading to non-uniform release format.
+[**syslog-ng**](https://www.balabit.com/network-security/syslog-ng
+) is a widely used tool with multiple contributors. As with every organization the main motivation is to deliver releases more often and reliably. Manual release generation and deployment is the major hurdle in achieving this goal. It is also prone to error and unreliability because different users may interpret release instructions differently, leading to non-uniform release format.
 
-DevOps is a concept that has been employed to automate deployments and we will be deploying relevant DevOps concepts (release automation to be specific) to syslog-ng as well. The core functionality will be implemented in a Python module with the possibility of utilizing Atlassian tools for uniformity and hardening.
+DevOps is a concept that has been employed to automate software deployments and we will be deploying relevant DevOps concepts (*release automation to be specific*) to syslog-ng as well. The core functionality will be implemented in a Python module with the possibility of utilizing [Atlassian tools](https://www.atlassian.com/software) for uniformity and hardening.
 
 # Project Breakdown:
 Currently to release syslog-ng following steps are executed manually:
