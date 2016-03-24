@@ -31,35 +31,57 @@ Except Syslog-ng, I experienced all of them.
 * Studying on syslog-ng
 * Install syslog-ng & Kafka intances in Local machine
 * Making development environment ready
-* Making test environment ready
+* Go through existing syslog-ng modules
+* Use syslog-ng with existing simple data source modules like csvparse and dbparser.
 
-**May 23, 2016 - June 5, 2016**
+**May 23, 2016 - May 29, 2016 (Week 1)**
 
-* Implement flexible configuration system for Kafka consumer
+* Discussing with mentor about which Kafka version will be supported
+* Discussing with mentor about which Kafka consumer library would be used
+* Create kafka consumer module with required gradle configuration with library dependencies
 
-**June 6, 2016 - June 26, 2016**
+**May 30, 2016 - June 5, 2016 (Week 2)**
 
-* Implement Kafka consumer and integrate into syslog-ng
+* Implement Options class for required Kafka consumer properties using syslog-ng’s helper classes
+* Write unit tests for these options
 
-**June 20 - 27, 2016**
+**June 6, 2016 - June 19, 2016 (Week 3-4)**
+
+* Connection between consumer and Kafka with tests
+* Start consuming messages from Kafka brokers
+* Add multi-thread support for consuming messages in parallel
+* Write tests for the consumer
+
+**June 20 - 27, 2016 (Week 5)**
 
 * Midterm evaluation of the project
 
-**June 20, 2016 - August 15, 2016**
+**June 20, 2016 - July 17, 2016 (Week 5-6-7-8)**
 
-* Manual testing
-* Unit tests implementation
+* Integration of Kafka Consumer into syslog-ng
+* Processing consumed messages
+* Implementation of unit tests
+
+**July 18, 2016 - August 14, 2016 (Week 9-10-11-12)**
+
+* End-to-end testing
+* Running several syslog-ng instances by connecting them through kafka
+* Stress tests
+* Bug fixes
 * Making the code production ready
+* Writing documentation
 
-**August 15, 2016 - August 23, 2016**
+**August 15, 2016 - August 23, 2016 (Week 13)**
 
 * Submit Final evaluation of the project
-* Submit sample codes from the project
 
 ## Milestones
 
-* Having flexible configuration for Kafka consumer
-* Implementing Kafka consumer to syslog-ng
+* Create kafka consumer module with required gradle configuration with dependency libraries
+* Implement Options class for required Kafka consumer properties using syslog-ng’s helper classes
+* Connection between consumer and Kafka
+* Consuming messages with single/multi thread support
+* Integration Kafka Consumer into syslog-ng
 * Prepare for production
 
 ## Other Commitments
