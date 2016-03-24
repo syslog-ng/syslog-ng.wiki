@@ -92,8 +92,6 @@ Phone no: +91 9654835865
 
 [http://kafka.apache.org/08/uses.html](http://kafka.apache.org/08/uses.html)
 
-[https://github.com/edenhill/librdkafka](https://github.com/edenhill/librdkafka)
-
 [http://kafka.apache.org/documentation.html](http://kafka.apache.org/documentation.html)
 
 [https://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html](https://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html)
