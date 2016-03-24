@@ -21,6 +21,8 @@ Submitted proposals
 
 [GSoC 2016 Proposal: WebSocket for syslog-ng (Yilin Li)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-WebSocket-for-syslog-ng-(Yilin-Li))
 
+[GSoC 2016 Proposal: WebSocket for syslog ng (krishnak9)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-WebSocket-for-syslog-ng-(krishnak9))
+
 [GSoC 2016 Proposal: syslog-ng configuration editor web based using ASP.NET MVC (srajat)](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Proposal:-syslog-ng-configuration-editor-web-based-using-ASP.NET-MVC-(srajat))
 
 [GSoC 2016 Proposal: Kafka source in Java (tugbadogan)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-Kafka-source-in-Java-(tugbadogan))
