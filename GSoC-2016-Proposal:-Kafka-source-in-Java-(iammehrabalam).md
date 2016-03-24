@@ -6,15 +6,14 @@ Syslog-ng is used to manage log messages and implement centralized logging. It c
 ## Project benefits
 Kafka is a publish-subscribe messaging system that can handle high throughput and is easy to scale horizontally, which makes it a perfect for transporting a huge amount of log data.
 
-Key features of this project and using Kafka
+Few advantage of this project to syslog-ng
+* **Scalability**: syslog-ng clients send logs to kafka broker(s) and consumers listening to different topic(s) doing there work independently. when consumer lag or say rate of producing message increase than simply add more consumers will increase throughput and also more machine without any loss.
+* **Persistence**:  Due to consumer crash or connection error, logs will be available upto retention period. In this case will can recover log message without loss.
 
-**Fast**: Every Kafka broker is capable of handling hundreds of megabytes of writes and reads per second from numerous clients.
+   etc
 
-**Scalable**: Kafka has been designed to let a single cluster serve as the main data backbone. It can be transparently and elastically expanded without any downtime. It partitions data streams and spreads them over a cluster of machines (to accommodate data streams that cannot be handled by a single machine) to allow for clusters of coordinated consumers.
-
-**Durable**: In Kafka, messages persist on the disk and get replicated within clusters to prevent loss of data. Every broker has the capability of handling terabytes of messages without impacting performance.
-
-**Distributed Design**: This big data tool boasts a modern, cluster-centric design that ensures better fault-tolerance and durability.
+[this](http://stackoverflow.com/questions/33371723/how-can-i-separate-logs-based-on-source-ip-or-hostname-behind-nat-using-syslog-n)(not best example) stackoverflow problem can be solved by kafka. 
+Create topics whose name corrosponds hostname or ip. Each server send logs to particular topic and each topic is listen by different consumer.
 
 
 **Common use case of using apache Kafka**
