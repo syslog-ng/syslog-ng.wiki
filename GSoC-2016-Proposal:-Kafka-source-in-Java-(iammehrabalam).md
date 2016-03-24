@@ -6,14 +6,14 @@ Syslog-ng is used to manage log messages and implement centralized logging. It c
 ## Project benefits
 Kafka is a publish-subscribe messaging system that can handle high throughput and is easy to scale horizontally, which makes it a perfect for transporting a huge amount of log data.
 
-Few advantage of this project to syslog-ng
-* **Scalability**: syslog-ng clients send logs to kafka broker(s) and consumers listening to different topic(s) doing there work independently. when consumer lag or say rate of producing message increase than simply add more consumers will increase throughput and also more machine without any loss.
+Few advantage of this project to Syslog-ng
+* **Scalability**: Syslog-ng clients send logs to Kafka broker(s) and consumers listening to the different topic(s) doing  work independently. when consumer lag or say the rate of producing message increase than simply add more consumers will increase throughput and also more machine without any loss.
 * **Persistence**:  Due to consumer crash or connection error, logs will be available upto retention period. In this case will can recover log message without loss.
 
    etc
 
-[this](http://stackoverflow.com/questions/33371723/how-can-i-separate-logs-based-on-source-ip-or-hostname-behind-nat-using-syslog-n)(not best example) stackoverflow problem can be solved by kafka. 
-Create topics whose name corrosponds hostname or ip. Each server send logs to particular topic and each topic is listen by different consumer.
+[this](http://stackoverflow.com/questions/33371723/how-can-i-separate-logs-based-on-source-ip-or-hostname-behind-nat-using-syslog-n)(not best example) stackoverflow problem can be solved by Kafka. 
+Create topics whose name corresponds hostname or ip. Each server sends logs to the particular topic and each topic is listening by the different consumer.
 
 
 **Common use case of using apache Kafka**
@@ -25,7 +25,7 @@ Create topics whose name corrosponds hostname or ip. Each server send logs to pa
 
 ## Knowledge Required
 
-1. Java at a strong user level
+1. Familiarity with Java at a strong user level
 2. Knowledge of Apache Kafka
 3. Familiar with Syslog-ng 
 4. Git version control and Github
@@ -97,4 +97,3 @@ Phone no: +91 9654835865
 [http://kafka.apache.org/documentation.html](http://kafka.apache.org/documentation.html)
 
 [https://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html](https://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html)
-
