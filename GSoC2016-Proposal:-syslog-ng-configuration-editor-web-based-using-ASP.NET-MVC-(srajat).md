@@ -7,7 +7,8 @@ Syslog-ng is a powerful open source tool that can manage large amount of log fil
 In the heart of syslog-ng lies its config file that controls the flow of messages from listed source and destinations. This project will make creating config file of syslog-ng an easy and well guided task.
 
 ## Goal of the Project
-Developing a user friendly GUI web app for creating syslog-ng configuration files using simple drag and drop technique. The final goal is to create a config file based on user's selected elements and their properties.
+Developing a user friendly GUI web app for creating syslog-ng configuration files using simple drag and drop technique. Also the user must be able to conform to the best practices followed by existing syslog-ng community so that application behaves as expected. The final goal is to create a config file based on user's selected elements and their properties.
+
 
 ## How I wish to approach this
 - Main idea is to make process of making config files simpler.
@@ -58,6 +59,8 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 
 ## Future Goals
 If time permits, I am also thinking of providing an option for the user to upload his current syslog-ng.conf file to start his editing starting from his current file and not from scratch. This will save extra effort on behalf of the user.
+
+Also the web app will provide certain templates for quick creation of some basic config files that are needed from time to time.
 
 ## About Me
 Hello,   
