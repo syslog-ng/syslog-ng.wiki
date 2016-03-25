@@ -55,12 +55,19 @@ The following are the goals that will be achieved during the stipulated developm
 </table>
 ===Technical Skills===
 I have worked with various technologies over the course of time depending upon the project requirements. The technologies I am accustomed to:
+
 '''Frontend''': HTML,CSS
+
 '''Backend''': Python, C, C++, Django framework, Flask
+
 '''Databases''': MySQL, Neo4j, MongoDB
 
 In addition to the above, I am always curious to take upon new challenges and do not refrain from learning new languages.
 ===Work Experience===
+* Developed a web application using Flask to post user uploaded images on facebook with the server sided Image processing [https://github.com/chawlanikhil24/pristinecut PristineCut]
+* Developed a blog application using Django
+* Worked on large scale data extraction in an undergoing project named MedCare which aims to predict drug-drug interactions.
+* Built a XML Schema to database converter in Python
 
 ==Timeline==
 [project timeline]
