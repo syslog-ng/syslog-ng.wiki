@@ -13,6 +13,10 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 - The setup is controlled by a yaml file. Yaml library is very well supported in C# and has close integration with .NET framework 3.5 and above. (See parser for yaml in C# here <http://www.codeproject.com/Articles/28720/YAML-Parser-in-C>)
 - An example of ASP.NET drag and drop in ASP.NET is [here](http://demos.telerik.com/aspnet-ajax/listview/examples/itemdragdrop/defaultcs.aspx).
 - Data model will be given hence it will fit in easily into MVC framework.
+- Front End will contain various options such as Add source, Add destinations, Add filters, global objects, etc.
+- User will have the ability to drag and drop and place various objects in place to create a network like structure that shows the complete functioning of the .config file.
+- I will follow a color code for each object so it is easy for user to visualize each element.
+
 
 ## Timeline
 
