@@ -100,6 +100,7 @@ Interfacing with google drive would facilitate sharing config files and their vi
 * Enlist the assistance of mentors in clearly defining the object, functions and relationships present in config language.
 * Refine database schema through deliberations with mentor.
 * Get familiar with the mxgraph library.
+* Begin designing UI
 
 ## May 23rd to May 30th: *Create Database Models*
 * Create data model representations of the different objects the config language 
@@ -107,7 +108,7 @@ Interfacing with google drive would facilitate sharing config files and their vi
 
 ## May 31st to June 6th: *Create rest api and refine database*
 * Create simple rest api for interfacing with database
-* Create simple front-end ui for adding and editing models in the database
+* Create simple front-end UI for adding and editing models in the database
 * Continue to add models to the database
 
 ## June 7th to June 13th: *Begin creating font-end factories*
@@ -123,15 +124,48 @@ Interfacing with google drive would facilitate sharing config files and their vi
 * Create canvas and data model that represents its state.
 * Create api for rendering the various object models as diagrams on the canvas.
 
+## July 5th to July 11th: *Continue crafting canvas functionality*
+* Create facility to track the relationships of objects on the canvas
+* Begin creating drag and drop interface for adding objects to canvas
+
+## July 12th to July 18th: *Link visualized canvas objects and their lifetimes to data models*
+* link the creation of objects on the canvas to the instantiation of the represented syslog-ng configuration data model.
+* Create facility to monitor the relationships drawn between objects on the canvas and instantiate new data models to represent said relationships where necessary (create log path when sources and destinations are linked)
+
+## July 19th to July 25th: *Begin crafting supporting UI elements*
+* Begin to improve aesthetics of the UI
+* Create sidebar and other supporting UI elements to house tools and functionality
+* Begin crafting popups and tool-tips to assist with instantiation of models added to canvas
+
+## July 26th to August 1st: *Improve model instantiation support*
+* create generic system of extensive ui prompts and tooltips unique to each type of object to guide users to correctly instantiating them.
+* refine UI design and workflow
+
+## August 2nd to August 8th: *Convert data models to config snippets*
+* Create factories for each type of object that can accept an object of that type and based on the meta data in the database, convert that object into its textual representation as a snippet of config language code.
+
+## August 8th to August 14th: *Create representation of global options*
+* create a ui element from which users can search for and instantiate global options.
+* Continue improving and extending conversion to code snippets
+* offer configuration file for download after converting the data models
+
+## August 15th to August 23rd: *Continued improvements to ui*
+* Continue to revise and improve on ui and functionality wherever it is most needed.
 
 # About me
 * Name: Radcliffe Robinson
 * Github: github.com/Steams
 * Email: radclifferobs@gmail.com
 
-For me, this project represents an opportunity to further my progress towards the mastery of programming for the web environment and to exercise a level of my aesthetic competence and creative freedom which i have not had the opportunity to in a professional context. '
+My name is Radcliffe Robinson. I am a second year computer science student at the University of the West Indies, Jamaica. I have personal and professional experience programming in a variety of contexts and languages. Last summer i worked together with a partner to develop a memory space and time crucial billing server in C, to validate, route, and bill calls coming through an Asterisk pbx system. This project imparted onto me knowledge of networking programming in C, multi-threading, and low level system facilities such as message queues and semaphores.
+In the domain of web programming, i have developed many personal projects over the years, such as a beautiful note taking and sharing system and a voice controlled sign up and showcase app for my schools Computing society. Professionally, i have designed and developed a front-end interface for managing and billing customers using the aforementioned billing server and a resume comparison and job matching web system.
 
 I have, for the past few years, been passionate about web development because i feel that, as an api for building user interfaces, it provides a level of structural freedom which allows us as developers to restructure or code base to best represent each unique solution as well as an unparalleled ease of implementing complex features.
 This has made the web my favorite programming interface, one which has consistently been able to scale with the programming ingenuity of its developers and to the demands of its users.
+
+I first became interested interested in syslog-ng as a potential user while searching for a feature rich log processing solution for a billing system a partner and I built in C to accompany the Asterisk pbx system at our internship. Upon noticing this project participating in google summer of code, my passion for user interface design and extensive experience with web development drew my interest towards the idea of creating an extensive web interface for creating configuration files.
+
+For me, this project represents an opportunity to further my progress towards the mastery of programming for the web environment and to exercise a level of my aesthetic competence and creative freedom which i have not had the opportunity to in a professional context. I am confident in my ability to plan out and implement the solution i have proposed and if given the opportunity, am looking forward to working together with the syslog-ng team this summer.
+
 
 
