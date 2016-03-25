@@ -18,13 +18,16 @@ Example case: Recently in a college fest I was given a text file of whatsapp cha
 
 # The command line will have the following features after it has been completed:
 
-1. A new script will be there which will handle all the arguments given to the command line. This script will take all arguments and the messages of input.
-1. User will be able to process the messages with parsers, templates and patterns that user specified in the command line or he can write them into a file. But still use of command line will be there. Since the set of parsers, templates and patterns all together will be long to enter as a string every time, user can write them once and store them in a file with unique reference and then use it whenever he/she wants with that reference.     
+1. A new compiled binary will be there which will handle all the arguments given from the command line. It will take all arguments and the messages of input. The command line will be having:
+-file flag:to specify the location of the files for templates, parsers, etc
+-oper flag: to enter the operation that the user needs to enter. In this case the file flag will be overridden. 
+These two flags will also enable the user to either enter the operations(templates,parser etc) on the runtime or take them from a specified file. 
+
+1. User will be able to process the messages with parsers, templates and patterns that user specified in the command line or he can write them into a file. But still use of command line will be there. Since the set of parsers, templates and patterns all together will be long to enter as a string every time, user can write them once and store them in a file with unique reference and then use it whenever he/she wants with that reference.  
+
+1. For input user will have an exit command which he can enter each time the input is completed. 
+   
 1. An internal() function will also be there that records the messages of syslog-ng command line and store them in a buffer for current session. After the input is complete these internal() messages are displayed in stdout only along with the other outputs. It will help the user to see what are the errors in input.         
-
-
-
-
 
 # Implementation details:
 
