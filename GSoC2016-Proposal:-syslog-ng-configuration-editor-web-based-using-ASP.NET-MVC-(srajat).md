@@ -7,7 +7,11 @@ Syslog-ng is a powerful open source tool that can manage large amount of log fil
 In the heart of syslog-ng lies its config file that controls the flow of messages from listed source and destinations. This project will make creating config file of syslog-ng an easy and well guided task.
 
 ## Goal of the Project
-Developing a user friendly GUI web app for creating syslog-ng configuration files using simple drag and drop technique. Also the user must be able to conform to the best practices followed by existing syslog-ng community so that application behaves as expected. The final goal is to create a config file based on user's selected elements and their properties.
+Developing a user friendly GUI web app for creating syslog-ng configuration files using simple drag and drop technique.
+
+Also the user must be able to conform to the best practices followed by existing syslog-ng community so that application behaves as expected.
+
+The final goal is to create a config file based on user's selected elements and their properties.
 
 
 ## How I wish to approach this
@@ -18,6 +22,7 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 - An example of ASP.NET drag and drop in ASP.NET is [here](http://demos.telerik.com/aspnet-ajax/listview/examples/itemdragdrop/defaultcs.aspx).
 - Data model will be given hence it will fit in easily into MVC framework.
 - Front End will contain various options such as Add source, Add destinations, Add filters, global objects, etc.
+- I will use Bootstrap and wireframe ( or any other better website suggested )for front end design.
 - User will have the ability to drag and drop and place various objects in place to create a network like structure that shows the complete functioning of the .conf file.
 
 
