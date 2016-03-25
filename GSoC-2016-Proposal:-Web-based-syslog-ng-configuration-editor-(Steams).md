@@ -18,7 +18,7 @@ This project will allow users to quickly setup new and complex configurations fo
 The visualizations this project will enable would also create a new medium through which system administrators can refer to and share the different possible structures of their syslog-ng configurations.
 
 # Goals
-The success of this project entails determining and putting in place the facilities and functionality to provide the end user benefits stated above. These facilities and functionality are listed below.
+The success of this project depends on being able to determine and put into place the facilities and functionality to provide the end user benefits stated above. These facilities and functionality are listed below.
 
 * A database of all the objects and functions that can be utilized in the syslog-ng config file, and their relationships to each other.
 
@@ -66,19 +66,63 @@ and then there are object types which users can define by utilizing the above ob
 
 ## Rest Api 
 A rest Api to interface with the database allowing to to be easily extended.
-
-I intend to implement this rest api using the ruby on rails framework.
+I am capable of implementing this api in either the java play!, nodejs express, or ruby on rails frameworks. But intend to work in ruby on rails if there are no objections.
 
 ## Front-end factories for instantiating models
 Front end factories for each object type will be written to consume the information in the database through the rest api and use this information to generate constructor functions which accept parameters and instantiate valid representations of the data models.
+I intend to implement the front end data models and facilities using the angularjs framework.
 
 ## A front end canvas with a drag and drop interface for visualizing configurations.
+A drag and drop interface on which the sources, destinations and log paths can be visualized, created and manipulated.
 
-A drag and drop interface on which the sources, destinations and log paths can be visualized, created and manipulated. ** Library to use, detail disc of use cases**
+On this canvas, the objects that make up log paths will be visualized in a manner similar to network diagrams or class diagrams. The user will drag blank ( or pre-instantiated, like the system() driver) sources, destinations, filters etc from a sidebar onto the canvas area, where they will appear as manipulable objects.
 
-On this canvas,the objects that make up log paths will be visualized in a manner similar to network diagrams or class diagrams.
+When a object is added to the canvas, a popup window will appear with tool-tips to assist in instantiating the object model (such as prompts for driver type,required parameters, list of acceptable optional parameters, validation checking). The user can then can then create and drag connections between these objects, which when connected in a valid path ( source -> filter/rewrite rule/parser -> destination) will automatically cause a model for a log path to be instantiate.
 
-## 
+To create this canvas interface, i will be utilizing the extensive and reputable mxgraph javascript library.
+
+## Supporting ui elements
+A user interface around the main canvas to hold tools and objects and options which do not need to be visualized.
+The user interface will also allow the user to search for functions or objects based on classification or their meta data.
+
+## Front-end facilities to generate config snippets
+Based on the meta data stored about the object types in the database, there will need to be front end factories responsible for accepting instantiated models represented on the canvas and sidebar, and converting them to actual config language snippets based on their contents.
+
+## Stretch Goal: Accept, parse and visualize existing configs
+This system makes it easy to construct config files but lacks the ability to directly read and represent existing files.I will need to either port or create a bison and flex parser in JavaScript to allow config files to be uploaded, parsed and visualize.
+
+## Stretch Goal: interface with google drive 
+Interfacing with google drive would facilitate sharing config files and their visualizations convinietly
+
+# Time Schedule
+## April 23rd to May 22nd: *Community bonding period*
+* Familiarize myself further with the expectations of the web interface.
+* Enlist the assistance of mentors in clearly defining the object, functions and relationships present in config language.
+* Refine database schema through deliberations with mentor.
+* Get familiar with the mxgraph library.
+
+## May 23rd to May 30th: *Create Database Models*
+* Create data model representations of the different objects the config language 
+* Populate database with models in order of importance
+
+## May 31st to June 6th: *Create rest api and refine database*
+* Create simple rest api for interfacing with database
+* Create simple front-end ui for adding and editing models in the database
+* Continue to add models to the database
+
+## June 7th to June 13th: *Begin creating font-end factories*
+* Setup front-end web project
+* Begin creating factories based on the different classes of objects in the database.
+* Begin implementing the ability to instantiate objects based on the database models through these factories.
+
+## June 14th to June 27th: *Continue creating front-end factories*
+* Continue implementing factories with the ability to instantiate objects based off database models.
+* Add specific validation checks and meta data models to be used later to generate tool-tips to help with the  instantiation of models based on database models & relations
+
+## June 28th to July 4th: *Begin creating canvas area*
+* Create canvas and data model that represents its state.
+* Create api for rendering the various object models as diagrams on the canvas.
+
 
 # About me
 * Name: Radcliffe Robinson
@@ -89,11 +133,5 @@ For me, this project represents an opportunity to further my progress towards th
 
 I have, for the past few years, been passionate about web development because i feel that, as an api for building user interfaces, it provides a level of structural freedom which allows us as developers to restructure or code base to best represent each unique solution as well as an unparalleled ease of implementing complex features.
 This has made the web my favorite programming interface, one which has consistently been able to scale with the programming ingenuity of its developers and to the demands of its users.
-
-I have, for the past few years, been passionate about web development as a user interface with the ability to support to a variety of functionality and to scale with the programming ingenuity of its developers and to demands of its users. 
-I view front-end development as a simple choice of api and the freedom of design, the ease with which
-complex features can be implemented, and the ability to freely change the structure of the codebase to best represent the solution
-
-
 
 
