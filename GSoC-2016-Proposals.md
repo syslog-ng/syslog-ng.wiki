@@ -36,3 +36,5 @@ Submitted proposals
 [GSoC 2016 Proposal: Web based syslog ng configuration editor (PoOwAa)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-Web-based-syslog-ng-configuration-editor-(PoOwAa))
 
 [GSoC 2016 Proposal: Web based syslog ng configuration editor (Steams)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-Web-based-syslog-ng-configuration-editor-(Steams))
+
+[GSoC 2016 Proposal: Kafka source in Java (VIthulan)](https://github.com/balabit/syslog-ng/wiki/GSoC-2016-Proposal:-Kafka-source-in-Java-%28VIthulan%29)
