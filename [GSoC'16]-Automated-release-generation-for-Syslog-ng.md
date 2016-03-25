@@ -51,6 +51,10 @@ The inner details of the three sub-tasks can be encapsulated into three *Classes
 
 **3)** **PublishRelease** : Now, finally if the OBS builds get successful, we can generate the change-log, tag the release in GitHub and add release notes to it. The release publishing functionality is offered by this class.
 
+A **UML** diagram showing a brief view of the architecture is shown below:
+
+![syslog-ng-2](http://i.imgur.com/Zr2BkfM.png)
+
 
 ## d) The Flow and Usage
 Simply, the flow would be like this : 
