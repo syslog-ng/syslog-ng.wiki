@@ -7,8 +7,17 @@ Syslog-ng is a tool that processes log data and deliver to a destination in a ne
 The automation of installation packages of syslog-ng can reduce the human efforts required to build Syslog-ng from source which will help mitigate the risks of user side faults/errors. This will also improve the quality of software by automating the test process and also reporting build failures which can in doing quicker releases of software. 
 
 ==Goals==
-[Mention your goals here]
+The following are the goals that will be achieved during the stipulated development timeline:
 
+*Prepare a new Release
+**increment the build version
+**prepare a changelog
+*Create a distribution tarball for Syslog-ng
+*Tag the new Syslog-ng Release on Github
+*Prepare a Release Draft which includes
+**changelog
+**Distribution tarball
+*Upload the distribution tarball to [https://build.opensuse.org/project/show/home:laszlo_budai:syslog-ng OBS Project]
 ==About Me==
 ===Personal Information===
 <table class="wikitable">
