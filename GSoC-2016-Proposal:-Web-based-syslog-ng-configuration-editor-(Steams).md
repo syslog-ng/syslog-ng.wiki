@@ -80,13 +80,13 @@ A drag and drop interface on which the sources, destinations and log paths can b
 
 On this canvas, the objects that make up log paths will be visualized in a manner similar to network diagrams or class diagrams. The user will drag blank ( or pre-instantiated, like the system() driver) sources, destinations, filters etc from a sidebar onto the canvas area, where they will appear as manipulable objects.
 
-When a object is added to the canvas, a popup window will appear with tool-tips to assist in instantiating the object model (such as prompts for driver type,required parameters, list of acceptable optional parameters, validation checking). The user can then can then create and drag connections between these objects, which when connected in a valid path ( source -> filter/rewrite rule/parser -> destination) will automatically cause a model for a log path to be instantiate.
+When an object is added to the canvas, a popup window will appear with tool-tips to assist in instantiating the object model (such as prompts for driver type,required parameters, list of acceptable optional parameters, validation checking). The user can then can then create and drag connections between these objects, which when connected in a valid path ( source -> filter/rewrite rule/parser -> destination) will automatically cause a model for a log path to be instantiated.
 
 To create this canvas interface, i will be utilizing the extensive and reputable mxgraph javascript library (see the draw.io for reference).
 
 ## Supporting ui elements
 A user interface around the main canvas to hold tools and objects and options which do not need to be visualized.
-The user interface will also allow the user to search for functions or objects based on classification or their meta data.
+The user interface will also allow the user to search for functions or objects based on classification or their metadata.
 
 ## Front-end facilities to generate config snippets
 Based on the meta data stored about the object types in the database, there will need to be front end factories responsible for accepting instantiated models represented on the canvas and sidebar, and converting them to actual config language snippets based on their contents.
@@ -162,7 +162,7 @@ Interfacing with google drive would facilitate sharing config files and their vi
 
 My name is Radcliffe Robinson. I am a second year computer science student at the University of the West Indies, Jamaica. I have personal and professional experience programming in a variety of contexts and languages. Last summer i worked together with a partner to develop a memory space and time crucial billing server in C, to validate, route, and bill calls coming through an Asterisk pbx system. This project imparted onto me knowledge of networking programming in C, multi-threading, and low level system facilities such as message queues and semaphores.
 
-In the domain of web programming, i have developed many personal projects over the years, such as a beautiful note taking and sharing system and a voice controlled sign up and showcase app for my schools Computing society. Professionally, i have designed and developed a front-end interface for managing and billing customers using the aforementioned billing server and a resume comparison and job matching web system.
+In the domain of web programming, i have developed many personal projects over the years, such as a beautiful note taking and sharing system and a voice controlled sign up and showcase app for my school's Computing society. Professionally, i have designed and developed a front-end interface for managing and billing customers using the aforementioned billing server and a resume comparison and job matching web system.
 
 I have, for the past few years, been passionate about web development because i feel that, as an api for building user interfaces, it provides a level of structural freedom which allows us as developers to restructure or code base to best represent each unique solution as well as an unparalleled ease of implementing complex features.
 This has made the web my favorite programming interface, one which has consistently been able to scale with the programming ingenuity of its developers and to the demands of its users.
