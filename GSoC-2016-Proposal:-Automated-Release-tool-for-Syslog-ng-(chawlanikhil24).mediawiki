@@ -17,27 +17,27 @@ The basic idea is to build a tool that can automate the release of syslog-ng, wh
 </tr>
 <tr>
 <td>'''E-Mail Address''':</td>
-<td>Nikhil Chawla</td>
+<td>chawlanikhil24@gmail.com</td>
 </tr>
 <tr>
 <td>'''IRC Name''':</td>
-<td>Nikhil Chawla</td>
+<td>chawla_nikhil</td>
 </tr>
 <tr>
 <td>'''Current Location''':</td>
-<td>Nikhil Chawla</td>
+<td>Delhi</td>
 </tr>
 <tr>
 <td>'''University''':</td>
-<td>Nikhil Chawla</td>
+<td>Guru Gobind Singh Indraprastha University</td>
 </tr>
 <tr>
 <td>'''Program''':</td>
-<td>Nikhil Chawla</td>
+<td>Bachelor of Technology (Computer Science Engineering)</td>
 </tr>
 <tr>
 <td>'''Year of Study''':</td>
-<td>Nikhil Chawla</td>
+<td>Pre-final Year</td>
 </tr>
 </table>
 ===Work Experience===
