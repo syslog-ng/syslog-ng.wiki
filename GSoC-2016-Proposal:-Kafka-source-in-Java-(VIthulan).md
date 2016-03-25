@@ -87,3 +87,9 @@ Kafka is a distributed messaging system provides fast and highly scalable and re
 
 I’m Vithulan, an undergraduate student at the Department of Computer Science and Engineering in University of Moratuwa. I have three years of academic experience in Computer Science and Engineering. I'm a self motivated individual, looking to achieve excellence through dedicated hard work as dynamic role player along with my technical and social skills. I love competitive programming and I have participated in IEEE programming competitions in past two years. I have contributed to some products of WSO2 (analytics-apim, LogAnalyzer) [7]. I have a excellent knowledge in Java, Maven, C, open source products and I’m playing around in Syslog-ng these days. Therefore I think I can successfully complete this project within the time period. 
 
+### Contact Information
+E-mail: vithulanmv.12@cse.mrt.ac.lk
+Github: https://github.com/VIthulan
+Linkedin:https://lk.linkedin.com/in/vithulamv
+
+
