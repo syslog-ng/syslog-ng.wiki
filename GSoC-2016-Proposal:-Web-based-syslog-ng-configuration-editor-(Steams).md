@@ -63,7 +63,7 @@ and then there are object types which users can define by utilizing the above ob
 * Filters
 * Rewrite rules
 
-This database will also need to store a representation of the code required to create these objects in the configuration language, in a format that can be parsed by the front-end and replaced with user data. For example, sources would have stored a specification akin to "source <sourcename> {<drivername>(<parameters> <options>);};", which would be instantiated to "source s_local {file("/dev/log", follow-freq(1) );};".
+This database will also need to store a representation of the code required to create these objects in the configuration language, in a format that can be parsed by the front-end and replaced with user data. For example, sources would have stored a specification akin to "source |sourcename| {|drivername|( |parameters| |options|);};", which would be instantiated to "source s_local {file("/dev/log", follow-freq(1) );};".
 
 I intend to implement the database schema in a postgreSQL database.
 
