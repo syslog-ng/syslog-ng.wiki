@@ -2,8 +2,9 @@
 The basic idea is to build a tool that can automate the release of syslog-ng, which can help to improve the productivity by automating the build tasks required to build Syslog-ng.
 
 ==Overview==
-[Syslog-ng introduction]
-[Description of your project]
+Syslog-ng is a tool that processes log data and deliver to a destination in a near real time scenario, which helps in collecting, parsing, classifying and correlating logs from different parts of the infrastructure.
+
+The automation of installation packages of syslog-ng can reduce the human efforts required to build Syslog-ng from source which will help mitigate the risks of user side faults/errors. This will also improve the quality of software by automating the test process and also reporting build failures which can in doing quicker releases of software. 
 
 ==Goals==
 [Mention your goals here]
