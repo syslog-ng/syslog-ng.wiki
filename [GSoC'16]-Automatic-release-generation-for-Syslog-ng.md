@@ -45,17 +45,17 @@ Overall, I propose to break the development into three parts:
 ## c) Core Architecture                                                             
 The inner details of the three sub-tasks can be encapsulated into three *Classes* as mentioned below:
 
-**1)** `PreRelease` : It encapsulates the functionality required to prepare the release, i.e the bootstrapping process. It is required to create a *release* branch from the *master* branch and generate a distribution tarball from the thus made *release* branch. All such functionality will be provided by this class.
+**1)** **PreRelease** : It encapsulates the functionality required to prepare the release, i.e the bootstrapping process. It is required to create a *release* branch from the *master* branch and generate a distribution tarball from the thus made *release* branch. All such functionality will be provided by this class.
 
-**2)** `TestRelease` : This class will be responsible to provide methods through which we can upload and test the previously created distribution tarball by making use of the OBS.
+**2)** **TestRelease** : This class will be responsible to provide methods through which we can upload and test the previously created distribution tarball by making use of the OBS.
 
-**3)** `PublishRelease` : Now, finally if the OBS builds get successful, we can generate the change-log, tag the release in GitHub and add release notes to it. The release publishing functionality is offered by this class.
+**3)** **PublishRelease** : Now, finally if the OBS builds get successful, we can generate the change-log, tag the release in GitHub and add release notes to it. The release publishing functionality is offered by this class.
 
 
 ## d) The Flow and Usage
 Simply, the flow would be like this : 
 ```
-                              prepare_release => test_release => publish_release
+                    prepare_release => test_release => publish_release
 ``` 
                                                        
 **i) Let's go command line**                                                                                 
@@ -149,9 +149,9 @@ I am Ankush Sharma, a final year undergraduate at IIT-BHU, Varanasi, India. I mo
 
 Apart from this, I have many projects in Python, JavaScript, Node etc. Personal information:
 
-Handle : black-perl
-Blog : http://black-perl.in
-GitHub : https://github.com/black-perl
-Email : ankush.sharma.ece12@iitbhu.ac.in
-Phone : +91-8081172177
-Resume : https://drive.google.com/file/d/0BzBEcKK1FPOqblZhZ0JsQUtqX0ZhbW9Sam1WZEdJUkhYZE5B/view
+- Handle : black-perl
+- Blog : http://black-perl.in
+- GitHub : https://github.com/black-perl
+- Email : ankush.sharma.ece12@iitbhu.ac.in
+- Phone : +91-8081172177
+- Resume : https://drive.google.com/file/d/0BzBEcKK1FPOqblZhZ0JsQUtqX0ZhbW9Sam1WZEdJUkhYZE5B/view
