@@ -1,0 +1,20 @@
+=Automated Release Tool for Syslog-ng=
+The basic idea is to build a tool that can automate the release of syslog-ng, which can help to improve the productivity by automating the build tasks required to build Syslog-ng.
+
+==Overview==
+[Syslog-ng introduction]
+[Description of your project]
+
+==Goals==
+[Mention your goals here]
+
+==About Me==
+===Personal Information===
+===Work Experience===
+
+==Timeline==
+[project timeline]
+
+==Me and Community==
+[Why do you want to be a part]
+[How will you remain in touch with the mentor]
