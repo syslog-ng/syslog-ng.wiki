@@ -18,6 +18,9 @@ The following are the goals that will be achieved during the stipulated developm
 **changelog
 **Distribution tarball
 *Upload the distribution tarball to [https://build.opensuse.org/project/show/home:laszlo_budai:syslog-ng OBS Project]
+*Test the packages
+*When OBS has successfully finished the build, publish the release (and also send a mail to the mail list)
+*Generate standalone Debian packages
 ==About Me==
 ===Personal Information===
 <table class="wikitable">
@@ -50,6 +53,13 @@ The following are the goals that will be achieved during the stipulated developm
 <td>Pre-final Year</td>
 </tr>
 </table>
+===Technical Skills===
+I have worked with various technologies over the course of time depending upon the project requirements. The technologies I am accustomed to:
+'''Frontend''': HTML,CSS
+'''Backend''': Python, C, C++, Django framework, Flask
+'''Databases''': MySQL, Neo4j, MongoDB
+
+In addition to the above, I am always curious to take upon new challenges and do not refrain from learning new languages.
 ===Work Experience===
 
 ==Timeline==
