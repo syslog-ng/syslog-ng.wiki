@@ -34,7 +34,51 @@ The success of this project entails determining and putting in place the facilit
 Completing this project will require a strong grasp of or skill with the following technologies and concepts.
 
 * Database Design
+* Back-end web development
+* Ui design
+* front-end web development
+* the syslog-ng configuration language
+* Bison and Flex, grammars and parsing
 
+# Implementation
+
+The following outlines the structure of my intended solution to the problem at hand.
+The project will consist of the following.
+
+## Database Models
+A database of all the objects, functions, and their relationships that can be used in the config file.
+
+In order to enable smart, context aware assistance to users on the front-end, we need to keep models of each object and function, their associated meta data (name,description etc), and relationships to other objects (required params, optional params, options etc). 
+
+The different kinds of objects present in syslog-ng configuration specification are:
+* Source drivers
+* Destination drivers
+* Global Options
+* Macros
+* Parsers
+* Functions/parameters
+
+and then there are object types which users can define by utilizing the above objects:
+* sources
+* destinations
+* Filters
+* Rewrite rules
+
+## Rest Api 
+A rest Api to interface with the database allowing to to be easily extended.
+
+I intend to implement this rest api using the ruby on rails framework.
+
+## Front-end factories for instantiating models
+Front end factories for each object type will be written to consume the information in the database through the rest api and use this information to generate constructor functions which accept parameters and instantiate valid representations of the data models.
+
+## A front end canvas with a drag and drop interface for visualizing configurations.
+
+A drag and drop interface on which the sources, destinations and log paths can be visualized, created and manipulated. ** Library to use, detail disc of use cases**
+
+On this canvas,the objects that make up log paths will be visualized in a manner similar to network diagrams or class diagrams.
+
+## 
 
 # About me
 * Name: Radcliffe Robinson
