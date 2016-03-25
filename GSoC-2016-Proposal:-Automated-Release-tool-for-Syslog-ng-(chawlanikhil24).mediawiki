@@ -17,7 +17,7 @@ The basic idea is to build a tool that can automate the release of syslog-ng, wh
 </tr>
 <tr>
 <td>'''E-Mail Address''':</td>
-<td>chawlanikhil24@gmail.com</td>
+<td>chawlanikhil24[at]gmail[dot]com</td>
 </tr>
 <tr>
 <td>'''IRC Name''':</td>
