@@ -169,5 +169,13 @@ During the exam period the time being devoted to the development will be reduced
 </table>
 
 ==Me and Community==
-[Why do you want to be a part]
-[How will you remain in touch with the mentor]
+===Why do I want to be a part of the community===
+The Syslog-ng community aims at easing the lives of system administrators and developers working with large infrastructures by automating the process of collecting and categorizing the log data which forms an essential part during system enhancements and error debugging as well as fixing.
+
+By joining the community i feel as if i am contributing to something which has a major impact on the lives of large number of people working in the industry. Also this will prove to be a great learning experience.  
+===Bonding With The Community===
+I believe in Team work and would love to be in close touch with the community during the development period and after that. During the development period I will try to be as fast as possible to answer any questions that are asked to me. I will be available on the IRC channel of the community as well as on the mailing lists.
+
+In case of any doubt I will try to reach the mentor of the task and if due to some reason the mentor is unavailable to reply, I will try to find the answer of my queries by searching through the organisation wiki or asking other contributors. Incase the doubt still persists, instead of stopping the work and waiting for the mentor to reply, I will work on some other module so as to efficiently use the time and to deliver the work according to the mentioned deadlines.
+
+In my personal opinion, being available for the community is the best way to contribute to it and keeping this in mind I will try to devote as much time as I can to the community to move its mission forward and will try to contribute in the best possible way.
