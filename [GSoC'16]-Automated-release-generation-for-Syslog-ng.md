@@ -26,7 +26,7 @@ A command line automated release tool will do the job, but it would be nice to h
 ## a) The outer work flow
 Overall the process for release generation for syslog-ng can be visualised by this:
 
-![Workflow-image](http://i.imgur.com/jkZ51Q1.png)
+![Workflow-image](http://imgur.com/bzCd2DA.png)
 
 **Note:** Only some of the methods are shown to give an idea of distribution of work.
 
