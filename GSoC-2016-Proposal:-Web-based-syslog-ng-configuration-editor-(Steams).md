@@ -1,12 +1,12 @@
 # Context
 
-Syslog-ng is an enhanced and highly configurable logging daemon which supports a wide range of input and output methods and data formats. It has the ability to monitor sources for messages which it proceeds to process, filter and classify as the users requires, before routing them to a final destination, either locally or on another server entirely.
+Syslog-ng is an enhanced and highly configurable logging daemon which supports a wide range of input and output methods and data formats. It has the ability to monitor sources for messages which it proceeds to process, filter and classify as the user has configured, before routing them to a final destination, either locally or on another server entirely.
 
 Syslog-ng interfaces with the user entirely through its configuration file. Here users may, define multiple sources from which they are interested in collecting log messages, define filters and rewrite rules they wish to run the log messages through, define destinations they wish to route the messages to, and tie these all together into log paths, which specify an origin, path,processing and destination for log messages. It also allows the user to invoke a vast array of options that modify the software's behavior.
 
 # Summary
 
-Syslog-ng's configuration language would appear to be created by programmers for programmers, as its syntax closely mirrors that of the C programming language, complete with curly brace block scopes and semi colon delimited statements. This may cause writing the configuration file to be an unfamiliar and uncomfortable endeavor for users inexperienced with programming, and possible even for those who are programmers,but wish to seek respite from having to write C whenever possible.
+Syslog-ng's configuration language would appear to be created by programmers for programmers, as its syntax closely mirrors that of the C programming language, complete with curly brace block scopes and semi colon delimited statements. This may cause writing the configuration file to be an unfamiliar and uncomfortable endeavor for users inexperienced with programming, and possible even for those who are programmers, but wish to seek respite from having to write C whenever possible.
 
 Additional complexity is introduced in the form of vast array or options, drivers, parsers and other objects and functions at the users disposal. Each of these may then accept further functions and options. These functions provide invaluable facilities to the user which they would surely desire to integrate into their configuration, given that they are willing spend the time to research and utilize these features, all of which are present in it's 360+ page administrator guide. 
 
@@ -14,13 +14,13 @@ As such, this proposal outlines plans to create not only a drag and drop interfa
 
 # Benefits
 
-This project will allow users to quickly setup new and complex configurations for syslog-ng. It will provide them with a way to visualize the paths and processing through which their messages flow, in a similar vein to network diagrams. This new interface thus, lowers the barrier to entry for new users to the system and may contribute to an increased in it's number of users. 
+This project will allow users to quickly setup new and complex configurations for syslog-ng. It will provide them with a way to visualize the paths and processing through which their messages flow, in a similar vein to network diagrams. This new interface thus lowers the barrier to entry for new users to the system and may contribute to an increased in it's number of users. 
 The visualizations this project will enable would also create a new medium through which system administrators can refer to and share the different possible structures of their syslog-ng configurations.
 
 # Goals
 The success of this project depends on being able to determine and put into place the facilities and functionality to provide the end user benefits stated above. These facilities and functionality are listed below.
 
-* A database of all the objects and functions that can be utilized in the syslog-ng config file, and their relationships to each other.
+* A database of all the objects and functions that can be utilized in the syslog-ng config file, their relationships to each other and how they are actually represented as code snippets.
 
 * A font-end web interface for making additions and modifications to this database.
 
@@ -42,8 +42,7 @@ Completing this project will require a strong grasp of or skill with the followi
 
 # Implementation
 
-The following outlines the structure of my intended solution to the problem at hand.
-The project will consist of the following.
+The following outlines components within the structure of my intended solution to the problem at hand.
 
 ## Database Models
 A database of all the objects, functions, and their relationships that can be used in the config file.
@@ -64,6 +63,10 @@ and then there are object types which users can define by utilizing the above ob
 * Filters
 * Rewrite rules
 
+This database will also need to store a representation of the code required to create these objects in the configuration language, in a format that can be parsed by the front-end and replaced with user data. For example, sources would have stored a specification akin to "source <sourcename> {<drivername>(<parameters> <options>);};", which would be instantiated to "source s_local {file("/dev/log", follow-freq(1) );};".
+
+I intend to implement the database schema in a postgreSQL database.
+
 ## Rest Api 
 A rest Api to interface with the database allowing to to be easily extended.
 I am capable of implementing this api in either the java play!, nodejs express, or ruby on rails frameworks. But intend to work in ruby on rails if there are no objections.
@@ -79,7 +82,7 @@ On this canvas, the objects that make up log paths will be visualized in a manne
 
 When a object is added to the canvas, a popup window will appear with tool-tips to assist in instantiating the object model (such as prompts for driver type,required parameters, list of acceptable optional parameters, validation checking). The user can then can then create and drag connections between these objects, which when connected in a valid path ( source -> filter/rewrite rule/parser -> destination) will automatically cause a model for a log path to be instantiate.
 
-To create this canvas interface, i will be utilizing the extensive and reputable mxgraph javascript library.
+To create this canvas interface, i will be utilizing the extensive and reputable mxgraph javascript library (see the draw.io for reference).
 
 ## Supporting ui elements
 A user interface around the main canvas to hold tools and objects and options which do not need to be visualized.
@@ -89,10 +92,10 @@ The user interface will also allow the user to search for functions or objects b
 Based on the meta data stored about the object types in the database, there will need to be front end factories responsible for accepting instantiated models represented on the canvas and sidebar, and converting them to actual config language snippets based on their contents.
 
 ## Stretch Goal: Accept, parse and visualize existing configs
-This system makes it easy to construct config files but lacks the ability to directly read and represent existing files.I will need to either port or create a bison and flex parser in JavaScript to allow config files to be uploaded, parsed and visualize.
+This system makes it easy to construct config files but lacks the ability to directly read and represent existing files. I will need to either port or create a bison and flex parser in JavaScript to allow config files to be uploaded, parsed and visualize.
 
 ## Stretch Goal: interface with google drive 
-Interfacing with google drive would facilitate sharing config files and their visualizations convinietly
+Interfacing with google drive would facilitate sharing config files and their visualizations conveniently.
 
 # Time Schedule
 ## April 23rd to May 22nd: *Community bonding period*
@@ -158,12 +161,13 @@ Interfacing with google drive would facilitate sharing config files and their vi
 * Email: radclifferobs@gmail.com
 
 My name is Radcliffe Robinson. I am a second year computer science student at the University of the West Indies, Jamaica. I have personal and professional experience programming in a variety of contexts and languages. Last summer i worked together with a partner to develop a memory space and time crucial billing server in C, to validate, route, and bill calls coming through an Asterisk pbx system. This project imparted onto me knowledge of networking programming in C, multi-threading, and low level system facilities such as message queues and semaphores.
+
 In the domain of web programming, i have developed many personal projects over the years, such as a beautiful note taking and sharing system and a voice controlled sign up and showcase app for my schools Computing society. Professionally, i have designed and developed a front-end interface for managing and billing customers using the aforementioned billing server and a resume comparison and job matching web system.
 
 I have, for the past few years, been passionate about web development because i feel that, as an api for building user interfaces, it provides a level of structural freedom which allows us as developers to restructure or code base to best represent each unique solution as well as an unparalleled ease of implementing complex features.
 This has made the web my favorite programming interface, one which has consistently been able to scale with the programming ingenuity of its developers and to the demands of its users.
 
-I first became interested interested in syslog-ng as a potential user while searching for a feature rich log processing solution for a billing system a partner and I built in C to accompany the Asterisk pbx system at our internship. Upon noticing this project participating in google summer of code, my passion for user interface design and extensive experience with web development drew my interest towards the idea of creating an extensive web interface for creating configuration files.
+I first became interested interested in syslog-ng as a potential user while searching for a feature rich log processing solution for a billing system a partner and I built in C to accompany the Asterisk pbx system at our internship.
 
 For me, this project represents an opportunity to further my progress towards the mastery of programming for the web environment and to exercise a level of my aesthetic competence and creative freedom which i have not had the opportunity to in a professional context. I am confident in my ability to plan out and implement the solution i have proposed and if given the opportunity, am looking forward to working together with the syslog-ng team this summer.
 
