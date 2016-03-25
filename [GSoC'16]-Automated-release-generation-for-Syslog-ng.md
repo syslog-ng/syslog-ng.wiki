@@ -26,9 +26,7 @@ A command line automated release tool will do the job, but it would be nice to h
 ## a) The outer work flow
 Overall the process for release generation for syslog-ng can be visualised by this:
 
-![Workflow-image](http://imgur.com/bzCd2DA.png)
-
-**Note:** Only some of the methods are shown to give an idea of distribution of work.
+![Workflow](http://i.imgur.com/jkZ51Q1.png)
 
 
 ## b) Architectural requirements
@@ -55,7 +53,9 @@ The inner details of the three sub-tasks can be encapsulated into three *Classes
 
 A **UML** diagram showing a brief view of the architecture is shown below:
 
-![syslog-ng-2](http://i.imgur.com/Zr2BkfM.png)
+![classes-uml](http://imgur.com/bzCd2DA.png)
+
+**Note:** Only some of the methods are shown to give an idea of distribution of work.
 
 
 ## d) The Flow and Usage
