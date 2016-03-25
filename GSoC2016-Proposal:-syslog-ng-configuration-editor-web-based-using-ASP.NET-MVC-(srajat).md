@@ -3,6 +3,9 @@
 ## Abstract
 Syslog-ng is a powerful open source tool that can manage large amount of log files. While creating it's configuration file, it demands huge level of understanding of its format and syntax which is easy for an administrator while needing much skill from a normal user.
 
+
+In the heart of syslog-ng lies its config file that controls the flow of messages from listed source and destinations. This project will make creating config file of syslog-ng an easy and well guided task.
+
 ## Goal of the Project
 Developing a user friendly GUI web app for creating syslog-ng configuration files using simple drag and drop technique. The final goal is to create a config file based on user's selected elements and their properties.
 
@@ -14,9 +17,11 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 - An example of ASP.NET drag and drop in ASP.NET is [here](http://demos.telerik.com/aspnet-ajax/listview/examples/itemdragdrop/defaultcs.aspx).
 - Data model will be given hence it will fit in easily into MVC framework.
 - Front End will contain various options such as Add source, Add destinations, Add filters, global objects, etc.
-- User will have the ability to drag and drop and place various objects in place to create a network like structure that shows the complete functioning of the .config file.
-- I will follow a color code for each object so it is easy for user to visualize each element.
+- User will have the ability to drag and drop and place various objects in place to create a network like structure that shows the complete functioning of the .conf file.
 
+
+- I will follow a color code for each object so it is easy for user to visualize each element.
+- Final result will be a down-loadable syslog-ng.conf file. 
 
 ## Timeline
 
@@ -31,12 +36,13 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 - Incorporate each feature in basic UI design and submitting to Mr. Juhasz Viktor for review.
 - Using bootstrap, css and javascript for creating user friendly experience.
 - Create parser for yaml file in C#.
+- I will be unavaliable from 10 May to 20 May due to my college's final exams.
 
 ### June:
 - Start making documentation and user guide.
 - Develop the configuration editor panel and implement drag and drop feature.
 - Make sure web app architecture is in agreement with given data model.
-- Create unit tests.
+- Create unit tests for each module.
 
 ### July:
 - Testing of initial releases and work on any bugs with help the support of my mentor and syslog-ng dev team.
@@ -49,6 +55,9 @@ Developing a user friendly GUI web app for creating syslog-ng configuration file
 - Organize the code and remove any bugs.
 - Get reviews from my mentor.
 - Test the final release.
+
+## Future Goals
+If time permits, I am also thinking of providing an option for the user to upload his current syslog-ng.conf file to start his editing starting from his current file and not from scratch. This will save extra effort on behalf of the user.
 
 ## About Me
 Hello,   
