@@ -28,6 +28,8 @@ Overall the process for release generation for syslog-ng can be visualised by th
 
 ![Workflow-image](http://i.imgur.com/jkZ51Q1.png)
 
+**Note:** Only some of the methods are shown to give an idea of distribution of work.
+
 
 ## b) Architectural requirements
 Overall, I propose to break the development into three parts:
