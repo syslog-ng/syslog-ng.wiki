@@ -114,7 +114,7 @@ Interfacing with google drive would facilitate sharing config files and their vi
 * Create simple front-end UI for adding and editing models in the database
 * Continue to add models to the database
 
-## June 7th to June 13th: *Begin creating font-end factories*
+## June 7th to June 13th: *Begin creating front-end factories*
 * Setup front-end web project
 * Begin creating factories based on the different classes of objects in the database.
 * Begin implementing the ability to instantiate objects based on the database models through these factories.
