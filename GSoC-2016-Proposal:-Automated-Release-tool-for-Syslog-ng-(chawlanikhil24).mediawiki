@@ -70,7 +70,103 @@ In addition to the above, I am always curious to take upon new challenges and do
 * Built a XML Schema to database converter in Python
 
 ==Timeline==
-[project timeline]
+<table class="wikitable">
+<tr>
+<th>Timeline</th>
+<th>Task</th>
+</tr>
+<tr>
+<td>
+===22 April-23 May===
+</td>
+<td>
+*Bonding with the community
+*Gathering the requirements for the project
+*Feedback from the mentor
+</td>
+</tr>
+<tr>
+<td>
+===23 May - 10 June===
+</td>
+<td>
+*Semester exams
+During the exam period the time being devoted to the development will be reduced. To compensate for the same, more tasks will be achieved during the pre and post examination period.
+</td>
+</tr>
+<tr>
+<td>
+===11 June - 17 June===
+</td>
+<td>
+*First prototype
+*Feedback and improvisation
+</td>
+</tr>
+<tr>
+<td>
+===18 June - 24 June===
+</td>
+<td>
+*Second prototype
+*Feedback and improvisation
+*Submission for mid term evaluation
+</td>
+</tr>
+<tr>
+<td>
+===25 June - 1 July===
+</td>
+<td>
+*Feedback and improvisation
+</td>
+</tr>
+<tr>
+<td>
+===2 July - 14 July===
+</td>
+<td>
+*Documentation for the tool
+*Writing test cases
+</td>
+</tr>
+<tr>
+<td>
+===15 July - 31 July===
+</td>
+<td>
+*First Beta
+*Feedback and bug fixing
+</td>
+</tr>
+<tr>
+<td>
+===1 August - 7 August===
+</td>
+<td>
+*Second Beta
+*Feedback and bug fixes
+</td>
+</tr>
+<tr>
+<td>
+===8 August - 15 August===
+</td>
+<td>
+*Release candidate
+*Preparation for final submission
+</td>
+</tr>
+<tr>
+<td>
+===16 August - 23 August===
+</td>
+<td>
+*Final Submission
+*Deliverable: Automated release generation tool for Syslog-ng
+</td>
+</tr>
+</table>
 
 ==Me and Community==
 [Why do you want to be a part]
