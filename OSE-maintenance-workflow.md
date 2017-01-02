@@ -22,12 +22,12 @@ various helpful tags, and in many cases, they're assigned a
 [milestone][gh:sng:milestones]. Milestones are usually releases,
 everything within a milestone **must** be completed before a release
 can be made. While that is not a technical requirement, it is one
-worth following. Of course, one ca freely move issues between
+worth following. Of course, one can freely move issues between
 milestones. Milestones can also have a deadline, which can serve as an
 estimate for the release date. One can also add a description, which
 may serve as a road-map of some sort, but we have not done that
 before. We'll talk a bit more about milestones when we get to
-[release handling][release-handling].
+[release handling](#release-handling).
 
  [gh:sng]: https://github.com/balabit/syslog-ng
  [gh:sng:issues]: https://github.com/balabit/syslog-ng/issues
