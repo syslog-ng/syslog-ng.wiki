@@ -7,6 +7,6 @@ Login:
 Github authentication, read-only.
 
 Kira commands:
-start or restart the tests: test this please
-skip (don't test): skip ci
-start a PR test created by someone who is not in balabit organization(only admins can do that): ok to test
+* 1. start or restart the tests: test this please
+* 1. skip (don't test): skip ci
+* 1. start a PR test created by someone who is not in balabit organization(only admins can do that): ok to test
