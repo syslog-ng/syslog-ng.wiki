@@ -7,16 +7,16 @@ Login:
 Github authentication, read-only.
 
 Kira commands (type it as comment):
-* 1. start or restart the tests: test this please
-* 1. skip (don't test): skip ci
-* 1. start a PR test created by someone who is not in balabit organization(only admins can do that): ok to test
+* 1. start or restart the tests: `test this please`
+* 1. skip (don't test): `skip ci`
+* 1. start a PR test created by someone who is not in balabit organization(only admins can do that): `ok to test`
 
 Example:
 `@kira-syslogng retest this please`
 
 test related commands(key=value;):
-* use specific test branch: branch=branch name;
-* use specific test (or test suite): test=test path;
+* use specific test branch: `branch=branch name;`
+* use specific test (or test suite): `test=test path;`
 
 Example:
 
