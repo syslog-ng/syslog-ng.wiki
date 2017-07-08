@@ -149,15 +149,13 @@ I found out Syslog-ng two months back. I jumped into the source code and found i
 #About Me
 I am Ankush Sharma, a final year undergraduate at IIT-BHU, Varanasi, India. I mostly develop web stuff but have a knack of System Programming too. I love open source software and is a regular GitHub contributor. Here is some of my work:                           
 - Authored [mailman-client.js](https://gitlab.com/black-perl/mailman-client.js) as part of **GSoC'15** for [GNU-Mailman](http://list.org).
-- Developed [Ptop](https://github.com/black-perl/ptop), a task manager for Linux based systems. The project trended on GitHub for a week.
-- Developed [Makemymails](http://makemymails.com/), a Django app for automatic personalised mass mailing which was runner-up for **Gooole Cloud Developer Challenge 2013**, India zone.
+- Developed [Ptop](https://github.com/darxtrix/ptop), a task manager for Linux based systems. The project trended on GitHub for a week.
+- Developed [Makemymails](http://makemymails.com/), a Django app for automatic personalized mass mailing which was runner-up for **Gooole Cloud Developer Challenge 2013**, India zone.
 - Delivered a talk at **PyCon( National Conference of Python Programming Language ), India 2014** on the tools required to build *Human Computer Interaction projects* with Python. Talk [link](https://www.youtube.com/watch?v=XP8SV42YcDo)
 
 Apart from this, I have many projects in Python, JavaScript, Node etc. Personal information:
 
-- Handle : black-perl
-- Blog : http://black-perl.in
-- GitHub : https://github.com/black-perl
+- Handle : black-perl [for GSoC only]
+- Blog : http://darxtrix.in
+- GitHub : https://github.com/darxtrix
 - Email : ankush.sharma.ece12@iitbhu.ac.in
-- Phone : +91-8081172177
-- Resume : https://drive.google.com/file/d/0BzBEcKK1FPOqblZhZ0JsQUtqX0ZhbW9Sam1WZEdJUkhYZE5B/view
