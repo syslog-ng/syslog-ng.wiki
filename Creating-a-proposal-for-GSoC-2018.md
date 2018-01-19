@@ -1,4 +1,4 @@
-Creating a proposal for GSoC 2016
+Creating a proposal for GSoC 2018
 --------------------------------
 
 1. Write a brief description about the project. A few sentences will be enough.
