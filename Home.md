@@ -15,7 +15,7 @@ Contents
 * [Google Summer of Code 2018][gsoc:2018]
   - [Idea page][gsoc:2018:ideas]
   - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2018-Student-Guideline)
-  - [Proposals](https://github.com/balabit/syslog-ng/wiki/GSoC2018-Proposals)
+  - [Proposals](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposals)
 * [Google Summer of Code 2016][gsoc:2016]
   - [Idea page][gsoc:2016:ideas]
   - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Student-Guideline)
