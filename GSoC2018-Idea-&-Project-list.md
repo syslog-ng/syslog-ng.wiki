@@ -68,9 +68,9 @@ See the existing ideas below.
 Submitting a proposal
 ---------------------
 
-To submit your proposal, create a new Wiki page for it, as described [in the GSoC 2018 Proposals][wiki:gsoc2016:proposal] document. Do not forget to also record your proposal on the [Google Summer of Code page](https://summerofcode.withgoogle.com) by posting a link to the previously created Wiki page.
+To submit your proposal, create a new Wiki page for it, as described [in the GSoC 2018 Proposals][wiki:gsoc2018:proposal] document. Do not forget to also record your proposal on the [Google Summer of Code page](https://summerofcode.withgoogle.com) by posting a link to the previously created Wiki page.
 
-[wiki:gsoc2016:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC2018-Proposals
+[wiki:gsoc2018:proposal]: https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposals
 
 ------------------------------------------------------------------------
 Ideas
