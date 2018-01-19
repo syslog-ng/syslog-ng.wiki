@@ -10,7 +10,7 @@ If you want to participate in syslog-ng GSoC occasion you should do the followin
 
 5) After you choosed a project you can fill our [Student Application Form](http://bit.ly/2DOlwBd). We can accept only students who filled the Application Form
 
-6) Before you submit a proposal, please read our descriptions about [what we expect in a proposal](https://github.com/balabit/syslog-ng/wiki/GSoC-2018:-How-to-create-a-great-proposal)
+6) Before you submit a proposal, please read our descriptions about [what we expect in a proposal](https://github.com/balabit/syslog-ng/wiki/Creating-a-proposal-for-GSoC-2018)
 
 7) To submit a proposal, please create a new Wiki page for it, as described [here](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposals), and don't forget to record it on summerofcode with google page, with a link back to the created wiki page.
 
