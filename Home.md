@@ -3,14 +3,19 @@ Welcome to the syslog-ng wiki!
 
 This is a growing collection of information regarding various aspects
 of syslog-ng, and also a place to list and coordinate efforts like our
-[Google Summer of Code participation][gsoc:2016].
+[Google Summer of Code participation][gsoc:2018].
 
  [gsoc:2014]: https://github.com/balabit/syslog-ng/wiki/GSoC2014
  [gsoc:2015]: https://github.com/balabit/syslog-ng/wiki/GSoC2015
  [gsoc:2016]: https://github.com/balabit/syslog-ng/wiki/GSoC2016
+ [gsoc:2018]: https://github.com/balabit/syslog-ng/wiki/GSoC2018
 
 Contents
 --------
+* [Google Summer of Code 2018][gsoc:2018]
+  - [Idea page][gsoc:2018:ideas]
+  - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2018-Student-Guideline)
+  - [Proposals](https://github.com/balabit/syslog-ng/wiki/GSoC2018-Proposals)
 * [Google Summer of Code 2016][gsoc:2016]
   - [Idea page][gsoc:2016:ideas]
   - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2016-Student-Guideline)
@@ -27,6 +32,7 @@ Contents
 * [Jenkins CI (Kira)][jenkins]
 * [[Cross-compile syslog-ng]]
 
+ [gsoc:2018:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2018-Idea-&-Project-list
  [gsoc:2016:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Idea-&-Project-list
  [gsoc:2015:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Idea-&-Project-list
  [gsoc:2015:proposals]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposals
