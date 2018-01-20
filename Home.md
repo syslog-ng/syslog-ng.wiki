@@ -27,8 +27,6 @@ Contents
 * [Google Summer of Code 2014][gsoc:2014]
   - [Idea page][gsoc:2014:ideas]
   - [Proposals][gsoc:2014:proposals]
-* [OSE Maintenance Workflow][ose:maintenance_workflow]
-* [Statistics][statistics]
 * [Jenkins CI (Kira)][jenkins]
 * [[Cross-compile syslog-ng]]
 
@@ -38,7 +36,5 @@ Contents
  [gsoc:2015:proposals]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Proposals
  [gsoc:2014:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Idea-&-Project-list
  [gsoc:2014:proposals]: https://github.com/balabit/syslog-ng/wiki/GSoC2014-Proposals
- [statistics]: https://github.com/balabit/syslog-ng/wiki/Statistics
- [ose:maintenance_workflow]: https://github.com/balabit/syslog-ng/wiki/OSE-maintenance-workflow
  [universe:qpa-2015]: https://github.com/balabit/syslog-ng/wiki/QPA---2015
  [jenkins]: https://github.com/balabit/syslog-ng/wiki/Jenkins-CI-(Kira)
