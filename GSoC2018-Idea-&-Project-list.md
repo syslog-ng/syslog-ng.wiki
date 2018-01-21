@@ -3,11 +3,15 @@ Table of contents
 
 1. [Guidelines](#guidelines)
 
-  1. [Hosting, license and other bits of information](#hosting-license-and-other-bits-of-information)
-  2. [Adding a new idea](#adding-a-new-idea)
-  3. [Submitting a proposal](#submitting-a-proposal)
+    1. [Hosting, license and other bits of information](#hosting-license-and-other-bits-of-information)
+    2. [Adding a new idea](#adding-a-new-idea)
+    3. [Submitting a proposal](#submitting-a-proposal)
 
 2. [Ideas](#ideas)
+
+    1. [Crypto parser](#crypto-parser)
+    2. [Queue interface](#queue-interface)
+
 
 [gh:algernon]: https://github.com/algernon
 [gh:kokan]: https://github.com/kokan
@@ -76,3 +80,49 @@ To submit your proposal, create a new Wiki page for it, as described [in the GSo
 Ideas
 =====
 
+
+### Crypto parser
+**Brief description**
+
+With syslog-ng it is possible to make different type of manipulation on part of the log message, even apply hash function to hide the original information. But the hash function is a not reversible function.  The goal of this project is to create a plugin that makes it possible to encrypt or decrypt part of the log message. 
+
+**Proposed by**: [Kokan][gh:kokan]
+
+**Difficulty**: Easy-Medium
+
+**Deliverables of the project**:
+ * A new module that gives the above functionality
+
+**Desirable skills**:
+ * Familiarity with cryptography (but not required)
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended)
+
+**What the student will learn**:
+ * Cryptography in practice
+ * Basic Bison & Flex skills, an introduction into writing parsers and grammars.
+ * Working with an existing, well-established software project
+
+
+### Queue interface
+**Brief description**
+
+The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project that through the implementation of an alternative to the disk queue also an interface should be determined. There are a few possibility to choose from: redis, sqlite, etc.
+
+**Proposed by**: [Kokan][gh:kokan]
+
+**Difficulty**: Medium
+
+**Deliverables of the project**:
+ * A plugin that implements an alternative destination queue
+ * An interface for the destination queue
+
+**Desirable skills**:
+ * Familiarity with ACID
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended)
+
+**What the student will learn**:
+ * Working with an existing, well-established software project
+ * Knowledge about a chosen database
+ 
