@@ -12,6 +12,7 @@ Table of contents
     1. [Crypto parser](#crypto-parser)
     2. [Queue interface](#queue-interface)
     3. [Http batch sending](#http-batch-sending)
+    4. [Administration/Operations improvements](#administrationoperations-improvements)
 
 
 [gh:algernon]: https://github.com/algernon
@@ -158,3 +159,32 @@ There are destinations - such as Splunk - that are capable of recieving multiple
  * Using libcurl library
  * Working with an existing, well-established software project
 
+### Administration/Operations Improvements
+
+**Brief description**
+
+While there are many features one could implement for syslog-ng, there is one area which could use some love, and a pair of caring hands: administration and operations. The goal of this project is to make it easier to administer and operate syslog-ng, by implementing features, or tools to help with this. This may include such things as adding support for OpenBSD's `sendsyslog()` to the `system()` source, or making it possible to (optionally) auto-reload the configuration when it changed on disk, or storing the unparsed configuration in memory, and allowing the administrator to dump it. There may well be many more ways in which syslog-ng could become even easier, and friendlier towards people who run it.
+
+**Proposed by**: [Gergely Nagy][gh:algernon]
+
+**Mentor**: TBD
+
+**Difficulty**: Easy-Medium
+
+**Deliverables of the project**:
+ * Support for OpenBSD's `sendsyslog()` in the `system()` source.
+ * Optional configuration auto-reloading.
+ * Storing the configuration in memory, with a way to dump it (via `syslog-ng-ctl`, for example).
+ * Tools to compare the running configuration, and the one on disk.
+
+**Desirable skills**:
+ * Some experience in operating syslog-ng, or similar software.
+ * Basic understanding of system administration and maintenance.
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended).
+
+**What the student will learn**:
+ * Working with an existing, well-established software project.
+ * Running and maintaining syslog-ng as an administrator.
+ * Face challenges related to reloading a running daemon's configuration: failure cases, how to handle them, etc.
+ * Working with system administrators, writing features and tools that make their job easier. In short, writing software that is easy to run.
