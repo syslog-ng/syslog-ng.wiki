@@ -11,11 +11,13 @@ Table of contents
 
     1. [Crypto parser](#crypto-parser)
     2. [Queue interface](#queue-interface)
+    3. [Http batch sending](#http-batch-sending)
 
 
 [gh:algernon]: https://github.com/algernon
 [gh:kokan]: https://github.com/kokan
 [gh:lbudai]: https://github.com/lbudai
+[gh:bazsi]: https://github.com/bazsi
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
 [sng-gitter]: https://gitter.im/balabit/syslog-ng
 
@@ -80,13 +82,14 @@ To submit your proposal, create a new Wiki page for it, as described [in the GSo
 Ideas
 =====
 
-
 ### Crypto parser
 **Brief description**
 
-With syslog-ng it is possible to make different type of manipulation on part of the log message, even apply hash function to hide the original information. But the hash function is a not reversible function.  The goal of this project is to create a plugin that makes it possible to encrypt or decrypt part of the log message. 
+With syslog-ng it is possible to make different type of manipulation on part of the log message, even apply hash function to hide the original information. But the hash function is a not reversible function.  The goal of this project is to create a plugin that makes it possible to encrypt or decrypt part of the log message.
 
 **Proposed by**: [Kokan][gh:kokan]
+
+**Mentor**: [Kokan][gh:kokan]
 
 **Difficulty**: Easy-Medium
 
@@ -100,16 +103,18 @@ With syslog-ng it is possible to make different type of manipulation on part of 
 
 **What the student will learn**:
  * Cryptography in practice
+ * How to write a module in syslog-ng
  * Basic Bison & Flex skills, an introduction into writing parsers and grammars.
- * Working with an existing, well-established software project
 
 
 ### Queue interface
 **Brief description**
 
-The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project that through the implementation of an alternative to the disk queue also an interface should be determined. There are a few possibility to choose from: redis, sqlite, etc.
+The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project that through the implementation of an alternative to the disk queue also an interface should be determined. There are a few possiblity to choose from: redis, sqlite, etc.
 
 **Proposed by**: [Kokan][gh:kokan]
+
+**Mentor**: [Kokan][gh:kokan]
 
 **Difficulty**: Medium
 
@@ -122,7 +127,34 @@ The syslog-ng has a queue for destinations, that has a current implementation as
  * Familiarity with the C language (deep knowledge not required, but C
    coding experience is strongly recommended)
 
+**What the student wiill learn**:
+ * Knowledge about a choosen database
+ * How to avoid message loss with saving into database
+ * How syslog-ng destination queue works
+
+
+### Http batch sending
+**Brief description**
+
+There are destinations - such as Splunk - that are capable of recieving multiple messages per http request, but both of the syslog-ng http destination solution  (libcurl and Java) is now limited to one message per request. The task of this project would be to imporve the libcurl based http destination with batch sending.
+
+**Proposed by**: [Balazs Scheidler][gh:bazsi]
+
+**Mentor**: [Kokan][gh:kokan]
+
+**Difficulty**: Medium
+
+**Deliverables of the project**:
+ * Batch sending optinos for the http destination
+ * Possible way to implement batch sending for other threaded destinations
+
+**Desirable skills**:
+ * Knowledge about Http protocol
+ * Familiarity with the C language (deep knowledge not required, but C
+   coding experience is strongly recommended)
+
 **What the student will learn**:
+ * Working with threaded C
+ * Using libcurl library
  * Working with an existing, well-established software project
- * Knowledge about a chosen database
- 
+
