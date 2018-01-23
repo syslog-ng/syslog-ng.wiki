@@ -205,9 +205,9 @@ Tasks:
  * performance measurement (ODBC vs. libdbi)
  * Debian packaging of the new driver
 
-**Proposed by: [Laszlo Budai][gh:lbudai]**
+**Proposed by:** [Laszlo Budai][gh:lbudai]
 
-**Mentor: [Laszlo Budai][gh:lbudai] ( co-mentor: [Furiel][gh:furiel], [Kokan][gh:kokan] )**
+**Mentor:** [Laszlo Budai][gh:lbudai] ( co-mentor: [Furiel][gh:furiel], [Kokan][gh:kokan] )
 
 **Difficulty: Easy-Medium**
 
@@ -236,9 +236,9 @@ Tasks:
  * implement the native Elastic destination driver
  * Debian packaging of the destination driver
 
-**Proposed by: [Laszlo Budai][gh:lbudai]**
+**Proposed by:** [Laszlo Budai][gh:lbudai]
 
-**Mentor: [Laszlo Budai][gh:lbudai] (co-mentor: [Kokan][gh:kokan])** 
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: [Kokan][gh:kokan])
 
 **Difficulty: medium**
 
