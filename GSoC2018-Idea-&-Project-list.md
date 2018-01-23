@@ -114,11 +114,11 @@ With syslog-ng it is possible to make different type of manipulation on part of 
 ### Queue interface
 **Brief description**
 
-The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project that through the implementation of an alternative to the disk queue also an interface should be determined. There are a few possiblity to choose from: redis, sqlite, etc.
+The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project that through the implementation of an alternative to the disk queue also an interface should be determined.
 
 **Proposed by**: [Kokan][gh:kokan]
 
-**Mentor**: [Kokan][gh:kokan]
+**Mentor**: [Kokan][gh:kokan] (co-mentor: [Laszlo Budai][gh:lbudai])
 
 **Difficulty**: Medium
 
