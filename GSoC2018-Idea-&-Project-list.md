@@ -127,12 +127,12 @@ The syslog-ng has a queue for destinations, that has a current implementation as
  * An interface for the destination queue
 
 **Desirable skills**:
- * Familiarity with ACID
+ * Familiarity with queueing techniques (AMQP, etc...)
  * Familiarity with the C language (deep knowledge not required, but C
    coding experience is strongly recommended)
 
-**What the student wiill learn**:
- * Knowledge about a choosen database
+**What the student will learn**:
+ * How to implement a syslog-ng module
  * How to avoid message loss with saving into database
  * How syslog-ng destination queue works
 
