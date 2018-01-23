@@ -14,6 +14,7 @@ Table of contents
     3. [Http batch sending](#http-batch-sending)
     4. [Administration/Operations improvements](#administrationoperations-improvements)
     5. [ODBC destination driver](#odbc-destination-driver)
+    6. [ElasticSearch destination: native (C) REST API](#elasticsearch-destination-nativec-rest-api)
 
 
 [gh:algernon]: https://github.com/algernon
@@ -208,7 +209,7 @@ Tasks:
 
 **Mentor: [Laszlo Budai][gh:lbudai] ( co-mentor: [Furiel][gh:furiel] )**
 
-**Difficulty: Medium**
+**Difficulty: Easy-Medium**
 
 **Deliverables of the project:**
  * Support a wider range of databases
@@ -223,3 +224,34 @@ Tasks:
  * how to implement a syslog-ng destination driver
  * how to use SQL destinations in syslog-ng
  * ODBC, unixodbc
+
+### ElasticSearch destination: native(C) REST API
+**Brief description**
+
+The goal is to support delivery of log messages to ElasticSearch without depending on Java.
+
+Tasks:
+
+ * implement a REST ElasticSearch client in C (libcurl based)
+ * implement the native Elastic destination driver
+ * Debian packaging of the destination driver
+
+**Proposed by: [Laszlo Budai][gh:lbudai]**
+
+**Mentor: [Laszlo Budai][gh:lbudai]**
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * Make it easier to log collectors to deliver messages directly into ElasticSearch
+ * Develop a REST client library for ElasticSearch
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Basic familiarity with ElasticSearch REST API
+
+**What the student will learn:**
+ * how to implement a REST client in the C programming language
+ * how to implement a syslog-ng destination driver
+ * ElasticSearch REST API
