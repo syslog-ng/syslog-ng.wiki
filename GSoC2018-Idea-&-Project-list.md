@@ -13,6 +13,7 @@ Table of contents
     2. [Queue interface](#queue-interface)
     3. [Http batch sending](#http-batch-sending)
     4. [Administration/Operations improvements](#administrationoperations-improvements)
+    5. [ODBC destination driver](#odbc-dest-driver)
 
 
 [gh:algernon]: https://github.com/algernon
@@ -188,3 +189,35 @@ While there are many features one could implement for syslog-ng, there is one ar
  * Running and maintaining syslog-ng as an administrator.
  * Face challenges related to reloading a running daemon's configuration: failure cases, how to handle them, etc.
  * Working with system administrators, writing features and tools that make their job easier. In short, writing software that is easy to run.
+
+### ODBC destination driver
+**Brief description**
+
+The goal is to connect to database servers that are directly not supported by syslog-ng. Not only the traditional SQL databases have ODBC drivers, some of the BigData players also have.
+
+Part of the task is to provide a detailed performance measurement.
+
+Tasks:
+
+ * implement ODBC destination driver
+ * performance measurement (ODBC vs. libdbi)
+
+**Proposed by: Laszlo Budai**
+
+**Mentor: Laszlo Budai ( co-mentor: Peter Kokai )**
+
+**Difficulty: Medium**
+
+**Deliverables of the project:**
+ * Support a wider range of databases
+ * Eliminate libdbi-dependency
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Basic familiarity with ODBC
+
+**What the student will learn:**
+ * how to implement a syslog-ng destination driver
+ * how to use SQL destinations in syslog-ng
+ * ODBC, unixodbc
