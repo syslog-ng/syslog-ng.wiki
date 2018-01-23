@@ -20,6 +20,7 @@ Table of contents
 [gh:kokan]: https://github.com/kokan
 [gh:lbudai]: https://github.com/lbudai
 [gh:bazsi]: https://github.com/bazsi
+[gh:furiel]: https://github.com/furiel
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
 [sng-gitter]: https://gitter.im/balabit/syslog-ng
 
@@ -202,9 +203,9 @@ Tasks:
  * implement ODBC destination driver
  * performance measurement (ODBC vs. libdbi)
 
-**Proposed by: Laszlo Budai**
+**Proposed by: [Laszlo Budai][gh:lbudai]**
 
-**Mentor: Laszlo Budai ( co-mentor: Peter Kokai )**
+**Mentor: [Laszlo Budai][gh:lbudai] ( co-mentor: [Furiel][gh:furiel] )**
 
 **Difficulty: Medium**
 
