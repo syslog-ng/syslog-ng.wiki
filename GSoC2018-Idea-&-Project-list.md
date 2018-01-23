@@ -93,7 +93,7 @@ With syslog-ng it is possible to make different type of manipulation on part of 
 
 **Proposed by**: [Kokan][gh:kokan]
 
-**Mentor**: [Kokan][gh:kokan]
+**Mentor**: [Kokan][gh:kokan] (co-mentor: [Budai Laszlo][gh:lbudai])
 
 **Difficulty**: Easy-Medium
 
@@ -144,7 +144,7 @@ There are destinations - such as Splunk - that are capable of recieving multiple
 
 **Proposed by**: [Balazs Scheidler][gh:bazsi]
 
-**Mentor**: [Kokan][gh:kokan]
+**Mentor**: [Kokan][gh:kokan] (co-mentor: [Laszlo Budai][gh:lbudai])
 
 **Difficulty**: Medium
 
@@ -170,7 +170,7 @@ While there are many features one could implement for syslog-ng, there is one ar
 
 **Proposed by**: [Gergely Nagy][gh:algernon]
 
-**Mentor**: TBD
+**Mentor**: [Laszlo Budai][gh:lbudai] (co-mentor: [Kokan][gh:kokan])
 
 **Difficulty**: Easy-Medium
 
@@ -207,7 +207,7 @@ Tasks:
 
 **Proposed by: [Laszlo Budai][gh:lbudai]**
 
-**Mentor: [Laszlo Budai][gh:lbudai] ( co-mentor: [Furiel][gh:furiel] )**
+**Mentor: [Laszlo Budai][gh:lbudai] ( co-mentor: [Furiel][gh:furiel], [Kokan][gh:kokan] )**
 
 **Difficulty: Easy-Medium**
 
@@ -238,7 +238,7 @@ Tasks:
 
 **Proposed by: [Laszlo Budai][gh:lbudai]**
 
-**Mentor: [Laszlo Budai][gh:lbudai]**
+**Mentor: [Laszlo Budai][gh:lbudai] (co-mentor: [Kokan][gh:kokan])** 
 
 **Difficulty: medium**
 
