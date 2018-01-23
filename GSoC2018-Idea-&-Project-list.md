@@ -202,6 +202,7 @@ Tasks:
 
  * implement ODBC destination driver
  * performance measurement (ODBC vs. libdbi)
+ * Debian packaging of the new driver
 
 **Proposed by: [Laszlo Budai][gh:lbudai]**
 
