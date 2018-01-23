@@ -13,7 +13,7 @@ Table of contents
     2. [Queue interface](#queue-interface)
     3. [Http batch sending](#http-batch-sending)
     4. [Administration/Operations improvements](#administrationoperations-improvements)
-    5. [ODBC destination driver](#odbc-dest-driver)
+    5. [ODBC destination driver](#odbc-destination-driver)
 
 
 [gh:algernon]: https://github.com/algernon
