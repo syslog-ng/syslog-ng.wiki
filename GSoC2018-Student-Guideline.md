@@ -2,7 +2,7 @@ If you want to participate in syslog-ng GSoC occasion you should do the followin
 
 1) We have a [gitbook](https://www.gitbook.com/book/syslog-ng/getting-started/details), about how to work with syslog-ng, please read it. If you find some issues in it, please let us know about these.
 
-2) Please checkout the [syslog-ng](https://github.com/balabit/syslog-ng) from the github, and build it. If something isn't clean, or you faced with a problem, ask on the [syslog-ng mail lists](https://lists.balabit.hu/mailman/listinfo/syslog-ng)
+2) Please checkout the [syslog-ng](https://github.com/balabit/syslog-ng) from the github, and build it. If something isn't clean, or you faced with a problem, ask on the [syslog-ng mail lists](https://lists.balabit.hu/mailman/listinfo/syslog-ng) .
 
 3) (optional, who does this, will have advantage in selection) Pick an easy bug in syslog-ng, and try to solve it, or contribute something worth.
 
