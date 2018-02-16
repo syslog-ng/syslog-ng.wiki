@@ -149,7 +149,7 @@ There are destinations - such as Splunk - that are capable of recieving multiple
 **Difficulty**: Medium
 
 **Deliverables of the project**:
- * Batch sending optinos for the http destination
+ * Batch sending options for the http destination
  * Possible way to implement batch sending for other threaded destinations
 
 **Desirable skills**:
