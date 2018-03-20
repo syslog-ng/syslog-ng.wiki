@@ -39,8 +39,8 @@ Regarding to cryptography, I think that it is sufficient to know well how the ma
 23/04 - 14/05:
 
 * Increase familiar with the mentor and the community.
-* Improve my knowledge of syslog-ng usage and configuration.
-* Learn how syslog-ng source code works and the basis to write a module.
+* Improve my knowledge of syslog-ng source code and usage.
+* Learn how to write a syslog-ng module.
 
 14/05 - 28/05:
 
