@@ -1,0 +1,160 @@
+** Project Description:
+In Syslog-ng, there are solutions implemented for sending logs to ElasticSearch in Java. In this project, we need to implement a destination driver which will be written in C and can send logs to ElasticSearch without depending on other languages like Java. This driver should be built using libcurl which is a highly portable transfer library that provides APIs in C for sending messages using various protocols like http(s), ftp(s), Telnet etc.
+
+** Benefits of the Project:
+Syslog-ng is written in C hence, it would give a better support by using the native language. This driver’s performance can be made fast as C is a super fast language. 
+
+** Goals of the project:
+- A REST ElasticSearch client in C (libcurl based).
+- Make it easier to log collectors to deliver messages directly to ElasticSearch.
+- During the process, if Syslog-ng is interrupted or restarted, the driver should deliver messages from where it stopped i.e. there must be a checkpoint.
+- Message loss should be extremely low.
+- Debian packaging of the destination driver.
+
+** Motivation:
+I am proficient in C programming as it was my first language and have worked with Elastic Stack in my projects which are mentioned in my resume. More importantly, I have developed a REST API in Django for a Blog Engine. Also, during my internship at Bloombench, I had built a data structure which that parses terabytes of log files, logically splits the data, and stores it using indexing. My implementation reduced the run time by 70%. With a strong background in analytics and programming, I am interested in working with Syslog-ng for implementing optimal solutions and hence GSoC 2018 is the perfect place for it. GSoC provides a platform for engaging with the open source community and also learning industry-level software development. I had targeted two projects - http batch sending and this one. I chose this because of my familiarity with the concept and technology stack.
+ 
+** Skills:
+|Skill|Proficiency|
+|---+---|
+|C|Proficient|
+|---+---|
+|ElasticSearch REST API|Familiar|
+|---+---|
+|Syslog-ng|Beginner (improving) - one Pull Request completed|
+|---+---|
+|Git|Proficient|
+
+
+
+** Project Implementation:
+The following HTTP methods are most commonly used.
+|Method|Description|
+|---+---|
+|GET|Provides a read-only access to a resource.|
+|---+---|
+|PUT| Used to create a new resource.|
+|---+---|
+|DELETE|Used to remove a resource.|
+|---+---|
+|POST|Used to update an existing resource or create a new resource.|
+
+*** Driver Functionalities (Main ones):
+The Syslog-ng application sends the log messages to the Elasticsearch client library, which forwards the data to the Elasticsearch nodes. Once the application is started and the first message arrives, the driver sends the init request to the elastic nodes. If the acknowledgment is not received then it sends a request again after a time interval.
+
+- One by one: One message is sent in a single API call. It is the most reliable but slow way of transfer. The driver sends the message again in case of failure.
+- Batches: Multiple messages are sent in a single API call. This message is relatively fast but data loss is possible.  
+- Disk buffer: To avoid message loss, we store the messages in the disk buffer in case of system failure. We can specify parameters like size of the buffer.
+- Monitor Health: We can have a check over the health of the elastic cluster, indices etc.
+
+ElasticSearch provides a variety of APIs for data analysis - Document API, Search API, Indices API, cat API and Cluster API. Out of all these, I think we need to concentrate on Document APIs. Cat API too for some purposes. These APIs are used for implementing the functionalities stated above.
+
+*** Document API: 
+- This category of APIs is used for handling documents in Elasticsearch. 
+- Provides functionalities like indexing, get, delete, reindexing.
+Use in Functionalities: 
+- The Index API in this category can be used to send messages one by one.
+- The Bulk API in the multi-document API can be used to send batches of messages.
+
+*** Cat API:
+- Returns data in a more user-friendly format.
+- Provides functions like Indices, Node, Health.
+- Indices: Gives us access to information and metrics regarding our indices.
+- Node: Provides an overview of the indices health.
+- Health: Get info about ElasticSearch Nodes.
+Use in Functionalities: 
+- These methods can be used in the health analysis functionality of the driver.
+
+*** Communicating with REST API:
+CURL (Client for URLs)  provides interfaces for transferring data using various protocols. Libcurl provides an API which can be used in C. We are going to use libcurl for communicating with the ElasticSearch REST API.
+
+** Timeline:
+
+*** April to 14th May:
+- Getting acquainted with Syslog-ng by making more contributions.
+- Understanding the codebase in detail.
+- Increasing community bonding especially with mentor and co-mentor.
+- Making a detailed design of the project.
+- Setting up the development environment.
+
+*** 15th May to 31th May:
+- Get a set of features that should be implemented.
+- Implement basic features in the driver.
+- Setting up ElasticSearch and testing the implementation with REST API.
+- Testing the driver with dummy data.
+- Milestone: Driver should be able to communicate with the REST API without any interruption.
+
+*** 1st June to 15th June:
+- Start implementing the remaining features.
+- Integrating the driver with Syslog-ng thoroughly.
+- Test the driver with Syslog-ng.
+- Get feedback from the mentor.
+- Milestone: At the end of this phase, the driver should be compatible and work well with Syslog-ng.
+
+
+*** 15th June to 20th June:
+- Midterm Evaluation
+
+*** 20th June to 10th July:
+- Implement any remaining feature.
+- Meeting with the mentor and co-mentor about the present and future work.
+- Find design loopholes and fix them.
+- Keep testing the add-on code.
+- End to end testing.
+- Get review.
+- Milestone: The project should be 90% complete with the code reviewed.
+
+*** 10th July to 20th July:
+- Implement or fix any additional feature, bug or requirement that arise in the meetings and discussions.
+- Documentation of the driver.
+- Debian packaging of the driver.
+- Milestone: 100% complete project with documentation and packaging.
+
+*** 20th July to 1st August:
+- I have kept 10 days as a buffer in case any delay or additional requirements arise then we will be able to utilize this period.
+
+*** 1st August to 6th August:
+- Project Presentation.
+- Final release.
+
+** Why me?
+I have worked with 3 companies (Nvidia, Reliance, Bloombench), hence I have a strong experience in working with large code bases. I am also proficient with Version Control Systems like Git. I studied the Syslog-ng git book and set up the environment. Other than studying the tool, I got my Pull Request accepted - https://github.com/balabit/syslog-ng/pull/1903. Moreover, I have experience in working with ElasticSearch and REST APIs. With this background, I think I would be apt for this project.
+
+** What other things I will be doing during GSoC (vacation, exams, travel)?
+As I would complete my engineering in May, I would be absolutely free in June, July, and August. I would be going to the USA for my Master’s Degree at the end of August but I am sure that it won’t affect the project. Even If  I had to, I would from there.
+
+- Personal Details
+- Name: Videet Singhai
+- Email: videetssinghai@gmail.com
+- Telephone: +91 9594953660
+- Country of residence: India
+- Location: Mumbai, India
+- Timezone: India Standard Time (IST)
+- Primary language: English
+- Resume - [[http://bit.ly/2tWI95]]
+- Linkedin - [[https://www.linkedin.com/in/videetssinghai/]]
+- Github - [[https://github.com/videetssinghai]]
+ 
+ 
+** Work/Internship Experience
+
+*** Intern at Nvidia
+This was the best time of my work experience. I worked with an extremely Agile team (GeForce Experience) for developing game optimization features for GFE client which was written in AngularJS and C++. I developed modular services that run efficiently without affecthe UI thread. I also implemented APIs for fetching gaming videos based on user gaming history and interests.
+
+*** Software Engineering Intern at Bloombench                                                   
+This was my first internship and learnt good quality coding skills. I developed a Data structure using Spring Boot and Hibernate which reduced the search complexity by 70% and provides easy real-time analysis of server logs. My work also revolved around AngularJS where I implemented the service layer of the admin panel.
+
+*** Team Lead at Reliance (IEEE)                                                  
+I was appointed as the team lead for a project - Interthrone which was an online National level IoT competition hosted by Reliance. My responsibilities included designing the entire architecture of the backend (Laravel) and writing some secure scripts in front-end. I contributed building the Super-Admin Panel as well as the Jury Panel in this project.
+
+** Research Experience
+
+*** Live Virtual Machine Migration in Cloudlets using Multipath TCP - published in IEEE 
+A nearby virtual machine (VM) based cloudlets proposed for mobile cloud computing (MCC) to enhance the performance of real-time resource-intensive mobile applications. I am trying to apply this concept in fog computing, where a service running in a Fog can be migrated from one edge device to another as the mobile user moves from one area to another Also working to improve the offloading time during the VM migration.
+Technologies used - KVM, NFS, GlusterFS
+
+*** A Distributed Application To Maximize The Rate Of File Sharing In And Across Local Networks description - published in Springer
+This distributed application manages file sharing in a way that the required file, found on one or more computers, is shared in pieces via distinct lines with independent bandwidth. It speeds up the download drastically in places like universities and corporate offices, where a densely connected LAN system exists.
+Technologies used - Python, Linux, Sockets
+
+
