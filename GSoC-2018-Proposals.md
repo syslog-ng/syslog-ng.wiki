@@ -15,3 +15,4 @@ Submitted proposals
 -------------------
 
 [MagicGreenDragon - Crypto-parser](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Crypto-parser-(MagicGreenDragon))
+[videetssinghai - Elastic destination, libcurl based](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Elastic-destination,-libcurl-based--(videetssinghai))
