@@ -1,5 +1,3 @@
-## GSoC 2018 Proposal: Crypto Parser (masonlieu) ##
-
 ### Introduction ###
 The Crypto Parser project is the design and implementation of a module that allows for the encryption and decryption of log messages. With its current options, syslog-ng can hash a part of the log message to hide confidential information. However, the one-way properties of hash functions make it inconvenient for users who have access rights view the data. An encryption and decryption module will let users debug, manage, and view data based on their access privileges with the added security benefits of encryption over hashing.
 
