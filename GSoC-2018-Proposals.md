@@ -20,4 +20,4 @@ Submitted proposals
 
 [Mehul Prajapati - Queue Interface](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Queue-interface-(Mehul-Prajapati))
 
-[masonlieu - Crypto Parser](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Crypto-Parser-(masonlieu))
+[GSoC 2018 Proposal: Crypto Parser (masonlieu)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Crypto-Parser-(masonlieu))
