@@ -79,17 +79,17 @@ CURL (Client for URLs)  provides interfaces for transferring data using various 
 
 *** 15th May to 31th May:
 - Get a set of features that should be implemented.
-- Implement basic features in the driver.
+- Implement basic features in the client library.
 - Setting up ElasticSearch and testing the implementation with REST API.
-- Testing the driver with dummy data.
+- Testing the implementation with dummy data.
 - Milestone: Driver should be able to communicate with the REST API without any interruption.
 
 *** 1st June to 15th June:
 - Start implementing the remaining features.
-- Integrating the driver with Syslog-ng thoroughly.
-- Test the driver with Syslog-ng.
+- Integrating the library with Syslog-ng thoroughly.
+- Test the implementation with Syslog-ng.
 - Get feedback from the mentor.
-- Milestone: At the end of this phase, the driver should be compatible and work well with Syslog-ng.
+- Milestone: At the end of this phase, the elastic destination should be compatible and work well with Syslog-ng.
 
 
 *** 15th June to 20th June:
@@ -106,7 +106,7 @@ CURL (Client for URLs)  provides interfaces for transferring data using various 
 
 *** 10th July to 20th July:
 - Implement or fix any additional feature, bug or requirement that arise in the meetings and discussions.
-- Documentation of the driver.
+- Documentation of the project.
 - Debian packaging of the driver.
 - Milestone: 100% complete project with documentation and packaging.
 
