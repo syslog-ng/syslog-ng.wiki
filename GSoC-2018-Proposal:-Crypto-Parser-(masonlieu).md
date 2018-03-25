@@ -87,3 +87,5 @@ Knowledge areas required for the success of the project are:
 
 **Future Work**
 * After the completion of Google Summer of Code 2018, I would want to continue to be involved with the Crypto Parser. I would like to continue making bug fixes, changes, and optimizations as needed to the project. After the opportunity to work with a mentor on this module, I would like to try my hand at contributing to existing or new projects with syslog-ng and continue to stay involved with open source development.
+
+Comments, questions, and feedback can be directed to my email: Lieu.h.m@gmail.com
