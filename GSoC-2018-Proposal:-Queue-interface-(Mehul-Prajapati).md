@@ -6,6 +6,7 @@ I have 4+ years of professional work experience in C and Python. I have delivere
 - Github: https://github.com/mehul-m-prajapati
 - Linkedin: https://www.linkedin.com/in/mehulmp/
 - Twitter: https://twitter.com/Mehul2802
+- Medium: https://medium.com/@Mehul2802
 
 ### Project overview
 
@@ -24,7 +25,7 @@ Firstly, I like to play with core data structures and algorithms in C. I have us
 - Implementation of a syslog-ng module
 - Familiarity with the C language
 
-### I familiar with
+### I am familiar with
 - C programming language (Ubuntu Linux platform)
 - AMQP
 - Core data structures such as arrays, linked list, stack, queue, hash
