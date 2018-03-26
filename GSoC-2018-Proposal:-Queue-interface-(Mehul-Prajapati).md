@@ -37,11 +37,11 @@ Firstly, I like to play with core data structures and algorithms in C. I have us
 
 ## Project timeline
 ### 23rd April - 14th May:
-- Increase familiarity with the mentor and the community.
-- Improve my knowledge of syslog-ng source code and usage.
+- Increase familiarity with the mentor and the community
+- Improve my knowledge of syslog-ng source code and usage
 
 ### 15th May - 31st May:
-- Learn how to write a syslog-ng module.
+- Learn how to write a syslog-ng module
 - Implementing the skeleton/initial code of Redis queue module
 - Integrate the working module
 
@@ -72,6 +72,6 @@ Firstly, I like to play with core data structures and algorithms in C. I have us
 - Complete the remaining tasks
 - Review both the code and the documentation
 
-### 6th Aug - 14 Aug:
+### 7th Aug - 14 Aug:
 - Submit final code
 - Submit final evaluation
