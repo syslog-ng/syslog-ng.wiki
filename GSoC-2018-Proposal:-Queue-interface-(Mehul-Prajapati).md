@@ -3,6 +3,7 @@ I'm Mehul Prajapati, a prospective student in **Masters of Applied Computer Scie
 
 I have 4+ years of professional work experience in C and Python. I have delivered more than 10 successful products in the software industry.
 
+- Email: mehulprajapati2802@gmail.com
 - Github: https://github.com/mehul-m-prajapati
 - Linkedin: https://www.linkedin.com/in/mehulmp/
 - Twitter: https://twitter.com/Mehul2802
