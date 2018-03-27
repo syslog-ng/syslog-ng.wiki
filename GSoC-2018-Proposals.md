@@ -16,6 +16,8 @@ Submitted proposals
 
 [MagicGreenDragon - Crypto-parser](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Crypto-parser-(MagicGreenDragon))
 
+[GSoC 2018 Proposal: ElasticSearch destination: native(C) REST API (definit3)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-ElasticSearch-destination:-native(C)-REST-API-(definit3))
+
 [GSoC 2018 Proposal: Elastic destination, libcurl based: Videet Singhai](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Elastic-destination,-libcurl-based--(videetssinghai))
 
 [GSoC 2018 Proposal: Queue Interface: Mehul Prajapati](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Queue-interface-(Mehul-Prajapati))
