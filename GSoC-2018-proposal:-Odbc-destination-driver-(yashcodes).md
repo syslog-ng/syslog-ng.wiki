@@ -1,8 +1,8 @@
-Gsoc 2018 project proposal - ODBC destination driver
+# Gsoc 2018 project proposal - ODBC destination driver
 
 
 
-About Me
+A# bout Me
 Username and Contact Information
  ● Name: Yashvardhan sharma 
  ● Time Zone: IST (UTC+5:30) 
