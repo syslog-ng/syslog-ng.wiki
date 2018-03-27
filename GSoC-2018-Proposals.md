@@ -33,3 +33,5 @@ Submitted proposals
 [GSoC 2018 Proposal: Odbc destination driver (yashcodes)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-proposal:-Odbc-destination-driver-(yashcodes)) 
 
 [GSoc 2018 Proposal : ElasticSearch destination: native (C) REST API (laveen)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal-:-ElasticSearch-destination:-native(C)-REST-API)
+
+[GSoc 2018 Proposal : Http batch sending (Markijan Kovalenko @qbend)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Http-batch-sending-(Markijan-Kovalenko-@qbend))
