@@ -1,4 +1,4 @@
-
+__
 
 
 
@@ -48,7 +48,7 @@ And I must say the main idea ( automatic log data management which is already  p
  
 ## Timeline
 
-*from here we start!!*
+_*from here we start!!*_
 
 ###  March 27 –April 22 
  Get more familiar with syslog-ng and explore its features.(Still doing)
