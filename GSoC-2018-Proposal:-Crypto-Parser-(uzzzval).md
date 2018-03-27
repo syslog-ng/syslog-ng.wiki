@@ -1,10 +1,10 @@
 ## About Me
 I am Ujjawal Sharma, currently a student at the Johns Hopkins University, Baltimore, MD, USA. I am pursuing my masters in Information Security and would be completing my education in December 2018. Before beginning my education at JHU, I had worked for 3 years as a Security Consultant with Deloitte. Apart from this, I also have an experience of close to 1.5 years working as an e-Commerce developer with Sapient Corporation. Mostly, my Development experience of 4 years have been in Java and Python, but I have a good knowledge and understanding of C as well. (I have a professional training of C and Data Structures from Hewlett Packard).
 
-Name: Ujjawal Sharma
-[LinkedIn](https://www.linkedin.com/in/ujjawal-sharma-87361b37/)
-[GitHub](https://github.com/uzzzval)
-[Facebook](https://www.facebook.com/sharma.ujjawal)
+Name: Ujjawal Sharma  
+[LinkedIn](https://www.linkedin.com/in/ujjawal-sharma-87361b37/)  
+[GitHub](https://github.com/uzzzval)  
+[Facebook](https://www.facebook.com/sharma.ujjawal)  
 
 
 ## syslog-ng 
