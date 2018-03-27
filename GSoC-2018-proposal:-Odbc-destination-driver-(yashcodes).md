@@ -1,4 +1,4 @@
-__
+* __
 
 
 
@@ -51,39 +51,39 @@ And I must say the main idea ( automatic log data management which is already  p
 _*from here we start!!*_
 
 ###  March 27 –April 22 
- Get more familiar with syslog-ng and explore its features.(Still doing)
- Try to understand and clear doubts mainly regarding part of codebase which enables syslog-ng to access databases like codebase of “afsql” and “afprog” modules to get a better idea to write a syslog-ng module .(still doing)
- Increase familiarity  with odbc.
+* Get more familiar with syslog-ng and explore its features.(Still doing)
+*  Try to understand and clear doubts mainly regarding part of codebase which enables syslog-ng to access databases like codebase of “afsql” and “afprog” modules to get a better idea to write a syslog-ng module .(still doing)
+*  Increase familiarity  with odbc.
 
 ###  April 23- May 14 
-  Continue to understand the codebase.
-  Increase community bonding.
-  Install unixodbc.
+*  Continue to understand the codebase.
+*   Increase community bonding.
+*   Install unixodbc.
   
  
 _From here <coding.fun_part> begins_
  _(fingers crossed..!!)_
  
 ### May 14- May 30
-Discuss project with mentor.
-Plan to write a module forming a destination(named as odbc destination) which will collect log messages and will also take care to send them to proper database by sending proper parameters to unixodbc driver manager which will load and unload proper odbc driver through which it  will send messages to the concerned database. 
- 
+* Discuss project with mentor.
+* Plan to write a module forming a destination(named as odbc destination) which will collect log messages and will also take care to send them to proper database by sending proper parameters to unixodbc driver manager which will load and unload proper odbc driver through which it  will send messages to the concerned database. 
+
 ### May 31-June 12
-Submit first evaluation.
-Start making the module.
+* Submit first evaluation.
+* Start making the module.
 
 ### June 13- July 8
-Continue making module.
-Continue discussing with mentor.
- 
+* Continue making module.
+* Continue discussing with mentor.
+
 _Time to do testing,finding bugs and fix them..!! (let shut the bug up)_
  
 ### July 8- July 30
-Take reviews from mentor.
-Write test cases.
-Fix bugs 
-Submit second evaluation
-Test the code in every possible way.
+* Take reviews from mentor.
+* Write test cases.
+* Fix bugs 
+* Submit second evaluation
+* Test the code in every possible way.
  
 
  
