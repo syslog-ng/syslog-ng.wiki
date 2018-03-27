@@ -4,10 +4,10 @@
 
 ## About Me
 ### Username and Contact Information
- ● Name: Yashvardhan sharma 
- ● Time Zone: IST (UTC+5:30) 
- ● Github id: yashcodes
- ● Email: sharmayashvardhan6@gmail.com 
+*  ● Name: Yashvardhan sharma 
+*  ● Time Zone: IST (UTC+5:30) 
+*  ● Github id: yashcodes
+*  ● Email: sharmayashvardhan6@gmail.com 
 
 
 ### Personal Background 
