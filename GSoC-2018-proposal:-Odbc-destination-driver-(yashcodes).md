@@ -61,8 +61,8 @@ _*from here we start!!*_
   Install unixodbc.
   
  
-From here <coding.fun_part> begins
- (fingers crossed..!!)
+_From here <coding.fun_part> begins_
+ _(fingers crossed..!!)_
  
 ### May 14- May 30
 Discuss project with mentor.
@@ -76,7 +76,7 @@ Start making the module.
 Continue making module.
 Continue discussing with mentor.
  
-Time to do testing,finding bugs and fix them..!! (let shut the bug up)
+_Time to do testing,finding bugs and fix them..!! (let shut the bug up)_
  
 ### July 8- July 30
 Take reviews from mentor.
@@ -87,14 +87,14 @@ Test the code in every possible way.
  
 
  
-Wait. not done yet..!!
+_Wait. not done yet..!!_
 
 Now compare performances of ODBC and libdbi and make debian package.
 
 ### August 1- August 10
 Make a  proper documentation to describe test cases and their results for performance measurement of odbc vs libdbi.
 
- In last..!!
+ _In last..!!_
 
 ### August 10  -August 20
 Make debian package for the new odbc driver.
