@@ -25,3 +25,5 @@ Submitted proposals
 [GSoC 2018 Proposal: Crypto Parser (uzzzval)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-Crypto-Parser-(uzzzval))
 
 [GSoC 2018 Proposal: HTTP Batch:libcurl based (Utsav Krishnan @ketankr9)](https://github.com/balabit/syslog-ng/wiki/GSoC-2018-Proposal:-HTTP-Batch-Sending:-libcurl-based-(Utsav-Krishnan-@ketankr9))
+
+[GSoC 2018 Proposal: Odbc destination driver (yashcodes)] (https://github.com/balabit/syslog-ng/wiki/GSoC-2018-proposal:-Odbc-destination-driver-(yashcodes))
