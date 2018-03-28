@@ -248,9 +248,11 @@ I am completely free this summer break and have no other work commitments and he
 I have been contributing to syslog-ng since last 1.5 months in one way or another. I have been very active in gitter and I have also helped few newcomers. I have directly contributed to the project and also I have helped in improving documentation.
 
 ##### PRs created:
-[syslog-ng: 1897](https://github.com/balabit/syslog-ng/pull/1897)
+* [syslog-ng: 1897](https://github.com/balabit/syslog-ng/pull/1897)
 
-[syslog-ng-ose-guides: 29](https://github.com/balabit/syslog-ng-ose-guides/pull/29 )
+* [syslog-ng-ose-guides: 29](https://github.com/balabit/syslog-ng-ose-guides/pull/29)
+
+* [syslog-ng: 1944](https://github.com/balabit/syslog-ng/pull/1944)
 
 
 ### Contact Information
