@@ -76,3 +76,9 @@ Firstly, I like to play with core data structures and algorithms in C. I have us
 ### 7th Aug - 14 Aug:
 - Submit final code
 - Submit final evaluation
+
+### Contributions to syslog-ng:
+I am very active in gitter conversations. I am directly contributing to the syslog-ng issues. 
+
+#### PRs
+- [syslog-ng: 1966](https://github.com/balabit/syslog-ng/pull/1966)
