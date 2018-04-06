@@ -28,6 +28,7 @@ Firstly, I like to play with core data structures and algorithms in C. I have us
 
 ### I am familiar with
 - C programming language (Ubuntu Linux platform)
+- git (Contribution through Pull requests)
 - AMQP
 - Core data structures such as arrays, linked list, stack, queue, hash
 
