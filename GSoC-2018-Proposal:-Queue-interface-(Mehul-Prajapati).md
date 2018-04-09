@@ -81,6 +81,6 @@ Firstly, I like to play with core data structures and algorithms in C. I have us
 ### Contributions to syslog-ng:
 I am very active in gitter conversations. I am directly contributing to the syslog-ng issues. 
 
-#### PRs
+### Pull Requests
 - [syslog-ng: 1966](https://github.com/balabit/syslog-ng/pull/1966)
 - [syslog-ng: 1973](https://github.com/balabit/syslog-ng/pull/1973)
