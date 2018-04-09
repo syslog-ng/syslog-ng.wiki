@@ -1,13 +1,22 @@
 ### About myself
-I'm Mehul Prajapati, a prospective student in **Masters of Applied Computer Science** graduate program at Concordia University, Montreal, Canada. (Program starts on 2nd May 2018).
+I'm Mehul Prajapati, a prospective student in **Masters of Applied Computer Science** graduate program at Concordia University **(Program commences on 2nd May 2018)**. 
 
-I have 4+ years of professional work experience in C and Python. I have delivered more than 10 successful products in the software industry.
+I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself a software developer. I have 4+ years of professional work experience in C, Linux and Python. I have delivered more than 10 successful products in the software industry.
 
-- Email: mehulprajapati2802@gmail.com
-- Github: https://github.com/mehul-m-prajapati
-- Linkedin: https://www.linkedin.com/in/mehulmp/
-- Twitter: https://twitter.com/Mehul2802
-- Medium: https://medium.com/@Mehul2802
+I can easily work 20-30 hours per week or even more according to the requirement.
+
+**Location**: Montreal, Canada (GMT - 4)
+
+#### Contact Information
+|Type|Link|
+|---|---|
+|Email| mehulprajapati2802@gmail.com|
+|Github| https://github.com/mehul-m-prajapati|
+|Linkedin| https://www.linkedin.com/in/mehulmp/|
+|Twitter| https://twitter.com/Mehul2802|
+|Medium| https://medium.com/@Mehul2802|
+
+
 
 ### Project overview
 
