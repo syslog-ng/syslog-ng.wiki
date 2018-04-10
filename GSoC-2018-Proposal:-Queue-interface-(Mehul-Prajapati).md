@@ -8,8 +8,8 @@ I can easily work 20-30 hours per week or even more according to the requirement
 **Location**: Montreal, Canada (GMT - 4)
 
 #### Contact Information
-|Type|Link|
-|---|---|
+|Name|Link|
+|:---|:---|
 |Email| mehulprajapati2802@gmail.com|
 |Github| https://github.com/mehul-m-prajapati|
 |Linkedin| https://www.linkedin.com/in/mehulmp/|
