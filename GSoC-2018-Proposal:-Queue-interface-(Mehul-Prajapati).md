@@ -93,3 +93,4 @@ I am very active in gitter conversations. I am directly contributing to the sysl
 ### Pull Requests
 - [syslog-ng: 1966](https://github.com/balabit/syslog-ng/pull/1966)
 - [syslog-ng: 1973](https://github.com/balabit/syslog-ng/pull/1973)
+- [syslog-ng: 1996](https://github.com/balabit/syslog-ng/pull/1996)
