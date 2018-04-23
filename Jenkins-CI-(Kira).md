@@ -1,27 +1,40 @@
-URL:
+# How to use Kira
+
+## General information
 https://ci.syslog-ng.com
 
 Or there is direct link in the pull request in the commit status (for example: Kira — Build started, click on details)
 
-Login:
-Github authentication, read-only.
+**Login:**
+Use your github account
 
-Kira commands (type it as comment):
-* 1. start or restart the tests: `test this please`
-* 1. skip (don't test): `skip ci`
-* 1. start a PR test created by someone who is not in balabit organization(only admins can do that): `ok to test`
+**Permissions:**
+* Any autheticated github user can see the build logs
+* Only people in balabit org can start kira tests
+* If somebody is not in balabit group, an admin can start the tests
 
-Example:
-`@kira-syslogng retest this please`
+## Jobs
+### Kira-starter
+This jobs will detect if the PR changed and start the required sub jobs
+It uses poll that means PR changes will be detected after 1-2 minutes. As the jobs are started in AWS spot instances, it can take + 5 minutes while the host is up.
 
-test related commands(key=value;):
-* use specific test branch: `branch=branch name;`
-* use specific test (or test suite): `test=test path;`
+Usually running the full tests take ~20 minutes.
 
-Example:
+### Kira commands (type it as comment)
+* **Test this please** -> This will force to start kira even if there was no changes in PR
+* **Ok to test** -> start the tests created by someone who is not in balabit organization(only admins can do that)
+* **Skip ci** -> do not start kira
+* **Do perftest** -> This will start performance test (this won’t be started automatically)
 
-`@kira-syslogng test this please test branch=pzolee-test-jenkins;`
+### Test related commands(key=value;)
+* Use specific test branch: branch=branch name;
+* Use specific test (or test suite): test=test path;
 
-`@kira-syslogng test this please test=functions/destination-drivers/file-destination-driver;`
+### Examples
+* @kira-syslogng test this please
+* @kira-syslogng test this please test branch=pzolee-test-jenkins;
 
-`@kira-syslogng test this please test branch=pzolee-test-jenkins; test=functions/destination-drivers/file-destination-driver/007-throttle.zts;`
+* @kira-syslogng test this please test=functions/destination-drivers/file-destination-driver;
+
+* @kira-syslogng test this please test branch=pzolee-test-jenkins; test=functions/destination-drivers/file-destination-driver/007-throttle.zts;
+* @kira-syslogng do perftest
