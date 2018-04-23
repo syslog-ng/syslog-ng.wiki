@@ -13,14 +13,7 @@ Use your github account
 * Only people in balabit org can start kira tests
 * If somebody is not in balabit group, an admin can start the tests
 
-## Jobs
-### Kira-starter
-This jobs will detect if the PR changed and start the required sub jobs
-It uses poll that means PR changes will be detected after 1-2 minutes. As the jobs are started in AWS spot instances, it can take + 5 minutes while the host is up.
-
-Usually running the full tests take ~20 minutes.
-
-### Kira commands (type it as comment)
+## Kira commands (type it as comment)
 * **Test this please** -> This will force to start kira even if there was no changes in PR
 * **Ok to test** -> start the tests created by someone who is not in balabit organization(only admins can do that)
 * **Skip ci** -> do not start kira
@@ -38,3 +31,23 @@ Usually running the full tests take ~20 minutes.
 
 * @kira-syslogng test this please test branch=pzolee-test-jenkins; test=functions/destination-drivers/file-destination-driver/007-throttle.zts;
 * @kira-syslogng do perftest
+
+## Jobs
+### Kira-starter
+This jobs will detect if the PR changed and start the required sub jobs
+It uses poll that means PR changes will be detected after 1-2 minutes. As the jobs are started in AWS spot instances, it can take + 5 minutes while the host is up.
+
+Usually running the full tests take ~20 minutes.
+
+**Subjobs withing Kira-starter**
+
+They compile syslog-ng with different compiler and run e2e tests.
+
+### Performance test
+This will start a performance test on the PR. It tests a lot of combination with different sources (file and network) and destinations (file, network, python and so on) and log processors (like filters, parsers). For network source, it uses 10 simultaneous network connection, for file destination, it uses 1..10 simultaneous file destinations (macro in filename).
+
+**It checks the following things during the heavy load:**
+* There was no crash
+* No message loss
+* No (heavy) memory leak
+* Statistics is correct
