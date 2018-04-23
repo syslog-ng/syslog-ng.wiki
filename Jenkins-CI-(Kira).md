@@ -60,9 +60,14 @@ This will start a performance test on the PR. It tests a lot of combination with
 ![open failed](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-fails.png)
 * Click on it, then find the failed test and open it
 
+### Best pratices
+Always check the syslog-ng configuration (it is in syslog-ng config in scope part, but if not find file_put_contents line, this will put the syslog-ng conf)
+Find wait_for_file lines (most cases this line will fail)
+Find insert_line_to_file (most cases, this will generate the source content)
 ### Crashes
 In that case, you can see the backtrace in the log
 ![bt](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-crash-backtrace.png)
 and the configuration of syslog-ng and the last operations
 ![crash-config](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-crash.png)
 
+Syslog-ng could not start
