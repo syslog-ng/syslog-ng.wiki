@@ -51,3 +51,18 @@ This will start a performance test on the PR. It tests a lot of combination with
 * No message loss
 * No (heavy) memory leak
 * Statistics is correct
+
+## Debugging (if the job failed)
+* Kira starter (in commit status) -> click on details
+* At the bottom, you can see the failed jobs.
+![build failed](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-build-failed.png)
+* Open one of the red jobs. Find the test result at the bottom.
+![open failed](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-fails.png)
+* Click on it, then find the failed test and open it
+
+### Crashes
+In that case, you can see the backtrace in the log
+![bt](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-crash-backtrace.png)
+and the configuration of syslog-ng and the last operations
+![crash-config](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-crash.png)
+
