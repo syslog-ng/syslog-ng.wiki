@@ -85,3 +85,10 @@ and the configuration of syslog-ng and the last operations
 In that case just check the syslog-ng configuration, and the received error message
 ![unable to start](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-unable-to-start.png)
 ### How to analyze if a test failed in some wait_for* function
+Examples:
+* Number of lines are different
+![](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-fail3.png)
+* Line does not match to pattern
+![](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-wait-for-fail1.png)
+* Stats counter found with wrong value:
+![](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-fail-stats.png)
