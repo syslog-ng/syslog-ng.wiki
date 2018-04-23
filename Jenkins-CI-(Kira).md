@@ -1,4 +1,5 @@
 # How to use Kira
+Last updated: 2018.04.23 by pzoleex
 
 ## General information
 https://ci.syslog-ng.com
@@ -23,6 +24,9 @@ Use your github account
 * Use specific test branch: branch=branch name;
 * Use specific test (or test suite): test=test path;
 
+### Labels
+* perftest -> if this label as assigned to a PR, the perftes will always start when the PR changes (normally it only runs when it is asked by comment)
+
 ### Examples
 * @kira-syslogng test this please
 * @kira-syslogng test this please test branch=pzolee-test-jenkins;
@@ -34,17 +38,19 @@ Use your github account
 
 ## Jobs
 ### Kira-starter
-This jobs will detect if the PR changed and start the required sub jobs
+This job will detect if the PR changed and start the required sub jobs.
 It uses poll that means PR changes will be detected after 1-2 minutes. As the jobs are started in AWS spot instances, it can take + 5 minutes while the host is up.
 
-Usually running the full tests take ~20 minutes.
+Usually running the full tests takes ~20 minutes.
 
 **Subjobs withing Kira-starter**
 
-They compile syslog-ng with different compiler and run e2e tests.
+They compile syslog-ng with different compiler and run end to end tests.
 
 ### Performance test
 This will start a performance test on the PR. It tests a lot of combination with different sources (file and network) and destinations (file, network, python and so on) and log processors (like filters, parsers). For network source, it uses 10 simultaneous network connection, for file destination, it uses 1..10 simultaneous file destinations (macro in filename).
+
+Run perftest if you really need, because it can take 1-2 hours
 
 **It checks the following things during the heavy load:**
 * There was no crash
@@ -52,7 +58,7 @@ This will start a performance test on the PR. It tests a lot of combination with
 * No (heavy) memory leak
 * Statistics is correct
 
-## Debugging (if the job failed)
+## Debugging (if a job failed)
 * Kira starter (in commit status) -> click on details
 * At the bottom, you can see the failed jobs.
 ![build failed](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-build-failed.png)
@@ -61,13 +67,21 @@ This will start a performance test on the PR. It tests a lot of combination with
 * Click on it, then find the failed test and open it
 
 ### Best pratices
-Always check the syslog-ng configuration (it is in syslog-ng config in scope part, but if not find file_put_contents line, this will put the syslog-ng conf)
-Find wait_for_file lines (most cases this line will fail)
-Find insert_line_to_file (most cases, this will generate the source content)
-### Crashes
+* Always check the syslog-ng configuration (it is in **syslog-ng config in scope** part, but if not find **file_put_contents line**, this will copy the syslog-ng conf)
+* Find **wait_for_file lines** (most cases this line will fail)
+* Find **insert_line_to_file** (most cases, this will generate the source content)
+* If there are more failed jobs, check all of them:
+  * if one of jobs is failed, it will terminate the others (in that case the other jobs will contain a java stacktrace)
+  * if all of the jobs contains java stacktrace -> some internal jenkins error
+  * if there is no test result: check the console output
+
+### How to analyze if crash is detected
 In that case, you can see the backtrace in the log
 ![bt](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-crash-backtrace.png)
 and the configuration of syslog-ng and the last operations
 ![crash-config](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-crash.png)
 
-Syslog-ng could not start
+### How to analyze "syslog-ng could not start" fail
+In that case just check the syslog-ng configuration, and the received error message
+![unable to start](https://github.com/pzoleex/syslog-ng-wiki/blob/master/screenshot-unable-to-start.png)
+### How to analyze if a test failed in some wait_for* function
