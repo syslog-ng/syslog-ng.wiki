@@ -27,7 +27,7 @@ Contents
 * [Google Summer of Code 2014][gsoc:2014]
   - [Idea page][gsoc:2014:ideas]
   - [Proposals][gsoc:2014:proposals]
-* [Jenkins CI (Kira)][jenkins]
+* [Kira (syslog-ng automate test system)](https://github.com/balabit/syslog-ng/wiki/Kira---syslog-ng-automate-test-system)
 * [[Cross-compile syslog-ng]]
 
  [gsoc:2018:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2018-Idea-&-Project-list
