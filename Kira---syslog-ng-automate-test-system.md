@@ -24,9 +24,6 @@ Use your github account
 * Use specific test branch: branch=branch name;
 * Use specific test (or test suite): test=test path;
 
-### Labels
-* perftest -> if this label is assigned to a PR, the perftes will always start when the PR changes (normally it only runs when it is asked by comment)
-
 ### Examples
 * @kira-syslogng test this please
 * @kira-syslogng test this please test branch=pzolee-test-jenkins;
