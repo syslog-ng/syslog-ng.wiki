@@ -1,7 +1,7 @@
 ### About myself
 I'm Mehul Prajapati, a prospective student in **Masters of Applied Computer Science** graduate program at Concordia University **(Program commences on 2nd May 2018)**. 
 
-I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself a software developer. I have 4+ years of professional work experience in C, Linux and Python. I have delivered more than 10 successful products in the software industry.
+I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 4+ years of professional work experience in C, Linux and Python. I have delivered more than 10 successful products in the software industry.
 
 I can easily work 20-30 hours per week or even more according to the requirement.
 
