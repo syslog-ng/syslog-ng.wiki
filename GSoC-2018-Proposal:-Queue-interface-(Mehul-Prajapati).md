@@ -20,7 +20,7 @@ I can easily work 20-30 hours per week or even more according to the requirement
 
 ### Project overview
 
-The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project that is to develop a Redis based queue interface which could be an alternative to the disk queue. [Redis](https://github.com/antirez/redis) is an open source in-memory data structure store, used as a database, cache and message broker.
+The syslog-ng has a queue for destinations, that has a current implementation as disk queue. The aim of this project is to develop a Redis based queue interface which could be an alternative to the disk queue. [Redis](https://github.com/antirez/redis) is an open source in-memory data structure store, used as a database, cache and message broker.
 
 ### Deliverables of the project:
 - A Redis plugin that implements an alternative destination queue
