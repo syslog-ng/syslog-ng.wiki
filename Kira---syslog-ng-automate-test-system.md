@@ -1,5 +1,5 @@
 # How to use Kira
-Last updated: 2018.04.23 by pzoleex
+Last updated: 2018.09.05 by mitzkia
 
 ## General information
 URL: https://ci.syslog-ng.com
@@ -25,7 +25,7 @@ Use your github account
 * Use specific test (or test suite): test=test path;
 
 ### Examples
-* @kira-syslogng test this please
+* @kira-syslogng test this please;
 * @kira-syslogng test this please test branch=pzolee-test-jenkins;
 
 * @kira-syslogng test this please test=functions/destination-drivers/file-destination-driver;
