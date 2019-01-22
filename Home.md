@@ -9,9 +9,14 @@ of syslog-ng, and also a place to list and coordinate efforts like our
  [gsoc:2015]: https://github.com/balabit/syslog-ng/wiki/GSoC2015
  [gsoc:2016]: https://github.com/balabit/syslog-ng/wiki/GSoC2016
  [gsoc:2018]: https://github.com/balabit/syslog-ng/wiki/GSoC2018
+ [gsoc:2019]: https://github.com/balabit/syslog-ng/wiki/GSoC2019
 
 Contents
 --------
+* [Google Summer of Code 2019][gsoc:2019]
+  - [Idea page][gsoc:2019:ideas]
+  - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2019-Student-Guideline)
+  - [Proposals](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposals)
 * [Google Summer of Code 2018][gsoc:2018]
   - [Idea page][gsoc:2018:ideas]
   - [Student Guideline](https://github.com/balabit/syslog-ng/wiki/GSoC2018-Student-Guideline)
@@ -30,6 +35,7 @@ Contents
 * [Kira (syslog-ng automate test system)](https://github.com/balabit/syslog-ng/wiki/Kira---syslog-ng-automate-test-system)
 * [[Cross-compile syslog-ng]]
 
+ [gsoc:2019:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2019-Idea-&-Project-list
  [gsoc:2018:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2018-Idea-&-Project-list
  [gsoc:2016:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2016-Idea-&-Project-list
  [gsoc:2015:ideas]: https://github.com/balabit/syslog-ng/wiki/GSoC2015-Idea-&-Project-list
