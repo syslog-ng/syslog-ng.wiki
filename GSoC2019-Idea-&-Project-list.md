@@ -9,6 +9,9 @@ Table of contents
 
 2. [Ideas](#ideas)
 
+    1. [Analyze and improve JSON performance](#analyze-and-improve-json-performance)
+    2. [Improve developer guide by implementing new modules](#improve-developer-guide-by-implementing-new-modules)
+    3. [Build and test syslog-ng using a QEMU based environment](#build-and-test-syslog-ng-using-a-qemu-based-environment)
 
 
 [gh:kokan]: https://github.com/kokan
@@ -77,3 +80,8 @@ To submit your proposal, create a new Wiki page for it, as described [in the GSo
 Ideas
 =====
 
+### Analyze and improve JSON performance
+
+### Improve developer guide by implementing new modules
+
+### Build and test syslog-ng using a QEMU based environment
