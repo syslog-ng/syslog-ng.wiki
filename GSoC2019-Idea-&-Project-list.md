@@ -81,7 +81,104 @@ Ideas
 =====
 
 ### Analyze and improve JSON performance
+**Brief description**
+
+The goal is to improve the performance of JSON parsing/formatting in syslog-ng.
+As we are using a 3rd party library(json-c), the task is to compare existing JSON libraries, select the best and replace the currently used library if needed.
+
+Tasks:
+
+ * Performance analysis JSON parsing and formatting in syslog-ng
+ * Compare existing JSON libraries (as syslog-ng is written in C, we need a C lib, or, if the parser is written in C++ but it is easy to port to C, then you can port the library - don't forget to check the license!)
+ * Define selection criteria that makes a JSON lib the best.
+ * Select the best library and integrate it with syslog-ng.
+ * Evaluate the performance of JSON parsing/formatting of syslog-ng with the selected library.
+
+**Proposed by:** [Laszlo Budai][gh:lbudai]
+
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: )
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * There can be sources and destinations (like ElasticSearch) that supports REST API, and mostly these REST APIs using JSON as data format. These modules will benefit from the performance improvements.
+ * All the existing JSON-related features will be faster.
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Familiriaty with performance analysis
+
+**What the student will learn:**
+ * How to use performance analysis tools
+ * How to manage a library replacement in an existing project
+ * How syslog-ng uses JSON
 
 ### Improve developer guide by implementing new modules
+**Brief description**
 
+This is a project that has a special goal: make it easier to implement features for GSoC-2020 (and for other open source contributors).
+
+We have a 20 years code base written in the C programming language. Sometimes it is not easy to understand where to start when someone wants to implement a new plugin for syslog-ng. We made several architectural changes during the years and we think, now it is much more easier to implement a destination, or even a source driver for syslog-ng. The task is to implement small, but useful example plugins for syslog-ng and a very detailed, easy to understand guide for developers.
+
+Tasks:
+
+ * Get familiar with syslog-ng plugins (sources, destinations, ...)
+ * Design and implement at least 4 plugins (keep it small, stupid)
+ * Plugins should be useful for users/testers/developers.
+ 
+**Proposed by:** [Laszlo Budai][gh:lbudai]
+
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: )
+
+**Difficulty: easy**
+
+**Deliverables of the project:**
+ * Small, useful features that can be used for educational purposes as well.
+ * Easy to understand developer guide next to code (gitbook).
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Writing skills
+ 
+**What the student will learn:**
+ * Architecture of syslog-ng
+ * Plugin subsystem
+ * How to implement new plugins for syslog-ng
+ 
 ### Build and test syslog-ng using a QEMU based environment
+**Brief description**
+
+The goal is to build and test syslog-ng for non-x86 platforms.
+The platform can be freely chosen by students.
+
+Tasks:
+
+ * Setup QEMU environment
+ * Build syslog-ng using the QEMU environment
+ * Test syslog-ng using the QEMU environment
+ * Test the binary outside of the QEMU environment (on a real machine)
+ * Setup an automated build pipeline by using an existing build tool.
+
+**Proposed by:** [Laszlo Budai][gh:lbudai]
+
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: )
+
+**Difficulty: medium**
+
+**Deliverables of the project:
+ * Building and testing syslog-ng on non-x86 platforms could make syslog-ng more stable.
+ * Extending the wide range of platforms where syslog-ng is able to operate.
+
+ 
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Familiarity with QEMU
+ * Familiarity with build tools
+
+**What the student will learn:**
+ * How to setup a build pipeline
+ * How to build a project in a QEMU environment
