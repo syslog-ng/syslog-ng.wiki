@@ -92,7 +92,7 @@ As we are using a 3rd party library(json-c), the task is to compare existing JSO
 
 Tasks:
 
- * Performance analysis JSON parsing and formatting in syslog-ng
+ * Performance analysis of JSON parsing and formatting in syslog-ng
  * Compare existing JSON libraries (as syslog-ng is written in C, we need a C lib, or, if the parser is written in C++ but it is easy to port to C, then you can port the library - don't forget to check the license!)
  * Define selection criteria that makes a JSON lib the best.
  * Select the best library and integrate it with syslog-ng.
