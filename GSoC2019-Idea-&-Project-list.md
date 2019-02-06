@@ -13,6 +13,8 @@ Table of contents
     2. [Improve developer guide by implementing new modules](#improve-developer-guide-by-implementing-new-modules)
     3. [Build and test syslog-ng using a QEMU based environment](#build-and-test-syslog-ng-using-a-qemu-based-environment)
     4. [Improve Debun tool collected information](#improve-debun-tool-collected-information)
+    5. [Create syslog-ng configuration snippets for VIM](#create-syslog-ng-configuration-snippets-for-vim)
+    6. [Create syslog-ng configuration snippets for VSCode](#create-syslog-ng-configuration-snippets-for-vscode)
 
 
 [gh:jszigetvari]: https://github.com/jszigetvari
@@ -211,3 +213,67 @@ Tasks:
  * Shell scripting in multiple UNIX OS
  * How, and What information is useful to collect
 
+### Create syslog-ng configuration snippets for VIM
+**Brief description**
+
+The goal is to make it easier to write syslog-ng configurations in VIM.
+
+Tasks:
+
+ * Get familiar with the syslog-ng config grammar
+ * Get familiar with the implementation of the syslog-ng config grammar
+ * Create script, which builds a database of the grammar syntax and options
+ * Format a snippet database for VIM (existing snippet plugins can be used)
+
+**Proposed by:** [Attila Szakacs][alltilla]
+
+**Mentor:** [Attila Szakacs][gh:alltilla] (co-mentor: )
+
+**Difficulty:** easy
+
+**Deliverables of the project:**
+ * With the custom snippets, configs could be written faster and with less syntax errors.
+ * The grammar database can be useful for other tasks as well. (check differences between releases, help to write documentation)
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with any script language
+ * Familiarity with VIM
+
+**What the student will learn:**
+ * How does BISON work
+ * How to build a database from BISON rules
+ * How to write custom code snippets in VIM
+ 
+### Create syslog-ng configuration snippets for VSCode
+**Brief description**
+
+The goal is to make it easier to write syslog-ng configurations in Visual Studio Code.
+
+Tasks:
+
+ * Get familiar with the syslog-ng config grammar
+ * Get familiar with the implementation of the syslog-ng config grammar
+ * Create script, which builds a database of the grammar syntax and options
+ * Format a snippet database for VSCode (use File > Preferences > User Snippets)
+
+**Proposed by:** [Attila Szakacs][gh:alltilla]
+
+**Mentor:** [Attila Szakacs][gh:alltilla] (co-mentor: )
+
+**Difficulty:** easy
+
+**Deliverables of the project:**
+ * With the custom snippets, configs could be written faster and with less syntax errors.
+ * The grammar database can be useful for other tasks as well. (check differences between releases, help to write documentation)
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with any script language
+ * Familiarity with VSCode
+
+**What the student will learn:**
+ * How does BISON work
+ * How to build a database from BISON rules
+ * How to write custom code snippets in VSCode
+ 
