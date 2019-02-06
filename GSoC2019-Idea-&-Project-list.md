@@ -17,6 +17,7 @@ Table of contents
     6. [Create syslog-ng configuration snippets for VSCode](#create-syslog-ng-configuration-snippets-for-vscode)
 
 
+[gh:alltilla]: https://github.com/alltilla
 [gh:MrAnno]: http://github.com/MrAnno
 [gh:jszigetvari]: https://github.com/jszigetvari
 [gh:kokan]: https://github.com/kokan
@@ -226,9 +227,9 @@ Tasks:
  * Create script, which builds a database of the grammar syntax and options
  * Format a snippet database for VIM (existing snippet plugins can be used)
 
-**Proposed by:** [Attila Szakacs](https://github.com/alltilla)
+**Proposed by:** [Attila Szakacs][gh:alltilla]
 
-**Mentor:** [Attila Szakacs](https://github.com/alltilla) (co-mentor: )
+**Mentor:** [Attila Szakacs][gh:alltilla] (co-mentor: )
 
 **Difficulty:** easy
 
@@ -258,9 +259,9 @@ Tasks:
  * Create script, which builds a database of the grammar syntax and options
  * Format a snippet database for VSCode (use File > Preferences > User Snippets)
 
-**Proposed by:** [Attila Szakacs](https://github.com/alltilla)
+**Proposed by:** [Attila Szakacs][gh:alltilla]
 
-**Mentor:** [Attila Szakacs](https://github.com/alltilla) (co-mentor: )
+**Mentor:** [Attila Szakacs][gh:alltilla] (co-mentor: )
 
 **Difficulty:** easy
 
