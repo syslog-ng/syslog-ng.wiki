@@ -1,7 +1,7 @@
 Adding a proposal
 ----------------------
 
-Before submitting your proposal, read our guidelines about [Creating a proposal for GSoC 2019](https://github.com/balabit/syslog-ng/wiki/Creating-a-proposal-for-GSoC-2019)
+Before submitting your proposal, read our guidelines about [Creating a proposal for GSoC 2019](https://github.com/balabit/syslog-ng/wiki/GSoC2019-Student-Guideline#creating-a-proposal-for-gsoc)
 
 To add a new proposal, click [New Page][gh:new-page] and set the page name to `GSoC 2019 Proposal: your project name (username)` (for example `GSoC 2019 Proposal: Elastic destination: libcurl based (username)`), and write your proposal there. Do not forget to also record your proposal on the Google Summer of Code page by posting a link to the previously created Wiki page. Do not copy your text there, just include the link to this Wiki page.
 
