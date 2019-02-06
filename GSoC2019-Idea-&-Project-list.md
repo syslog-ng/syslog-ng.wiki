@@ -225,9 +225,9 @@ Tasks:
  * Create script, which builds a database of the grammar syntax and options
  * Format a snippet database for VIM (existing snippet plugins can be used)
 
-**Proposed by:** [Attila Szakacs][alltilla]
+**Proposed by:** [Attila Szakacs](https://github.com/alltilla)
 
-**Mentor:** [Attila Szakacs][gh:alltilla] (co-mentor: )
+**Mentor:** [Attila Szakacs](https://github.com/alltilla) (co-mentor: )
 
 **Difficulty:** easy
 
@@ -257,9 +257,9 @@ Tasks:
  * Create script, which builds a database of the grammar syntax and options
  * Format a snippet database for VSCode (use File > Preferences > User Snippets)
 
-**Proposed by:** [Attila Szakacs][gh:alltilla]
+**Proposed by:** [Attila Szakacs](https://github.com/alltilla)
 
-**Mentor:** [Attila Szakacs][gh:alltilla] (co-mentor: )
+**Mentor:** [Attila Szakacs](https://github.com/alltilla) (co-mentor: )
 
 **Difficulty:** easy
 
