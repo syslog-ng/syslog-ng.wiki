@@ -4,7 +4,7 @@ If you want to participate in syslog-ng GSoC occasion you should do the followin
 Those who fixed issues in the syslog-ng could gain advantages: they could provide better proposals, and we are favoring somebody who contributed against somebody did not.
 You could pick an easy bug in syslog-ng, and try to solve it, or contribute something worth.
 
-1) Please checkout the [syslog-ng](https://github.com/balabit/syslog-ng) from the GitHub, and build it. If something isn't clean, or you faced with a problem, ask on the [syslog-ng mail lists](https://lists.balabit.hu/mailman/listinfo/syslog-ng).
+1) Please checkout the [syslog-ng](https://github.com/balabit/syslog-ng) from the GitHub, and build it. If something isn't clean, or you faced with a problem, ask on the [syslog-ng mail lists](https://lists.balabit.hu/mailman/listinfo/syslog-ng) or on our [Gitter](https://gitter.im/balabit/syslog-ng) room.
 
 2) Look at our [idea page](https://github.com/balabit/syslog-ng/wiki/GSoC2019-Idea-&-Project-list). Select a project for which you want to work. If you have an idea, but it isn't not contained by our idea page please let us know about it.
 
