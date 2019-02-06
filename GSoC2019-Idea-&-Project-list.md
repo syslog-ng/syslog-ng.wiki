@@ -107,7 +107,7 @@ Tasks:
 **Desirable skills:**
  * Familiarity with syslog-ng
  * Familiarity with C
- * Familiriaty with performance analysis
+ * Familiarity with performance analysis
 
 **What the student will learn:**
  * How to use performance analysis tools
