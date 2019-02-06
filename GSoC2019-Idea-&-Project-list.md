@@ -17,6 +17,7 @@ Table of contents
     6. [Create syslog-ng configuration snippets for VSCode](#create-syslog-ng-configuration-snippets-for-vscode)
 
 
+[gh:MrAnno]: http://github.com/MrAnno
 [gh:jszigetvari]: https://github.com/jszigetvari
 [gh:kokan]: https://github.com/kokan
 [gh:lbudai]: https://github.com/lbudai
@@ -100,7 +101,7 @@ Tasks:
 
 **Proposed by:** [Laszlo Budai][gh:lbudai]
 
-**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: )
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: [Laszlo Varady][gh:MrAnno])
 
 **Difficulty: medium**
 
