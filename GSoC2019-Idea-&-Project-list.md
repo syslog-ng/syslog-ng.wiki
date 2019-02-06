@@ -101,7 +101,7 @@ Tasks:
 
 **Proposed by:** [Laszlo Budai][gh:lbudai]
 
-**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: [Laszlo Varady][gh:MrAnno])
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: )
 
 **Difficulty: medium**
 
@@ -168,7 +168,7 @@ Tasks:
 
 **Proposed by:** [Laszlo Budai][gh:lbudai]
 
-**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: )
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: [Laszlo Varady][gh:MrAnno])
 
 **Difficulty: medium**
 
