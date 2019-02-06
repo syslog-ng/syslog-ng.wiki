@@ -12,8 +12,10 @@ Table of contents
     1. [Analyze and improve JSON performance](#analyze-and-improve-json-performance)
     2. [Improve developer guide by implementing new modules](#improve-developer-guide-by-implementing-new-modules)
     3. [Build and test syslog-ng using a QEMU based environment](#build-and-test-syslog-ng-using-a-qemu-based-environment)
+    4. [Improve Debun tool collected information](#improve-debun-tool-collected-information)
 
 
+[gh:jszigetvari]: https://github.com/jszigetvari
 [gh:kokan]: https://github.com/kokan
 [gh:lbudai]: https://github.com/lbudai
 [sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
@@ -182,3 +184,30 @@ Tasks:
 **What the student will learn:**
  * How to setup a build pipeline
  * How to build a project in a QEMU environment
+ 
+### Improve Debun tool collected information
+**Brief description**
+
+The goal is to improve the current debun tool which make it easy to collect information for further debugging syslog-ng related issues.
+
+Tasks:
+
+ * Collect files referenced in configuration (such as properties file in case of kafka destination)
+ * Collect syslog-ng's internal logs with possibly higher log level (debug)
+ * Create tests for Debun
+
+**Proposed by:** [Kokan][gh:kokan]
+
+**Mentor:** [Kokan][gh:kokan] (co-mentor: [gh:jszigetvari])
+
+**Difficulty: easy**
+ 
+**Desirable skills:**
+ * Familiarity with shell scripting
+ * Familiarity with different UNIX systems
+ * Familiarity with syslog-ng
+
+**What the student will learn:**
+ * Shell scripting in multiple UNIX OS
+ * How, and What information is useful to collect
+
