@@ -173,7 +173,7 @@ Tasks:
 
 **Difficulty: medium**
 
-**Deliverables of the project:
+**Deliverables of the project:**
  * Building and testing syslog-ng on non-x86 platforms could make syslog-ng more stable.
  * Extending the wide range of platforms where syslog-ng is able to operate.
 
