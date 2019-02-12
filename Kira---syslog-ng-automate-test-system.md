@@ -23,6 +23,7 @@ Use your github account
 ### Test related commands(key=value;)
 * Use specific test branch: branch=branch name;
 * Use specific test (or test suite): test=test path;
+* Note the mandatory literal semicon (`;`) at the end of a comment!! 
 
 ### Examples
 * @kira-syslogng test this please;
