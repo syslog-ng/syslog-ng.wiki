@@ -27,7 +27,8 @@ This parser separates the elements of messages consisting of an ordered list and
 
 This parser will feature some flexibility in the "delimiter" used:
 
-`"a) Emacs b) Vim c) Notepad" → ${ListA}=="Emacs" && ${ListB}=="Vim" && ${ListC}=="Notepad"`
+`"a) Emacs b) Vim c) Notepad" → ${ListA}=="Emacs" && ${ListB}=="Vim"
+                                && ${ListC}=="Notepad"`
 
 This parser differs from the `csv-parser()` in that the delimiters are ordered and therefore non-static.
 
