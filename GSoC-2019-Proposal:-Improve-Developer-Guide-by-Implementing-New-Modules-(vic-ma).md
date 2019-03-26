@@ -99,6 +99,6 @@ Gitter: Victor Ma @vic-ma
 
 Email: vic.ma@mail.utoronto.ca
 
-Phone: Provided in GSoC application
+Phone: Will be provided in final proposal pdf
 
 I will be available from, at latest, 12 p.m. EST (5 p.m. CET) onwards everyday, but can start my days earlier if needed.
