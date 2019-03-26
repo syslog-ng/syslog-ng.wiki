@@ -64,7 +64,7 @@ I can probably write better prose than code, am more fluent in English than Pyth
 
 I have not had much experience with technical writing, however, and am interested in trying it out—especially in the context of an educational guide, which is particularly appealing to me. This project seems like a great way to explore the field; the writing component is a big part of why I chose to apply to this organization and for this project.
 
-I submitted a pull request to syslog-ng that made some small changes to the README: #2608
+I submitted a pull request to syslog-ng that made some small changes to the README: [#2608](https://github.com/balabit/syslog-ng/pull/2608)
 
 # Timeline
 
