@@ -1,0 +1,1 @@
+[GSoC 2019 Proposal: Improve Developer Guide by Implementing New Modules (vic-ma)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Improve-Developer-Guide-by-Implementing-New-Modules-(vic-ma))
