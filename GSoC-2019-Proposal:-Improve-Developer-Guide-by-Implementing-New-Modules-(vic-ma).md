@@ -36,7 +36,7 @@ This section of the GitBook chapter will explain how parsers are implemented and
 ### `length()` and Filter Function GitBook Section
 This filter function filters log messages by their `MSG` character count. It can filter by `length > min` or `length < max` or `min < length < max`, depending on the arguments passed in.
 
-The functionality of `length()` could, of course, always have been achieved by using `match()`. But so can almost any type of filtering, regex being as powerful as it is! Only, power does not mean ease of use, and so this function aims to provide a more user friendly way of filtering messages by length—an alternative to tinkering with regex.
+The functionality of `length()` could, of course, always have been achieved by using `match()`. But so could almost any type of filtering, regex being as powerful as it is! Only, power does not mean ease of use, and so this function aims to provide a more user friendly way of filtering messages by length—an alternative to tinkering with regex.
 
 This section of the GitBook chapter will show how to implement a filter function and work with function parameters.
 
