@@ -16,3 +16,6 @@ Submitted proposals
 [GSoC 2019 Proposal: Improve Developer Guide by Implementing New Modules (vic-ma)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Improve-Developer-Guide-by-Implementing-New-Modules-(vic-ma))
 
 [GSoC 2019 Proposal: Create syslog ng configuration snippets for VIM (krook1024)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Create-syslog-ng-configuration-snippets-for-VIM-(krook1024))
+
+[GSoC 2019 Proposal: Improve Debun tool collected information
+(mehul-m-prajapati)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal%3A-Improve-Debun-tool-collected-information-%28Mehul-Prajapati%29)
