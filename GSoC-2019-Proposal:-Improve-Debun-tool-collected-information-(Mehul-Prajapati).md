@@ -4,7 +4,7 @@ I'm Mehul Prajapati, a graduate student in **Masters of Applied Computer Science
 
 I had participated in GSoC 2018 with a project called syslog-ng: Redis interface.
 
-Apart from college studies, I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 6+ years of professional work experience in C, Linux Bash Shell, and Python programming. I have delivered more than 10 successful products in the software industry.
+Apart from college studies, I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 6+ years of professional work experience in C, Linux Bash Shell, and Python programming. I am an active contributor to various open source projects.
 
 I can easily work 20-30 hours per week or even more according to the requirements.
 
