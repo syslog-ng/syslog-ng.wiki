@@ -29,7 +29,7 @@ The syslog-ng-debun tool collects and saves information about your syslog-ng OSE
 
 ### Why the project is interesting for me?
 I like to do scripting tasks which can automate the things. I am fascinated with the design of syslog-ng.
-I have used syslog-ng and debun functionality in my professional project called: Earth quake sensor. Basically, this product can sense the earthquake and it can send sensor measurements over Amazon EC2 Cloud. On a cloud machine, I have configured syslog-ng to listen for alarm messages and log these messages in files.
+I have used syslog-ng and debun functionality in my professional project called: Earth quake sensor. Basically, this product can sense the earthquake and it can send sensor measurements over Amazon EC2 Cloud. On a EC2 cloud instance, I had configured syslog-ng to listen for alarm messages and log these messages in files.
 
 ### What are knowledge areas required for the success of the project? 
 - Understanding of Debun tool
