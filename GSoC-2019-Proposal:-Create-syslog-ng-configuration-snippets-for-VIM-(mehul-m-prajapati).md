@@ -1,0 +1,108 @@
+``` Initial Draft ```
+### About myself
+I'm Mehul Prajapati, a graduate student in **Masters of Applied Computer Science** program at Concordia University.
+
+I had participated in GSoC 2018 with a project called syslog-ng: Redis interface.
+
+Apart from college studies, I do competitive programming on HackerRank and online computer science courses (edx, Coursera, Udacity) to improve myself as a software developer. I have 6+ years of professional work experience in C, Linux Bash Shell, and Python programming. I have delivered more than 10 successful products in the software industry.
+
+I can easily work 20-30 hours per week or even more according to the requirements.
+
+**Location**: Montreal, Canada (UTC - 4)
+
+#### Contact Information
+|Name|Link|
+|:---|:---|
+|Email| mehulprajapati2802@gmail.com|
+|Github| https://github.com/mehul-m-prajapati|
+|Linkedin| https://www.linkedin.com/in/mehulmp/|
+|Twitter| https://twitter.com/Mehul2802|
+|Medium| https://medium.com/@Mehul2802|
+
+### Project overview
+The syslog-ng-debun tool collects and saves information about your syslog-ng OSE installation, making troubleshooting easier, especially if one ask help about syslog-ng OSE related problem. The goal of this project is to improve the current debun tool.
+
+### Deliverables of the project:
+- Collect files referenced in configuration (such as properties file in case of kafka destination)
+- Collect syslog-ng's internal logs with possibly higher log level (debug)
+- Create tests (maybe using pytest) for Debun
+
+### Why the project is interesting for me?
+I like to do scripting tasks which can automate the things. I am fascinated with the design of syslog-ng.
+I have used syslog-ng and debun functionality in my professional project called: Earth quake sensor. Basically, this product can sense the earthquake and it can send sensor measurements over Amazon EC2 Cloud. On a cloud machine, I have configured syslog-ng to listen for alarm messages and log these messages in files.
+
+### What are knowledge areas required for the success of the project? 
+- Understanding of Debun tool
+- Familiarity with shell scripting
+- Familiarity with different UNIX systems
+
+### I am familiar with
+- Linux Bash shell scripting: https://github.com/mehul-m-prajapati/bash-scripts
+- Python and C programming
+- git (Contribution through Pull requests)
+- Various Unix flavors: Red Hat, OpenSUSE, Ubuntu, Solaris, Fedora
+
+### I need to improve on
+- Familiarity with the internal working of Debun
+- Debun tool coding style
+
+## Project timeline
+### 6 May - 27 May: (Community Bonding Period)
+- Increase familiarity with the mentor and the community
+- Improve my knowledge of Debun script and usage
+
+### 27 May - 10 June:
+- Find out files referenced in the configuration
+- Make a function in Debun script which can list above files
+
+### 10 June - 22 June:
+- Develop tests for newly added functionality
+- Code review with the mentor
+
+### 22 June - 24 June:
+- Submit Phase 1 evaluation
+
+### 24 June - 8 July:
+- Phase 1 Review and Changes
+- Implement a function which can collect syslog-ng's internal logs with possibly 
+higher log level (debug, info, notice, warm, err)
+
+### 8 July - 22 July:
+- Develop tests for newly added functionality
+- Review with mentor
+- Bug fixing
+
+### 22 July - 9 Aug:
+- Finish all tests for Debun
+- Write documentation
+
+### 9 Aug - 19 Aug:
+- Buffer Period
+- Complete the remaining tasks
+- Review both the code and the documentation
+
+### 19 Aug - 26 Aug:
+- Submit final code
+- Submit final evaluation
+
+### Contributions to syslog-ng:
+I am actively participating in gitter conversations. Also, I am directly contributing to the syslog-ng's issues. 
+
+### Pull Requests (Feb 2019 - Present)
+|PR No.|Description|Link
+|:---|:---|:---|
+|2583|test_aux_data: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2583
+|2584|test_template_on_error: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2584
+|2567|format nonliteral fixes | https://github.com/balabit/syslog-ng/pull/2567
+|2586|test_stats_cluster: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2586
+|2591|test_template_compile: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2591
+|2593|test_timestamp_serialize: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2593
+|2594|test_filters: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2594
+|2599|test_cfg_lexer_subst: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2599
+|2615|test_decode: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2615
+|2616|test_host_resolve: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2616
+|2617|test_transport_mapper: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2617
+|2618|test_encode: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2618
+|2619|test_systemd_journal: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2619
+|2620|test_csvparser_perf: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2620
+|2621|test_diskq: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2621
