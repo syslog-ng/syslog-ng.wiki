@@ -91,18 +91,18 @@ I am actively participating in gitter conversations. Also, I am directly contrib
 ### Pull Requests (Feb 2019 - Present)
 |PR No.|Description|Link
 |:---|:---|:---|
-|2583|test_aux_data: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2583
-|2584|test_template_on_error: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2584
-|2567|format nonliteral fixes | https://github.com/balabit/syslog-ng/pull/2567
-|2586|test_stats_cluster: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2586
-|2591|test_template_compile: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2591
-|2593|test_timestamp_serialize: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2593
-|2594|test_filters: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2594
-|2599|test_cfg_lexer_subst: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2599
-|2615|test_decode: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2615
-|2616|test_host_resolve: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2616
-|2617|test_transport_mapper: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2617
-|2618|test_encode: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2618
-|2619|test_systemd_journal: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2619
-|2620|test_csvparser_perf: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2620
-|2621|test_diskq: rewrite test cases in criterion | https://github.com/balabit/syslog-ng/pull/2621
+|2583|test_aux_data: rewrite test cases in criterion | [#2583](https://github.com/balabit/syslog-ng/pull/2583)
+|2584|test_template_on_error: rewrite test cases in criterion | [#2584](https://github.com/balabit/syslog-ng/pull/2584)
+|2567|format nonliteral fixes | [#2567](https://github.com/balabit/syslog-ng/pull/2567)
+|2586|test_stats_cluster: rewrite test cases in criterion | [#2586](https://github.com/balabit/syslog-ng/pull/2586)
+|2591|test_template_compile: rewrite test cases in criterion | [#2591](https://github.com/balabit/syslog-ng/pull/2591)
+|2593|test_timestamp_serialize: rewrite test cases in criterion | [#2593](https://github.com/balabit/syslog-ng/pull/2593)
+|2594|test_filters: rewrite test cases in criterion | [#2594](https://github.com/balabit/syslog-ng/pull/2594)
+|2599|test_cfg_lexer_subst: rewrite test cases in criterion | [#2599](https://github.com/balabit/syslog-ng/pull/2599)
+|2615|test_decode: rewrite test cases in criterion | [#2615](https://github.com/balabit/syslog-ng/pull/2615)
+|2616|test_host_resolve: rewrite test cases in criterion | [#2616](https://github.com/balabit/syslog-ng/pull/2616)
+|2617|test_transport_mapper: rewrite test cases in criterion | [#2617](https://github.com/balabit/syslog-ng/pull/2617)
+|2618|test_encode: rewrite test cases in criterion | [#2618](https://github.com/balabit/syslog-ng/pull/2618)
+|2619|test_systemd_journal: rewrite test cases in criterion | [#2619](https://github.com/balabit/syslog-ng/pull/2619)
+|2620|test_csvparser_perf: rewrite test cases in criterion | [#2620](https://github.com/balabit/syslog-ng/pull/2620)
+|2621|test_diskq: rewrite test cases in criterion | [#2621](https://github.com/balabit/syslog-ng/pull/2621)
