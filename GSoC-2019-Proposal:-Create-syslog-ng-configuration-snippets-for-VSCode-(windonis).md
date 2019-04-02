@@ -20,7 +20,7 @@ Make it easier to write syslog-ng configurations in Visual Studio Code
 
 The following features are planned to be included in the scope of the project:
 
-   Snippets
+   ### Snippets
 
    I think the most important situation in the creation of the snippets is the control of the syntax required. For   
    this reason, we need to specify the required options and spelling in the syslog configuration. In particular, 
