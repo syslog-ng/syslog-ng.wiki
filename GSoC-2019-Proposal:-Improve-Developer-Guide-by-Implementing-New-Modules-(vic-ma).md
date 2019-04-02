@@ -62,7 +62,7 @@ I have read through the syslog-ng OSE Administration Guide and have a solid high
 ### Technical Writing
 I can probably write better prose than code, am more fluent in English than Python (although it could be said that these two are the same). This is not to say that I am a bad programmer, only that two of my non-technological pursuits are philosophy and creative writing, and I think myself a better writer than coder—for now, at least.
 
-I have not had much experience with technical writing, however, and am interested in trying it out—especially in the context of an educational guide, which is particularly appealing to me. This project seems like a great way to explore the field; the writing component is a big part of why I chose to apply to this organization and for this project.
+I have not had much experience with technical writing, however, and am interested in trying it out—especially in the context of an educational guide, which is particularly appealing to me. This project seems like a great way to explore the field; the writing component is a big part of why I chose to apply to this organisation and for this project.
 
 I submitted a pull request to syslog-ng that made some small changes to the README: [#2608](https://github.com/balabit/syslog-ng/pull/2608)
 
@@ -72,7 +72,7 @@ I will work 40 hours a week.
 
 ### **Community Bonding Period** (May 6–27)
 
-Familiarize myself with the codebase; learn how to create the various types of plugins.
+Familiarise myself with the codebase; learn how to create the various types of plugins.
 
 ### **Weeks 1–4** (May 27–June 23)
 
@@ -97,8 +97,10 @@ Complete GitBook chapter introduction; buffer.
 # Contact
 Gitter: Victor Ma @vic-ma
 
+Github: [github.com/vic-ma](https://github.com/vic-ma)
+
 Email: vic.ma@mail.utoronto.ca
 
-Phone: Will be provided in final proposal PDF
+Phone: Provided in final proposal PDF
 
 I will be available from, at latest, 12 p.m. EST (5 p.m. CET) onwards everyday, but can start my days earlier if needed.
