@@ -1,9 +1,9 @@
 # Introduction
-Documentation plays a crucial role in open source projects. Trying to understand a foreign codebase often feels like being dropped into a maze. The way out is unknown; the flow of the code is not clear. Parts and pieces interact with one another in mysterious ways. Documentation is the map that orients new developers and leads the way through the maze of code.
+Documentation plays a crucial role in open source projects. Trying to understand a foreign codebase often feels like being dropped into a maze. The way out is unknown; the flow of the code is not clear; parts and pieces interact with one another in mysterious ways. Documentation is the map that orients new developers and leads them  through this maze of code.
 
-A good developer’s guide—one that is well-written—comprehensive yet easy to understand and economical—makes  software feel more inviting and less impenetrable. It gives a good first impression to potential contributors. Developers are more likely to devote their time and effort into a project if it is easy for them to integrate themselves into it—if they feel guided instead of lost.
+A good developer’s guide—one that is well-written—comprehensive yet easy to understand and economical—makes  software feel less impenetrable and more inviting; it gives a good first impression to potential contributors. And of course, developers are more likely to devote their time and effort into a project if it is easy for them to integrate themselves into it—if they feel guided instead of lost.
 
-This project will improve the GitBook of syslog-ng by adding a chapter for plugin programming, with sections dedicated to the various types of plugins found in syslog-ng. A non-trivial example plugin will accompany each section, to aid in the explanation.
+Thus, the goal of this project is to improve the GitBook of syslog-ng by adding a chapter for plugin programming, with sections dedicated to the various types of plugins found in syslog-ng. A non-trivial example plugin will accompany each section, to aid in the explanation. This project will attract and aid new contributors to syslog-ng.
 
 # Deliverables
 ### GitBook Chapter Introduction
