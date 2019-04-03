@@ -19,3 +19,5 @@ Submitted proposals
 
 [GSoC 2019 Proposal: Improve Debun tool collected information
 (mehul-m-prajapati)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal%3A-Improve-Debun-tool-collected-information-%28Mehul-Prajapati%29)
+
+[GSoC 2019 Proposal: Create syslog ng configuration snippets for VsCode (windonis)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Create-syslog-ng-configuration-snippets-for-VSCode-(windonis))
