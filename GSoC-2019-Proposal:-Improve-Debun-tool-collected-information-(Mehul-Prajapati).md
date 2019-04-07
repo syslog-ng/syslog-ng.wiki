@@ -1,4 +1,3 @@
-``` Initial Draft ```
 ### About myself
 I'm Mehul Prajapati, a graduate student in **Masters of Applied Computer Science** program at Concordia University.
 
@@ -25,22 +24,22 @@ The syslog-ng-debun tool collects and saves information about your syslog-ng OSE
 ### Deliverables of the project:
 - Collect files referenced in configuration (such as properties file in case of kafka destination)
 - Collect syslog-ng's internal logs with possibly higher log level (debug)
-- Create tests (maybe using pytest) for Debun
+- Create tests using [shunit2](https://github.com/kward/shunit2) for Debun
 
 ### Why the project is interesting for me?
 I like to do scripting tasks which can automate the things. I am fascinated with the design of syslog-ng.
-I have used syslog-ng and debun functionality in my professional project called: Earth quake sensor. Basically, this product can sense the earthquake and it can send sensor measurements over Amazon EC2 Cloud. On a EC2 cloud instance, I had configured syslog-ng to listen for alarm messages and log these messages in files.
+I have used syslog-ng in my project called: Earth quake sensor. Basically, this product can sense the earthquake and then it can send the sensor measurements over Amazon Cloud. On Amazon EC2 cloud instance, I had configured syslog-ng to listen for alarm messages and log those messages in files.
 
 ### What are knowledge areas required for the success of the project? 
 - Understanding of Debun tool
 - Familiarity with shell scripting
 - Familiarity with different UNIX systems
 
-### I am familiar with
+### I am comfortable with
 - Linux Bash shell scripting: https://github.com/mehul-m-prajapati/bash-scripts
 - Python and C programming
 - git (Contribution through Pull requests)
-- Various Unix flavors: Red Hat, OpenSUSE, Ubuntu, Solaris, Fedora
+- Various Unix flavors: Red Hat, OpenSUSE, Ubuntu, Solaris, Fedora, AIX, HPUX, Oracle, FreeBSD
 
 ### I need to improve on
 - Familiarity with the internal working of Debun
@@ -52,8 +51,9 @@ I have used syslog-ng and debun functionality in my professional project called:
 - Improve my knowledge of Debun script and usage
 
 ### 27 May - 10 June:
-- Find out files referenced in the configuration
-- Make a function in Debun script which can list above files
+- Find out files which are referenced in the configuration
+(e.g. properties file in case of kafka destination)
+- Make a new function in Debun script which can list above files
 
 ### 10 June - 22 June:
 - Develop tests for newly added functionality
