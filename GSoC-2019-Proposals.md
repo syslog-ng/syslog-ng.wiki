@@ -23,4 +23,5 @@ Submitted proposals
 [GSoC 2019 Proposal: Create syslog ng configuration snippets for VsCode (windonis)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Create-syslog-ng-configuration-snippets-for-VSCode-(windonis))
 
 [GSoC 2019 Proposal: Create syslog ng configuration snippets for VSCode (chen-assert)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Create-syslog-ng-configuration-snippets-for-VSCode-(chen-assert))
+
 [GSOC 2019 Proposal: Create syslog-ng configuration snippets for VIM  (Zhongwen Xu)](https://github.com/balabit/syslog-ng/wiki/GSOC-2019-Proposal:-Create-syslog-ng-configuration-snippets-for-VIM--(Zhongwen-Xu))
