@@ -160,7 +160,7 @@ necessary format the code, update docs and tests
 
 **Intern experience**: 
 
-​	1) Microsoft Engineering Institute (2018.07-2018.09)  o365 AntiSpam  Software engineering Intern
+​	1) Microsoft in Asia (2018.07-2018.09)  o365 AntiSpam  Software engineering Intern
 
 ​     ***WorkFlow Framework  in Azure***    
 
