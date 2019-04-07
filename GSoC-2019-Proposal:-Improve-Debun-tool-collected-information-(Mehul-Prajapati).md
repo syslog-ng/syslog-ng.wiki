@@ -46,17 +46,17 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Debun tool coding style
 
 ## Project timeline
-### 6 May - 27 May: (Community Bonding Period)
+### 6 May - 26 May: (Community Bonding Period)
 - Increase familiarity with the mentor and the community
 - Improve my knowledge of Debun script and usage
 
 ### 27 May - 10 June:
 - Find out files which are referenced in the configuration
 (e.g. properties file in case of kafka destination)
-- Make a new function in Debun script which can list above files
+- Make a new function in Debun script which can list those files
 
 ### 10 June - 22 June:
-- Develop tests for newly added functionality
+- Develop tests in shunit2 for newly added functionality
 - Code review with the mentor
 
 ### 22 June - 24 June:
@@ -68,11 +68,14 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 higher log level (debug, info, notice, warm, err)
 
 ### 8 July - 22 July:
-- Develop tests for newly added functionality
+- Develop tests for newly added code in Debun
 - Review with mentor
 - Bug fixing
 
-### 22 July - 9 Aug:
+### 22 July - 24 July:
+- Submit Phase 2 evaluation
+
+### 24 July - 9 Aug:
 - Finish all tests for Debun
 - Write documentation
 
@@ -82,7 +85,8 @@ higher log level (debug, info, notice, warm, err)
 - Review both the code and the documentation
 
 ### 19 Aug - 26 Aug:
-- Submit final code
+- Make a new Pull Request on syslog-ng for all completed tasks of Debun project
+- Fix code reviews
 - Submit final evaluation
 
 ### Contributions to syslog-ng:
