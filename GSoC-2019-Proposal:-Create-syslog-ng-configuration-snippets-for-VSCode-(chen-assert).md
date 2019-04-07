@@ -19,12 +19,12 @@ I can use that to quickly make my configure in syslog-ng
 ![gif1](https://chenassert.xyz/img/1.gif)
 
 
-###### Basic goals
+##### Basic goals
 1. Writing comprehensive code snippets for Syslog-ng's configurations.
 2. Pack snippets into a plugin and release it in VSCode market.
 3. Do a complete test about every snippet (in syntax and function).
 4. Make the plugin be easy  to modify and update.
-###### stretch goals 
+##### stretch goals 
 1. I seldom use vim, but from my research, as the basic function of code snippets, the work in vim is similar with VSCode, and we shouldn't let the snippets code different in the two editors. So we could rewrite the snippets in vim's pattern to make them identical. Furthermore, we could try to use one language to generate two kinds of snippets, and finally even make a universal generator.
 2. As a released plugin in VSCode market, we could add more syntax check, code/option hints functions in the plugin to make VSCode better support to this framework and further improve the user experience.
 # Skills
