@@ -7,7 +7,7 @@ Apart from college studies, I do competitive programming on HackerRank and onlin
 
 I can easily work 20-30 hours per week or even more according to the requirements.
 
-**Location**: Montreal, Canada (UTC - 4)
+**Location**: Montreal, Canada (GMT - 4)
 
 #### Contact Information
 |Name|Link|
