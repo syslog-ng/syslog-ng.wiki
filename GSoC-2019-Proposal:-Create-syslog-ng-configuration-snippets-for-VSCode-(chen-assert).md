@@ -5,7 +5,7 @@ The basic idea is to build a VSCode snippets plugin that can help users in writi
 * VSCode is a famous cross-platform editor in programming, especially in operations engineers. By writing and release the snippets plugin in VSCode market, we could do a minor facilitate to its accessibility, accelerate users' workflow, perfect ecology and make this logging framework becoming a little more attractive.
 * I usually use VSCode in both Windows and Linux, and I used to write many C++ macros to simply my work when solving algorithm question, but afterwards I found it is a little inconvenient and do some try to write them in VSCode snippets. This project really attracts me because I can really write some universal snippets and share to others, let my code could easily be reused in many places.
 # Deliverables
-###### Demo
+##### Demo
 Code snippets are templates that make it easier to enter repeating code patterns, such as loops or conditional-statements, this function can accelerate and Simplify our code writing.
 
 For example:
