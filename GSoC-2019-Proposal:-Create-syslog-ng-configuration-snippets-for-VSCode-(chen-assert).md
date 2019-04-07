@@ -30,7 +30,7 @@ I can use that to quickly make my configure in syslog-ng
 # Skills
 1.	Basic knowledge about syslog-ng
 2.	Ability about writing VSCode plugin
-3.	C and python programming
+3.	C and Python programming
 ### Needed skills
 1.	Professional knowledge about configuration syntax
 2.	Deep knowledge about writing code generator
@@ -94,7 +94,9 @@ I can use that to quickly make my configure in syslog-ng
 ### Skills&Experience
 I am chen-assert, a junior undergraduate student in Software Engineering at University College Dublin. As a teaching assistant at my university, I have many experiences to teach others about how to configure and use the basic function of a thing. 
 
-I also Interested in algorithm and got a bronze prize in 2018's ACM-ICPC regional competition. Besides, I did some learning about machine learning and statistic in Coursera, and have some experience to use remote services. I am familiar with using C, JAVA. Kotlin, python and solid foundation about computer network, and have an internship experience in a start-up company(about block-chain) last year
+I also Interested in algorithm and got a bronze prize in 2018's ACM-ICPC regional competition. Besides, I did some learning about machine learning and statistic in Coursera, and have some experience to use remote services. I am familiar with using C, JAVA. Kotlin, Python and solid foundation about computer network, and have an internship experience in a start-up company(about block-chain) last year.
+
+I used writed Android application, JAVA based network communication system, web page using tensorflow.js, and now I am working on a class project with restful api.
 
 In addition to the above, I am always curious to take upon new challenges and creating new things.
 
