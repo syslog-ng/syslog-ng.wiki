@@ -39,7 +39,7 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Linux Bash shell scripting: https://github.com/mehul-m-prajapati/bash-scripts
 - Python and C programming
 - git (Contribution through Pull requests)
-- Various Unix flavors: Red Hat, OpenSUSE, Ubuntu, Solaris, Fedora, AIX, HPUX, Oracle, FreeBSD
+- Various Unix flavors: Red Hat, Ubuntu, Solaris, Fedora, AIX, HPUX, Oracle, FreeBSD
 
 ### I need to improve on
 - Familiarity with the internal working of Debun
@@ -58,7 +58,7 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 
 ### 10 June - 22 June:
 - Develop tests using shunit2 framework for newly added functionality
-- Test the code on different Unix systems (i.e. testbench or on a virtual machine)
+- Test the code on different Unix systems (i.e. using testbench or configuring a virtual machine)
 - Code review with the mentor
 
 ### 22 June - 24 June:
