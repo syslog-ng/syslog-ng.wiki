@@ -51,7 +51,7 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Improve my knowledge of Debun script and usage
 
 ### 27 May - 10 June:
-- Discover files which are referenced in the configuration
+- Locate files which are referenced in the configuration
 (e.g. properties file in case of kafka destination)
 - Make a new function in Debun script which can list those files
 - Search for testbench of Unix systems such as Solaris, FreeBSD, Fedora, Oracle etc.
