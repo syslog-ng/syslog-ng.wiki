@@ -19,7 +19,7 @@ I can easily work 20-30 hours per week or even more according to the requirement
 |Medium| https://medium.com/@Mehul2802|
 
 ### Project overview
-The syslog-ng-debun tool collects and saves information about your syslog-ng OSE installation, making troubleshooting easier, especially if one ask help about syslog-ng OSE related problem. The goal of this project is to improve the current debun tool.
+The syslog-ng-debun tool collects and saves information about your syslog-ng OSE installation, making troubleshooting easier. The goal of this project is to improve the current debun tool by adding new features and developing tests of newly added features.
 
 ### Deliverables of the project:
 - Collect files referenced in configuration (such as properties file in case of kafka destination)
