@@ -49,6 +49,14 @@ notetaking through programming down to file management.
 learn the basics of it before GSoC starts and train myself throughout
 the project.
 
+## Needed improvements
+
+I need to improve my skills on the following;
+
+- BISON
+  - BISON rules, databases
+- Vim custom code snippets
+
 # Timeline
 
 I plan on working 40 hours a week.
