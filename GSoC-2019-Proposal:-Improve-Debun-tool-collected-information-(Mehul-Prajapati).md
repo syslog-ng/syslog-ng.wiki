@@ -54,7 +54,7 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Locate files which are referenced in the configuration
 (e.g. properties file in case of kafka destination)
 - Make a new function in Debun script which can list those files
-- Search for testbench of Unix systems such as Solaris, FreeBSD, Fedora, Oracle etc.
+- Setup a testbench of various Unix systems such as Solaris, FreeBSD, Fedora, Oracle etc.
 
 ### 10 June - 22 June:
 - Develop tests using shunit2 framework for newly added functionality
