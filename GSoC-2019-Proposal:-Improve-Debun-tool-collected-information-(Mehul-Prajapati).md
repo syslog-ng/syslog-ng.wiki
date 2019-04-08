@@ -56,7 +56,7 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 - Make a new function in Debun script which can list those files
 
 ### 10 June - 22 June:
-- Develop tests in shunit2 for newly added functionality
+- Develop tests using shunit2 framework for newly added functionality
 - Code review with the mentor
 
 ### 22 June - 24 June:
