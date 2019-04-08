@@ -70,25 +70,24 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 higher log level (debug, info, notice, warm, err)
 
 ### 8 July - 22 July:
-- Develop tests for newly added code in Debun
-- Review with mentor
+- Develop test cased for newly added code in Debun
+- Code review with mentor
 - Bug fixing
 
 ### 22 July - 24 July:
 - Submit Phase 2 evaluation
 
 ### 24 July - 9 Aug:
-- Finish all tests for Debun
+- Complete the remaining tasks
 - Write documentation
 
 ### 9 Aug - 19 Aug:
 - Buffer Period
-- Complete the remaining tasks
 - Review both the code and the documentation
 
 ### 19 Aug - 26 Aug:
-- Make a new Pull Request on syslog-ng for all completed tasks of Debun project
-- Fix code reviews
+- Make a new pull request on syslog-ng for all completed tasks of Debun project
+- Fix code reviews of pull request
 - Submit final evaluation
 
 ### Contributions to syslog-ng:
