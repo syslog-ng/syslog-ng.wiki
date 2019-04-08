@@ -70,8 +70,8 @@ I have used syslog-ng in my project called: Earth quake sensor. Basically, this 
 higher log level (debug, info, notice, warm, err)
 
 ### 8 July - 22 July:
-- Develop test cased for newly added code in Debun
-- Code review with mentor
+- Develop test cases for newly added code in Debun
+- Code review and changes
 - Bug fixing
 
 ### 22 July - 24 July:
