@@ -104,7 +104,7 @@ I have always been passionate about optimizing and improving performance of my c
 |Name|Parth Wazurkar|
 |Country|India|
 |Email|parthwazurkar@gmail.com|
-|Contact Details|+919552283766/+918668509601|
+|Contact Details|Added in the final pdf|
 |Time Zone|Nagpur, India UTC+5:30 |
 |Website|https://parthw1.github.io|
 |Github|https://github.com/parthw1|
