@@ -111,11 +111,11 @@ I have always been passionate about optimizing and improving performance of my c
 
 ## About Me
 
-I am Parth Wazurkar, a pre final year student from Indian Institute of Information Technology, Nagpur pursuing computer science and engineering. I had participated in GSoC 2018 with The FreeType organisation and worked on a project “Integrating VFlib’s TeX format drivers into FreeType”. I love to participate in open source software development, I also regularly do competitive programming. I have been working with C, Linux Bash Shell, and Unix build tools from quite a long time. My GSoC 2018 projeAlso, some implementation details have also been addressed.ct was also based in C. I have 24/7 internet access and do not have any work commitments during the summer. I can easily work 30 hours per week or even more according to the requirements.
+I am Parth Wazurkar, a pre-final year student from Indian Institute of Information Technology, Nagpur pursuing computer science and engineering. I had participated in GSoC 2018 with The FreeType organisation and worked on a project “Integrating VFlib’s TeX format drivers into FreeType”. I love to participate in open source software development, I also regularly do competitive programming. I have been working with C, Linux Bash Shell, and Unix build tools from quite a long time. My GSoC 2018 project was also based in C. I have 24/7 internet access and do not have any work commitments during the summer. I can easily work 30 hours per week or even more according to the requirements.
 
 ## Contributions to Syslog-ng
 
 I am an active participant in gitter conversations. I am also contributing to the syslog-ng's issues. Currently I have submitted one PR and wish to submit more in the near future.
 #### Pull Requests:
-- [syslog-ng: 2611](https://github.com/balabit/syslog-ng/pull/2611)
+- [syslog-ng: 2661](https://github.com/balabit/syslog-ng/pull/2661)
 
