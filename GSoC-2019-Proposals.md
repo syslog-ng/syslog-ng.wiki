@@ -29,3 +29,5 @@ Submitted proposals
 [GSOC 2019 Proposal: Analyze and improve JSON performance  (xenixz)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Analyze-and-improve-JSON-performance-(xenixz))
 
 [GSoC 2019 Proposal: Improve Developer Guide by Implementing New Modules (kmranrg)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Improve-Developer-Guide-by-Implementing-New-Modules-(kmranrg))
+
+[GSoC 2019 Proposal: Analyze and improve JSON performance (parthw1)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Analyze-and-improve-JSON-performance-(parthw1))
