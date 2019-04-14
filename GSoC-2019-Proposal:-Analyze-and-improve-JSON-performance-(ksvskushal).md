@@ -51,4 +51,4 @@ This project aims at improving the JSON parser/formatter performance in syslog-n
 |University|IIT Guwahati|
 |Time Zone|Guwahati, India UTC+5:30 |
 |Github|https://github.com/ksvskushal|
-
+|LinkedIn|https://www.linkedin.com/in/kushalksvs/|
