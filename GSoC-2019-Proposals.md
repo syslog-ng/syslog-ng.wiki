@@ -32,4 +32,4 @@ Submitted proposals
 
 [GSoC 2019 Proposal: Analyze and improve JSON performance (WqyJh)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Analyze-and-improve-JSON-performance-(WqyJh))
 
-[GSoC 2019 Proposal: Analyze and improve JSON performance (ksvskushal)] (https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Analyze-and-improve-JSON-performance-(ksvskushal))
+[GSoC 2019 Proposal: Analyze and improve JSON performance (ksvskushal)](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposal:-Analyze-and-improve-JSON-performance-(ksvskushal))
