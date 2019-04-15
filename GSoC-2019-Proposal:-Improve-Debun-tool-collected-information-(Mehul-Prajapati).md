@@ -112,3 +112,4 @@ I am actively participating in gitter conversations. Also, I am directly contrib
 |14|test_csvparser_perf: rewrite test cases in criterion | [#2620](https://github.com/balabit/syslog-ng/pull/2620)
 |15|test_diskq: rewrite test cases in criterion | [#2621](https://github.com/balabit/syslog-ng/pull/2621)
 |16|undefined warnings fixes | [#2678](https://github.com/balabit/syslog-ng/pull/2678)
+|17|old style definition warning fixes | [#2680](https://github.com/balabit/syslog-ng/pull/2680)
