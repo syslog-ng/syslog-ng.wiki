@@ -1,6 +1,3 @@
-> Please note that this proposal is currently a draft. I'd be more than happy to hear about
-your ideas on how this proposal could be improved, or what it's missing right now!
-
 # Introduction
 
 - *Vim* is a widely used text editor among system administrators, programmers and basically
