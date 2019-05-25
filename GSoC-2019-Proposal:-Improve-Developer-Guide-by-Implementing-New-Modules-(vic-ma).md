@@ -80,8 +80,8 @@ Complete `static-file()` and source driver GitBook section.
 
 1. Write skeleton for plugin file
 2. Implement plugin functionality
-3. Write GitBook section
-4. Buffer
+3. Buffer
+4. Write GitBook section
 
 ### **Weeks 5–7** (June 24–July 14)
 
