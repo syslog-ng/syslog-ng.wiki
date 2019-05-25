@@ -78,17 +78,32 @@ Familiarise myself with the codebase; learn how to create the various types of p
 
 Complete `static-file()` and source driver GitBook section.
 
+1. Write skeleton for plugin file
+2. Implement plugin functionality
+3. Write GitBook section
+4. Buffer
+
 ### **Weeks 5–7** (June 24–July 14)
 
 Complete `ordered-parser()` and parser GitBook section.
+
+1. Write skeleton for plugin file
+2. Implement plugin functionality
+3. Write GitBook section
 
 ### **Weeks 8-9** (July 15–28)
 
 Complete `length()` and filter function GitBook section.
 
+1. Write plugin
+2. Write GitBook section
+
 ### **Weeks 10-11** (July 29–August 11)
 
 Complete `IETF-to-BSD()` and template function GitBook section.
+
+1. Write plugin
+2. Write GitBook section
 
 ### **Week 12** (August 12–19)
 
