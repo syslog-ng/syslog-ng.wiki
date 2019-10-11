@@ -1,5 +1,4 @@
 # How to use Kira
-Last updated: 2018.09.05 by mitzkia
 
 ## General information
 URL: https://ci.syslog-ng.com
