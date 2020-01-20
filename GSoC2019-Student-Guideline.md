@@ -1,16 +1,16 @@
 If you want to participate in syslog-ng GSoC occasion you should do the followings
 
 
-Those who fixed issues in the syslog-ng could gain advantages: they could provide better proposals, and we are favoring somebody who contributed against somebody who did not.
-You could pick an easy bug in syslog-ng, and try to solve it, or contribute something worthwhile.
+Those who fixed issues in the syslog-ng could gain advantages: they could provide better proposals, and we are favoring somebody who contributed against somebody did not.
+You could pick an easy bug in syslog-ng, and try to solve it, or contribute something worth.
 
-1) Please checkout the [syslog-ng](https://github.com/syslog-ng/syslog-ng) from the GitHub, and build it. If something isn't clean, or you faced with a problem, ask on the [syslog-ng mail lists](https://lists.balabit.hu/mailman/listinfo/syslog-ng) or on our [Gitter](https://gitter.im/balabit/syslog-ng) room.
+1) Please checkout the [syslog-ng](https://github.com/balabit/syslog-ng) from the GitHub, and build it. If something isn't clean, or you faced with a problem, ask on the [syslog-ng mail lists](https://lists.balabit.hu/mailman/listinfo/syslog-ng) or on our [Gitter](https://gitter.im/balabit/syslog-ng) room.
 
-2) Look at our [idea page](https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020-Idea-&-Project-list). Select a project for which you want to work. If you have an idea, but it isn't not contained by our idea page please let us know about it.
+2) Look at our [idea page](https://github.com/balabit/syslog-ng/wiki/GSoC2019-Idea-&-Project-list). Select a project for which you want to work. If you have an idea, but it isn't not contained by our idea page please let us know about it.
 
-3) Before you submit a proposal, please read our descriptions about [what we expect in a proposal](https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020-Student-Guideline#creating-a-proposal-for-gsoc)
+3) Before you submit a proposal, please read our descriptions about [what we expect in a proposal](https://github.com/balabit/syslog-ng/wiki/GSoC2019-Student-Guideline#creating-a-proposal-for-gsoc)
 
-4) To submit a proposal, please create a new Wiki page for it, as described [here](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposals), and don't forget to record it on GSoC with google page, with a link back to the created wiki page.
+4) To submit a proposal, please create a new Wiki page for it, as described [here](https://github.com/balabit/syslog-ng/wiki/GSoC-2019-Proposals), and don't forget to record it on GSoC with google page, with a link back to the created wiki page.
 
 Additional information:
 ===
