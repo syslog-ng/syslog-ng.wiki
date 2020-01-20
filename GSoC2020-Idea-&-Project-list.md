@@ -18,6 +18,7 @@ Table of contents
     7. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
     8. add $(dns-resolve-name) template function
     9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
+    10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
 
 
 [gh:alltilla]: https://github.com/alltilla
