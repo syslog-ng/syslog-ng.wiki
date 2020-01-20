@@ -5,12 +5,6 @@ This is a growing collection of information regarding various aspects
 of syslog-ng, and also a place to list and coordinate efforts like our
 [Google Summer of Code participation][gsoc:2018].
 
- [gsoc:2014]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2014
- [gsoc:2015]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2015
- [gsoc:2016]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2016
- [gsoc:2018]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2018
- [gsoc:2019]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2019
- [gsoc:2020]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020
 
 Contents
 --------
@@ -40,12 +34,19 @@ Contents
 * [Kira (syslog-ng automate test system)](https://github.com/syslog-ng/syslog-ng/wiki/Kira---syslog-ng-automate-test-system)
 * [[Cross-compile syslog-ng]]
 
+ [gsoc:2020]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020
+ [gsoc:2020:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020-Idea-&-Project-list
+ [gsoc:2019]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2019
  [gsoc:2019:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2019-Idea-&-Project-list
+ [gsoc:2018]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2018
  [gsoc:2018:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2018-Idea-&-Project-list
+ [gsoc:2016]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2016
  [gsoc:2016:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2016-Idea-&-Project-list
+ [gsoc:2015]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2015
  [gsoc:2015:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2015-Idea-&-Project-list
  [gsoc:2015:proposals]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2015-Proposals
  [gsoc:2014:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2014-Idea-&-Project-list
  [gsoc:2014:proposals]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2014-Proposals
+ [gsoc:2014]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2014
  [universe:qpa-2015]: https://github.com/syslog-ng/syslog-ng/wiki/QPA---2015
  [jenkins]: https://github.com/syslog-ng/syslog-ng/wiki/Jenkins-CI-(Kira)
