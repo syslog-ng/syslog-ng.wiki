@@ -10,9 +10,14 @@ of syslog-ng, and also a place to list and coordinate efforts like our
  [gsoc:2016]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2016
  [gsoc:2018]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2018
  [gsoc:2019]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2019
+ [gsoc:2020]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020
 
 Contents
 --------
+* [Google Summer of Code 2020][gsoc:2020]
+  - [Idea page][gsoc:2020:ideas]
+  - [Student Guideline](https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020-Student-Guideline)
+  - [Proposals](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposals)
 * [Google Summer of Code 2019][gsoc:2019]
   - [Idea page][gsoc:2019:ideas]
   - [Student Guideline](https://github.com/syslog-ng/syslog-ng/wiki/GSoC2019-Student-Guideline)
