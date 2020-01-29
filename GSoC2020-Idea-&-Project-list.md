@@ -22,6 +22,7 @@ Table of contents
     11. create MQTT source and/or destination
     12. investigate the current state of syslog-ng on MacOS (build capability, feature coverage)
     13. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
+    14. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
 
 
 [gh:alltilla]: https://github.com/alltilla
