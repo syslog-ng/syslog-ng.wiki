@@ -9,20 +9,9 @@ Table of contents
 
 2. [Ideas](#ideas)
 
-    1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
-    2. add support for templates in the topic() option of the kafka() destination
-    3. add support for reingesting orphaned disk queue files (that can be initiated on demand via syslog-ng-ctl and that survives a syslog-ng restart and which handles syslog-ng flow control gracefully)
-    5. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
-    6. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
-    7. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
-    8. add $(dns-resolve-name) template function
-    9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
-    10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
-    11. create MQTT source and/or destination
-    12. investigate the current state of syslog-ng on MacOS (build capability, feature coverage)
-    13. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
-    14. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
+    1. Add support for templates in the topic() option of the kafka() destination (#Add-support-for-the-template()-syntax-in-the-kafka()-destination)
 
+3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
 [gh:alltilla]: https://github.com/alltilla
 [gh:MrAnno]: http://github.com/MrAnno
@@ -93,3 +82,72 @@ To submit your proposal, create a new Wiki page for it, as described [in the GSo
 ------------------------------------------------------------------------
 Ideas
 =====
+
+### Add support for the template() syntax in the kafka() destination
+
+**Brief description**
+Recently a C based implementation of the kafka() destination was added to
+replace the older Java based one for performance. One feature that the Java
+implementation supported and the current C based one does not is support for
+the template syntax in the topic() parameter.
+
+The goal of this idea is to implement support for the standard syslog-ng
+template syntax in this parameter, allowing the use of multiple kafka
+topics, depending on the value of a syslog-ng name-value pair.
+
+Example:
+```
+
+# this example causes syslog-ng to produce log messages on a per-host topic,
+# called syslog-ng.<HOSTNAME>
+destination d_kafka {
+                kafka(config(
+                             "queue.buffering.max.ms" => "1000",
+                             "message.timeout.ms" => "5000",
+                             "debug" => "all"
+                      )
+                      bootstrap-servers("localhost:9092")
+                      flush-timeout-on-shutdown(1000)
+                      topic("syslog-ng.$HOST")
+                      key("${HOST}_${PROGRAM}_${PID}")
+                      message("$(format-json --scope nv-pairs)"));
+
+};
+```
+
+**Proposed by: **[Balazs Scheidler][gh:bazsi]
+**Mentor: ** [Balazs Scheidler][gh:bazsi]
+
+**Difficulty: easy**
+
+**Deliverables of the project:**
+ * the functioning feature
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with kafka
+ * Familiarity with C
+ * Familiarity with parallel programming/mutexes
+
+**What the student will learn:**
+ * How to deploy/use kafka as a scalable, distributed, persistent queueing
+   mechanism
+ * The basics of librdkafka, the library that implements the kafka protocol
+   in C/C++.
+ * How to get code reviewed and merged in an open source project
+
+
+Ideas that still need detailing
+===============================
+    1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
+    3. add support for reingesting orphaned disk queue files (that can be initiated on demand via syslog-ng-ctl and that survives a syslog-ng restart and which handles syslog-ng flow control gracefully)
+    5. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
+    6. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
+    7. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
+    8. add $(dns-resolve-name) template function
+    9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
+    10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
+    11. create MQTT source and/or destination
+    12. investigate the current state of syslog-ng on MacOS (build capability, feature coverage)
+    13. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
+    14. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
