@@ -12,7 +12,6 @@ Table of contents
     1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
     2. add support for templates in the topic() option of the kafka() destination
     3. add support for reingesting orphaned disk queue files (that can be initiated on demand via syslog-ng-ctl and that survives a syslog-ng restart and which handles syslog-ng flow control gracefully)
-    4. use the "arrow" syntax for specifying options in the Python/Java destinations (similar to kafka())
     5. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
     6. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
     7. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
