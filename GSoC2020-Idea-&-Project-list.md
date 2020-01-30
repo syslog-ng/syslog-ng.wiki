@@ -9,7 +9,7 @@ Table of contents
 
 2. [Ideas](#ideas)
 
-    1. Add support for templates in the topic() option of the kafka() destination (#Add-support-for-the-template()-syntax-in-the-kafka()-destination)
+    1. [Add support for templates in the topic() option of the kafka() destination](#Add-support-for-the-template()-syntax-in-the-kafka()-destination)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
