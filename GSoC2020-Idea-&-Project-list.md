@@ -10,6 +10,7 @@ Table of contents
 2. [Ideas](#ideas)
 
     1. [Add support for templates in the topic() option of the kafka() destination](#Add-support-for-the-template-syntax-in-the-kafka-destination)
+    2. [Add regexp-parser()](#add-regexp-parser)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
@@ -136,6 +137,54 @@ destination d_kafka {
    in C/C++.
  * How to get code reviewed and merged in an open source project
 
+### add regexp-parser() 
+
+syslog-ng traditionally used regexps for filtering purposes (e.g. use a regexp to route a message to 
+a different destination), however regular expressions can be useful (although pretty slow) to
+extract variable parts of log messages. This is possible today, but is a bit unintuitive:
+
+```
+# example, using a regexp to extract name value pairs from a message
+
+filter f_extract {
+    # if the pattern matches, 
+    #     $0 - populated with the entire match
+    #     $1 - populated with the value enclosed in parenthesis (the first capture group)
+    program("postfix/([a-z]+)" flags(store-matches));
+};
+```
+
+Difficulties with the syntax above:
+ * you need to use flags(store-matches), as regexp field extractions are not stored by default
+ * the names of fields are in "matches" namespace ($0, $1, $2 ...), which can be difficult to remember and which get overwritten by the next regexp
+ * one can set() a "normal" name-value pair using the value of $1 with a rewrite rule, but the config quickly becomes cumbersome/unreadable
+ * one can also set a "normal" name-value pair by employing the PCRE named capture group syntax (named subpatterns section in the man page pcrepattern(3)), but you can't use dots in the names which is regularly used in the naming of syslog-ng name-value pairs
+ * filters should not be mutating the message (which they do with flags(store-matches))
+
+Solution:
+ * the goal is to create a regexp-parser() construct that is a parser not a filter
+ * the regexp-parser() should be able to 
+   - use multiple regular expressions, these should be processed in order, the first successfully matching one causes the processing to stop
+   - should support the prefix() option common to other parsers, so that named subpatterns can get a prefix in their names
+   - if none of the regexps match, the parser should drop the message by returning FALSE
+
+**Proposed by: **[Balazs Scheidler][gh:bazsi]
+**Mentor: ** [Balazs Scheidler][gh:bazsi]
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * the functioning feature, tests, documentation
+ * performance test (how many messages can be processed by a single regexp per second)
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Familiarity with parallel programming/mutexes
+
+**What the student will learn:**
+ * The basics of the PCRE library, how to compile/execute regular expressions
+ * How to get code reviewed and merged in an open source project
 
 Ideas that still need detailing
 ===============================
