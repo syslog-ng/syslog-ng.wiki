@@ -11,6 +11,7 @@ Table of contents
 
     1. [Add support for templates in the topic() option of the kafka() destination](#Add-support-for-the-template-syntax-in-the-kafka-destination)
     2. [Add regexp-parser()](#add-regexp-parser)
+    3. [Create MQTT source and/or destination](Create-MQTT-source-and/or-destination)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
@@ -116,8 +117,9 @@ destination d_kafka {
 };
 ```
 
-**Proposed by: **[Balazs Scheidler][gh:bazsi]
-**Mentor: ** [Balazs Scheidler][gh:bazsi]
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi]
 
 **Difficulty: easy**
 
@@ -168,8 +170,9 @@ Solution:
    - should support the prefix() option common to other parsers, so that named subpatterns can get a prefix in their names
    - if none of the regexps match, the parser should drop the message by returning FALSE
 
-**Proposed by: **[Balazs Scheidler][gh:bazsi]
-**Mentor: ** [Balazs Scheidler][gh:bazsi]
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi]
 
 **Difficulty: medium**
 
@@ -186,6 +189,39 @@ Solution:
  * The basics of the PCRE library, how to compile/execute regular expressions
  * How to get code reviewed and merged in an open source project
 
+### Create MQTT source and/or destination
+
+**Brief description:**
+
+MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol.
+It was designed as an extremely lightweight publish/subscribe messaging transport.
+It is useful for connections with remote locations where a small code footprint
+is required and/or network bandwidth is at a premium. (http://mqtt.org/)
+
+The student should create MQTT subscriber/publisher in syslog-ng, over the
+already present TCP/IP implementation.
+
+Proposed by: [Laszlo Varady][gh:MrAnno]
+
+Mentor: [Attila Szakacs][gh:alltilla]
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * the functioning MQTT source and/or destination
+
+**Desirable skills:**
+ * Familiarity with C
+ * Familiarity with syslog-ng
+ * Familiarity with TCP/IP
+ * Familiarity with TLS
+
+**What the student will learn:**
+ * How the MQTT protocol works
+ * How a publisher/subscriber model looks like in C
+ * Different aspects and difficulties of high-performance message transfer
+ * How to get code reviewed and merged in an open source project
+
 Ideas that still need detailing
 ===============================
     1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
@@ -196,7 +232,6 @@ Ideas that still need detailing
     8. add $(dns-resolve-name) template function
     9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
     10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
-    11. create MQTT source and/or destination
-    12. investigate the current state of syslog-ng on MacOS (build capability, feature coverage)
-    13. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
-    14. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
+    11. investigate the current state of syslog-ng on MacOS (build capability, feature coverage)
+    12. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
+    13. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
