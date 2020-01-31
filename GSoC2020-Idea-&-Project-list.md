@@ -271,4 +271,3 @@ Ideas that still need detailing
     9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
     10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
     11. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
-    12. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
