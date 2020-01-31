@@ -12,6 +12,7 @@ Table of contents
     1. [Add support for templates in the topic() option of the kafka() destination](#Add-support-for-the-template-syntax-in-the-kafka-destination)
     2. [Add regexp-parser()](#add-regexp-parser)
     3. [Create MQTT source and/or destination](#Create-MQTT-source-andor-destination)
+    4. [Investigate the current state of syslog-ng on MacOS](#Investigate-the-current-state-of-syslog-ng-on MacOS)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
@@ -139,7 +140,9 @@ Mentor: [Balazs Scheidler][gh:bazsi]
    in C/C++.
  * How to get code reviewed and merged in an open source project
 
-### add regexp-parser() 
+---
+
+### add regexp-parser()
 
 syslog-ng traditionally used regexps for filtering purposes (e.g. use a regexp to route a message to 
 a different destination), however regular expressions can be useful (although pretty slow) to
@@ -189,6 +192,8 @@ Mentor: [Balazs Scheidler][gh:bazsi]
  * The basics of the PCRE library, how to compile/execute regular expressions
  * How to get code reviewed and merged in an open source project
 
+---
+
 ### Create MQTT source and/or destination
 
 **Brief description:**
@@ -222,6 +227,39 @@ Mentor: [Attila Szakacs][gh:alltilla]
  * Different aspects and difficulties of high-performance message transfer
  * How to get code reviewed and merged in an open source project
 
+---
+
+### Investigate the current state of syslog-ng on MacOS
+
+**Brief description:**
+
+MacOS is currently not supported by syslog-ng. Only the building and the
+execution of unit tests is guaranteed. syslog-ng has a wide variety of
+sources/destinations, which might or might not work on MacOS. This could
+be investigated step-by-step, one driver at a time.
+
+The student should build and try out the available drivers of syslog-ng
+on MacOS platform, and should create a summary about them. For the not
+working drivers a brief root-cause analysis is needed. Additional task
+could be to fix the currently not working features.
+
+Proposed by: [Attila Szakacs][gh:alltilla]
+
+Mentor: [Attila Szakacs][gh:alltilla]
+
+**Difficulty: medium**
+
+**Desirable skills:**
+ * Computer with MacOS
+ * Familiarity with MacOS
+ * Familiarity with syslog-ng
+
+**What the student will learn:**
+ * The topology of the syslog-ng supported logging technologies
+ * How to write MacOS compatible Makefiles
+ * How to test a project with multiple optional dependencies on MacOS
+ * How to write a summary/documentation about an investigation/research
+
 Ideas that still need detailing
 ===============================
     1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
@@ -232,6 +270,5 @@ Ideas that still need detailing
     8. add $(dns-resolve-name) template function
     9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
     10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
-    11. investigate the current state of syslog-ng on MacOS (build capability, feature coverage)
-    12. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
-    13. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
+    11. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
+    12. gather syslog-ng dependencies and create a place, where we are notified about new releases of them
