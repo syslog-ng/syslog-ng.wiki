@@ -12,7 +12,7 @@ Table of contents
     1. [Add support for templates in the topic() option of the kafka() destination](#Add-support-for-the-template-syntax-in-the-kafka-destination)
     2. [Add regexp-parser()](#add-regexp-parser)
     3. [Create MQTT source and/or destination](#Create-MQTT-source-andor-destination)
-    4. [Investigate the current state of syslog-ng on MacOS](#Investigate-the-current-state-of-syslog-ng-on MacOS)
+    4. [Investigate the current state of syslog-ng on MacOS](#investigate-the-current-state-of-syslog-ng-on-macos)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
