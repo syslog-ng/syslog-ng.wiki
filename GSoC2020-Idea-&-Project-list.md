@@ -88,7 +88,8 @@ Ideas
 
 ### Add support for the template() syntax in the kafka() destination
 
-**Brief description**
+**Brief description:**
+
 Recently a C based implementation of the kafka() destination was added to
 replace the older Java based one for performance. One feature that the Java
 implementation supported and the current C based one does not is support for
@@ -142,7 +143,9 @@ Mentor: [Balazs Scheidler][gh:bazsi]
 
 ---
 
-### add regexp-parser()
+### Add regexp-parser()
+
+**Brief description:**
 
 syslog-ng traditionally used regexps for filtering purposes (e.g. use a regexp to route a message to 
 a different destination), however regular expressions can be useful (although pretty slow) to
@@ -262,12 +265,10 @@ Mentor: [Attila Szakacs][gh:alltilla]
 
 Ideas that still need detailing
 ===============================
-    1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
-    3. add support for reingesting orphaned disk queue files (that can be initiated on demand via syslog-ng-ctl and that survives a syslog-ng restart and which handles syslog-ng flow control gracefully)
-    5. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
-    6. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
-    7. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
-    8. add $(dns-resolve-name) template function
-    9. add regexp-parser() that uses a PCRE expression to extract name-value pairs from an input. Should support multiple regexps and a prefix() option
-    10. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
-    11. migrate travis to github actions, create tests for currently untested sources/destinations, which are now supported with github actions docker services (redis, ...)
+ 1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
+ 2. add support for reingesting orphaned disk queue files (that can be initiated on demand via syslog-ng-ctl and that survives a syslog-ng restart and which handles syslog-ng flow control gracefully)
+ 3. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
+ 4. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
+ 6. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
+ 7. add $(dns-resolve-name) template function
+ 8. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
