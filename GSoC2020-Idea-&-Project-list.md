@@ -13,6 +13,7 @@ Table of contents
     2. [Add regexp-parser()](#add-regexp-parser)
     3. [Create MQTT source and/or destination](#Create-MQTT-source-andor-destination)
     4. [Investigate the current state of syslog-ng on MacOS](#investigate-the-current-state-of-syslog-ng-on-macos)
+    5. [Add support for reingesting orphaned disk queue files](#add-support-for-reingesting-orphaned-disk-queue-files)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
@@ -263,12 +264,41 @@ Mentor: [Attila Szakacs][gh:alltilla]
  * How to test a project with multiple optional dependencies on MacOS
  * How to write a summary/documentation about an investigation/research
 
+---
+
+### Add support for reingesting orphaned disk queue files
+
+**Brief description:**
+
+When a config change ends up removing a destination with diskq enabled, its diskq
+becomes orphaned. By the end of this task syslog-ng should have a feature, that
+enables the user to reingest these files, so the remaining messages can be sent.
+
+This should be done on demand via syslog-ng-ctl. Message acknowledgement and
+flow-control must be handled.
+
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi] [Attila Szakacs][gh:alltilla]
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * the functioning feature
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+
+**What the student will learn:**
+ * What the main concepts are of reliable log handling within a single process
+ * How to get code reviewed and merged in an open source project
+
 Ideas that still need detailing
 ===============================
  1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
- 2. add support for reingesting orphaned disk queue files (that can be initiated on demand via syslog-ng-ctl and that survives a syslog-ng restart and which handles syslog-ng flow control gracefully)
- 3. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
- 4. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
- 6. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
- 7. add $(dns-resolve-name) template function
- 8. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
+ 2. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
+ 3. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
+ 4. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
+ 5. add $(dns-resolve-name) template function
+ 6. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
