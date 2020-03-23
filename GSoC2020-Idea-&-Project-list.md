@@ -294,11 +294,45 @@ Mentor: [Balazs Scheidler][gh:bazsi] [Attila Szakacs][gh:alltilla]
  * What the main concepts are of reliable log handling within a single process
  * How to get code reviewed and merged in an open source project
 
+--- 
+
+### json-parser(): add proper support for lists
+
+**Brief description:**
+
+syslog-ng recently gained the ability to work with lists, using the `$(list-*)` family of template functions. These lists are simply comma separated lists of elements represented as a string in syslog-ng's name-value pairs. The representation supports a simple form of escape mechanism, so even if the values contain a comma, it still works.
+
+The parsing of arrays in json-parser() predates this feature, so it encodes elements of the incoming array into
+separate name-value pairs, which is not easy to work with and is not really useful.
+
+The goal of this item is to turn JSON arrays into well formed lists and validate (e.g. test) that:
+  - the list functions work on them
+  - the $(format-json) template function turns these back into lists (and make sure it happens, in case it doesn't work)
+
+
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi] [Attila Szakacs][gh:alltilla]
+
+**Difficulty: easy**
+
+**Deliverables of the project:**
+ * the functioning feature
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+
+**What the student will learn:**
+ * What the main concepts are of reliable log handling within a single process
+ * How to get code reviewed and merged in an open source project
+
+
+
 Ideas that still need detailing
 ===============================
  1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
  2. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
  3. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
- 4. add support for converting arrays into $(list-*) compatible values in json-parser() (currently it uses an arcane mechanism where an index is appended to the name-value pair's name)
  5. add $(dns-resolve-name) template function
  6. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
