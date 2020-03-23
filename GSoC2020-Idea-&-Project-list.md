@@ -14,6 +14,7 @@ Table of contents
     3. [Create MQTT source and/or destination](#Create-MQTT-source-andor-destination)
     4. [Investigate the current state of syslog-ng on MacOS](#investigate-the-current-state-of-syslog-ng-on-macos)
     5. [Add support for reingesting orphaned disk queue files](#add-support-for-reingesting-orphaned-disk-queue-files)
+    6. [Add support for proper lists into json-parser()](#json-parser-add-proper-support-for-lists)
 
 3. [Ideas that still need details](#ideas-that-still-need-detailing)
 
