@@ -308,7 +308,7 @@ separate name-value pairs, which is not easy to work with and is not really usef
 
 The goal of this item is to turn JSON arrays into well formed lists and validate (e.g. test) that:
   - the list functions work on them
-  - the $(format-json) template function turns these back into lists (and make sure it happens, in case it doesn't work)
+  - the `$(format-json)` template function turns these back into lists (and make sure it happens, in case it doesn't work)
 
 
 Proposed by: [Balazs Scheidler][gh:bazsi]
