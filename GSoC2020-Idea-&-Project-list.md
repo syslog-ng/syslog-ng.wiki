@@ -335,5 +335,6 @@ Ideas that still need detailing
  1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
  2. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
  3. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
- 5. add $(dns-resolve-name) template function
- 6. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
+ 4. add $(dns-resolve-name) template function
+ 5. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
+ 6. Rotate log files based on size https://github.com/syslog-ng/syslog-ng/issues/2964
