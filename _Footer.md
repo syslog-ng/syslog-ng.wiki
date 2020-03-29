@@ -1,0 +1,1 @@
+[GSoC 2020 Proposal: Create-MQTT-source-and-or-destinations (vatsal-encs)](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal:-Create-MQTT-source-and-or-destination-(vatsal-encs))
