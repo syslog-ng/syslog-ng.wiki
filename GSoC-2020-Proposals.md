@@ -13,4 +13,4 @@ And as a final step, when the proposal Wiki page has been created, add it to thi
 
 Submitted proposals
 -------------------
-[GSoC-2020-Proposal: Create-MQTT-source-and-or-destination (vatsal-encs)](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal:-Create-MQTT-source-and-or-destination-(vatsal-encs))
+[GSoC-2020-Proposal: Create MQTT source and or destination (vatsal-encs)](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal:-Create-MQTT-source-and-or-destination-(vatsal-encs))
