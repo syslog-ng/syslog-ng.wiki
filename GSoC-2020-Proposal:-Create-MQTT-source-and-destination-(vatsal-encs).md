@@ -56,7 +56,7 @@ I have used syslog-ng in one of the IP-PBX products. This product has the featur
 
 ### June 29 - July 3:
 - Submit Phase 1 evaluation
-- Note down improvement point from mentor
+- Note down improvement points from mentor
 
 ### July 4 - July 15:
 - Create a new mqtt destination module in syslog-ng
