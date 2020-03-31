@@ -9,6 +9,8 @@
 
 ➔ LinkedIN : https://www.linkedin.com/in/vivin-peris-536a7a120/
 
+➔ GSoC proposal : https://docs.google.com/document/d/1gEbCRtEFQp4QpTCiV0dzMzT8DakJzSEGJYadFOXsJN4/edit?usp=sharing
+
 ➔ Country : India 
 
 ➔ Institute : National Institute of Technology Karnataka, Surathkal 
