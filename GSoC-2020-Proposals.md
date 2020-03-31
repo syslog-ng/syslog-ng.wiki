@@ -16,3 +16,5 @@ Submitted proposals
 [GSoC 2020 Proposal: Create MQTT source and destination (vatsal-encs)](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal%3A-Create-MQTT-source-and-destination-%28vatsal-encs%29)
 
 [GSoC 2020 Proposal:Add support for the template() syntax in the kafka() destination](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal:Add-support-for-the-template()-syntax-in-the-kafka()-destination)
+
+[GSoC 2020 Proposal : Add support for the template() syntax in the kafka() destination in C based implementation(vivinperis)](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal-:-Add-support-for-the-template()-syntax-in-the-kafka()-destination-in-C-based-implementation(vivinperis))
