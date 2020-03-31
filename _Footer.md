@@ -1,1 +1,0 @@
-[GSoC 2020 Proposal:Add support for the template() syntax in the kafka() destination](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2020-Proposal:Add-support-for-the-template()-syntax-in-the-kafka()-destination)
