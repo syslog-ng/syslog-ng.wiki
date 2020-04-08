@@ -82,51 +82,51 @@ Understand the codebase of Syslog-ng and the way it operates
 **Implementation Period**
 
                                 
-June 1st - 7th
+**June 1st - 7th**
 
 Familiarize myself with the codebase 
 
-June 8th - 14th
+**June 8th - 14th**
 
 Understand working of librdkafka and mutex’s
 
-June 15th - 21st
+**June 15th - 21st**
 
 Code the template functionality
 
-June 22nd - 29th
+**June 22nd - 29th**
 
 Code the template functionality
 
-June 29th - 3rd July
+**June 29th - 3rd July**
 
 Phase 1 evaluation
 
-July 3rd - 10th
+**July 3rd - 10th**
 
 Phase 1 review and changes
 
-July 11th - 18th
+**July 11th - 18th**
 
 Make further enhancements and fix bugs
 
-July 19th - 25th
+**July 19th - 25th**
 
 Make further enhancements and fix bugs
 
-July 27th - July 31st
+**July 27th - July 31st**
 
 Phase 2 evaluation
 
-August 1st - 7th
+**August 1st - 7th**
 
 Complete the code and document the changes
 
-August 7th - 14th
+**August 7th - 14th**
 
 Review the code and documentation
 
-August 15th - 31st
+**August 15th - 31st**
 
 Fix code reviews of PR and make final submission
 
