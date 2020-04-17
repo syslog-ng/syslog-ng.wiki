@@ -29,8 +29,11 @@ Over the span of two years, I have done courses in Machine learning, High Perfor
 
 To be honest, Syslog-ng was the first open source organization I started contributing to and the experience has been amazing. Firstly, thanks to the brilliant mentors, Mr. Furiel and Mr. Bazsi who have helped me immensely in every aspect of getting familiar with the codebase. In the span of one week, I managed to fix a bug from scratch which was merged with the codebase, build the code using docker image and by compiling the source code, learn about how kafka integrates well with Syslog-ng, change configuration of syslog-ng.conf file and play around with different possibilities and debug with the help of mentors. I also learned the importance of writing succinct code avoiding redundancies. I can surely say that the learning curve has been great and hope to work here over the summer. 
 
-**PR MERGED https://github.com/syslog-ng/syslog-ng/pull/3192**
-**PR MERGED https://github.com/syslog-ng/syslog-ng/pull/3237**
+**PR MERGED 
+
+https://github.com/syslog-ng/syslog-ng/pull/3192
+
+https://github.com/syslog-ng/syslog-ng/pull/3237**
 
 **Project Title : Add support for template() syntax for kafka destination**
 
