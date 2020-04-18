@@ -29,13 +29,16 @@ Over the span of two years, I have done courses in Machine learning, High Perfor
 
 To be honest, Syslog-ng was the first open source organization I started contributing to and the experience has been amazing. Firstly, thanks to the brilliant mentors, Mr. Furiel, Mr. Attila and Mr. Bazsi who have helped me immensely in every aspect of getting familiar with the codebase. In the span of one week, I managed to fix a bug from scratch which was merged with the codebase, build the code using docker image and by compiling the source code, learn about how kafka integrates well with Syslog-ng, change configuration of syslog-ng.conf file and play around with different possibilities and debug with the help of mentors. I also learned the importance of writing succinct code avoiding redundancies. I can surely say that the learning curve has been great and hope to work here over the summer. I also actively contribute to conversations on gitter
 
-**PR MERGED**
+###Pull Requests (March 2020 - Present)
+|No.|Description|Link
+|:---|:---|:---|
+|1|logpipe-source: disable multi-line-timeout | [#3192](https://github.com/syslog-ng/syslog-ng/pull/3192)
+|2|example-message-generator: add support for values(name1 => value1, ...) syntax where value follows template syntax| [#3237](https://github.com/syslog-ng/syslog-ng/pull/3237)
+|3|python: added support for arrow syntax | [#3247](https://github.com/syslog-ng/syslog-ng/pull/3247)
 
-https://github.com/syslog-ng/syslog-ng/pull/3192
-
-https://github.com/syslog-ng/syslog-ng/pull/3237
 
 **Project Title : Add support for template() syntax for kafka destination**
+
 
 Add support to syslog-ng template syntax in the topic() parameter  for the C based kafka implementation which was added recently due to lower memory usage compared to the earlier java implementation. Also, provide support for performance testing and load testing functionality available in Kafka.
 
