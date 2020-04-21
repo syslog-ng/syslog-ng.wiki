@@ -93,3 +93,4 @@ I am actively participating in gitter conversations. Also, I am directly contrib
 |1|scl: add sumologic-http and sumologic-syslog | [#3194](https://github.com/syslog-ng/syslog-ng/pull/3194)
 |2|rewrite: added conditional set-tag rule | [#3190](https://github.com/syslog-ng/syslog-ng/pull/3190)
 |3|example-msg-generator: support fast message generation | [#3245](https://github.com/syslog-ng/syslog-ng/pull/3245)
+|4|http: add support for proxy | [#3253](https://github.com/syslog-ng/syslog-ng/pull/3253)
