@@ -35,6 +35,7 @@ To be honest, Syslog-ng was the first open source organization I started contrib
 |1|logpipe-source: disable multi-line-timeout | [#3192](https://github.com/syslog-ng/syslog-ng/pull/3192)
 |2|example-message-generator: add support for values(name1 => value1, ...) syntax where value follows template syntax| [#3237](https://github.com/syslog-ng/syslog-ng/pull/3237)
 |3|python: added support for arrow syntax | [#3247](https://github.com/syslog-ng/syslog-ng/pull/3247)
+|4|Makefile.am: Eliminate warning for discarded qualifiers | [#3250](https://github.com/syslog-ng/syslog-ng/pull/3250)
 
 
 **Project Title : Add support for template() syntax for kafka destination**
