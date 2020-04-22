@@ -5,7 +5,7 @@
 
 ➔ Email : vivinperis98@gmail.com 
 
-➔ Github : https://gitlab.com/vivinperis98
+➔ Github : https://github.com/vivinperis
 
 ➔ LinkedIN : https://www.linkedin.com/in/vivin-peris-536a7a120/
 
