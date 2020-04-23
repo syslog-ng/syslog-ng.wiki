@@ -66,7 +66,7 @@ Familiarity with C language, Lex, Yacc and parallel programming/mutexes.
 
 **Areas I am familiar with**
 
-I have extensively worked with Kafka in my previous internship where I had to implement a 3 node multi cluster kafka architecture,coded the same in Scala and performed load testing on the same using performance testing parameters and JMeter. Also, with the help of mentors, I’ve been able to successfully build Syslog-ng from source files and using Docker and played around with configuration files to take logs from different files. I know C language from the first year of engineering and have done competitive programming in the same. I’ve also worked with Lex and Yacc as I build a simple parser to take tokens and process them. I have a fair understanding of mutexes as I had taken a course on Operating systems as a MOOC on NPTEL last semester. This is where I need to improve upon
+I have extensively worked with Kafka in my previous internship where I had to implement a 3 node multi cluster kafka architecture,coded the same in Scala and performed load testing on the same using performance testing parameters and JMeter. Also, with the help of mentors, I’ve been able to successfully build Syslog-ng from source files and using Docker and played around with configuration files to take logs from different files. I know C language from the first year of engineering and have done competitive programming in the same. I’ve also worked with Lex and Yacc as I build a simple parser to take tokens and process them. I have a basic understanding of mutexes as I had taken a course on Operating systems as a MOOC on NPTEL last semester. This is where I need to improve upon
  
 **Approach**
  
