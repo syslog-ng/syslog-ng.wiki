@@ -145,7 +145,7 @@ Intensive testing and fixing bugs if any.  Make updates to the gitbook documenta
 **Timezone**
 
 I will be present in India and will be working on the project from 3:00 AM to 
-2:00 PM UTC.>
+2:00 PM UTC
 ➔ Commitments 
 I can put in 50+ hours a week during the GSoC period as I have no other constraints. However, there might be exams for one week in between. But, I will try to finish everything beforehand 
 
