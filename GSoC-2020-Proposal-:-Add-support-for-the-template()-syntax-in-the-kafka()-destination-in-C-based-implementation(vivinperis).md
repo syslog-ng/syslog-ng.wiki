@@ -1,19 +1,19 @@
 **Google Summer of Code - 2020 Project Proposal : Syslog-ng**
 
  
-➔ Name : Vivin Flawence Peris
+ - Name : Vivin Flawence Peris
 
-➔ Email : vivinperis98@gmail.com 
+ - Email : vivinperis98@gmail.com 
 
-➔ Github : https://github.com/vivinperis
+ - Github : https://github.com/vivinperis
 
-➔ LinkedIN : https://www.linkedin.com/in/vivin-peris-536a7a120/
+ - LinkedIN : https://www.linkedin.com/in/vivin-peris-536a7a120/
 
-➔ GSoC proposal : https://docs.google.com/document/d/1gEbCRtEFQp4QpTCiV0dzMzT8DakJzSEGJYadFOXsJN4/edit?usp=sharing
+ - GSoC proposal : https://docs.google.com/document/d/1gEbCRtEFQp4QpTCiV0dzMzT8DakJzSEGJYadFOXsJN4/edit?usp=sharing
 
-➔ Country : India 
+ - Country : India 
 
-➔ Institute : National Institute of Technology Karnataka, Surathkal 
+ - Institute : National Institute of Technology Karnataka, Surathkal 
 
 
 **Background and Motivation**
@@ -57,11 +57,11 @@ Having worked on a project involving transfer and processing of humongous data d
 
 **What the project needs**
 
-Familiarity with Kafka
+ - Familiarity with Kafka
 
-Familiarity with Syslog-ng 
+ - Familiarity with Syslog-ng 
 
-Familiarity with C language, Lex, Yacc and parallel programming/mutexes.
+ - Familiarity with C language, Lex, Yacc and parallel programming/mutexes.
 
 
 **Areas I am familiar with**
@@ -70,73 +70,73 @@ I have extensively worked with Kafka in my previous internship where I had to im
  
 **Approach**
  
-➔ Phase I 
+ - Phase I 
 Get familiar with the working of the codebase of Syslog-ng, along with intricacies of librdkafka now that I know how kafka works, have got a PR merged for a bug and managed to build the source code from repository and using docker.
 
 
-➔ Phase II Start coding the changes in the kafka destination and implement the functionality to the feature. Also try for additional features such as support for multi-broker cluster and test of tolerance of the kafka server using functionality provided by kafka
+ - Phase II Start coding the changes in the kafka destination and implement the functionality to the feature. Also try for additional features such as support for multi-broker cluster and test of tolerance of the kafka server using functionality provided by kafka
  
-➔ Phase III 
+ - Phase III 
 Intensive testing and fixing bugs if any.  Make updates to the gitbook documentation to ensure changes available to developers and users with the right syntax  
  
 **Detailed Work Plan**
 
 **Community Bonding Period** 
 
-Increase familiarity with the mentor and the community
+ - Increase familiarity with the mentor and the community
 
-Understand the codebase of Syslog-ng and the way it operates
+ - Improve my understanding of the working of kafka destination
 
 **Implementation Period**
 
                                 
 **June 1st - 7th**
 
-Familiarize myself with the codebase 
+ - Familiarize myself with the codebase 
 
 **June 8th - 14th**
 
-Understand working of librdkafka and mutex’s
+ - Understand working of librdkafka and mutex’s
 
 **June 15th - 21st**
 
-Code the template functionality
+ - Code the template functionality
 
 **June 22nd - 29th**
 
-Code the template functionality
+ - Code the template functionality
 
 **June 29th - 3rd July**
 
-Phase 1 evaluation
+ - Phase 1 evaluation
 
 **July 3rd - 10th**
 
-Phase 1 review and changes
+ - Phase 1 review and changes
 
 **July 11th - 18th**
 
-Make further enhancements and fix bugs
+ - Make further enhancements and fix bugs
 
 **July 19th - 25th**
 
-Make further enhancements and fix bugs
+ - Make further enhancements and fix bugs
 
 **July 27th - July 31st**
 
-Phase 2 evaluation
+ - Phase 2 evaluation
 
 **August 1st - 7th**
 
-Complete the code and document the changes
+ - Complete the code and document the changes
 
 **August 7th - 14th**
 
-Review the code and documentation
+ - Review the code and documentation
 
 **August 15th - 31st**
 
-Fix code reviews of PR and make final submission
+ - Fix code reviews of PR and make final submission
 
 
 **Others**
