@@ -87,7 +87,7 @@ Intensive testing and fixing bugs if any.  Make updates to the gitbook documenta
 
  - Improve my understanding of the working of kafka destination  
 
- - Make a fool proof design plan
+ - Make a foolproof design plan
 
 **Implementation Period**
 
