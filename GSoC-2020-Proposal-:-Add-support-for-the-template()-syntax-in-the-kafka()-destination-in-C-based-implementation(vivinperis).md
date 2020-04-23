@@ -85,7 +85,9 @@ Intensive testing and fixing bugs if any.  Make updates to the gitbook documenta
 
  - Increase familiarity with the mentor and the community
 
- - Improve my understanding of the working of kafka destination
+ - Improve my understanding of the working of kafka destination  
+
+ - Make a fool proof design plan
 
 **Implementation Period**
 
@@ -96,7 +98,7 @@ Intensive testing and fixing bugs if any.  Make updates to the gitbook documenta
 
 **June 8th - 14th**
 
- - Understand working of librdkafka and mutex’s
+ - Understand working of librdkafka and mutex’s 
 
 **June 15th - 21st**
 
@@ -105,6 +107,7 @@ Intensive testing and fixing bugs if any.  Make updates to the gitbook documenta
 **June 22nd - 29th**
 
  - Code the template functionality
+ 
 
 **June 29th - 3rd July**
 
