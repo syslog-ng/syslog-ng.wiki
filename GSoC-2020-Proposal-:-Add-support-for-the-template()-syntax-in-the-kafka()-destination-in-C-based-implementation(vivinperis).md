@@ -37,6 +37,7 @@ To be honest, Syslog-ng was the first open source organization I started contrib
 |3|python: added support for arrow syntax | [#3247](https://github.com/syslog-ng/syslog-ng/pull/3247)
 |4|Makefile.am: Eliminate warning for discarded qualifiers | [#3250](https://github.com/syslog-ng/syslog-ng/pull/3250)
 |5|Makefile.am: Eliminate warnings for multiple errors | [#3262](https://github.com/syslog-ng/syslog-ng/pull/3262)
+|6|Kafkareadme: Updated the Kafka destination readme file with the current syntax | [#3268](https://github.com/syslog-ng/syslog-ng/pull/3268)
 
 
 **Project Title : Add support for template() syntax for kafka destination**
