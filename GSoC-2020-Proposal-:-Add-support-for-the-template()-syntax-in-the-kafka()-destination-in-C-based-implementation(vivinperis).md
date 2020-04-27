@@ -38,6 +38,7 @@ To be honest, Syslog-ng was the first open source organization I started contrib
 |4|Makefile.am: Eliminate warning for discarded qualifiers | [#3250](https://github.com/syslog-ng/syslog-ng/pull/3250)
 |5|Makefile.am: Eliminate warnings for multiple errors | [#3262](https://github.com/syslog-ng/syslog-ng/pull/3262)
 |6|Kafkareadme: Updated the Kafka destination readme file with the current syntax | [#3268](https://github.com/syslog-ng/syslog-ng/pull/3268)
+|7|crypto: fixes hang on boot due to lack of entropy | [#3271](https://github.com/syslog-ng/syslog-ng/pull/3271)
 
 
 **Project Title : Add support for template() syntax for kafka destination**
