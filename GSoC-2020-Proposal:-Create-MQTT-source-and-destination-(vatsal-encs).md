@@ -1,7 +1,7 @@
 ### About myself
 I'm Vatsal Sisodiya, a graduate student of **Masters in Software and Mechanical Engineering (dual degree)** program at Concordia University.
 
-Apart from college studies, I build cool websites in my free time. Also, I do competitive programming on LeetCode and online computer science courses (Coursera, Udacity) to improve myself as a software developer. I have 2+ years of professional work experience in C, IoT, NodeJS, and Python programming.
+Apart from college studies, I build cool websites in my free time. Also, I do competitive programming on LeetCode and online computer science courses (Coursera, Udacity) to improve myself as a software developer. I have 2+ years of experience in C, IoT, NodeJS, and Python programming.
 
 I can work 20-30 hours per week or even more according to the requirements.
 
