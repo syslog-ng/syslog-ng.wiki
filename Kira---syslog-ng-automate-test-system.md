@@ -17,7 +17,7 @@ Use your github account
 * **Test this please** -> This will force to start kira even if there was no changes in PR
 * **Ok to test** -> start the tests created by someone who is not in balabit organization(only admins can do that)
 * **Skip ci** -> do not start kira
-* **Do perftest** -> This will start performance test (this won’t be started automatically)
+* **Do stresstest** -> This will start stress test (this won’t be started automatically)
 * **Build packages please** -> Build distro packages (deb, rpm)
 
 ### Test related commands(key=value;)
@@ -32,7 +32,7 @@ Use your github account
 * @kira-syslogng test this please test=functions/destination-drivers/file-destination-driver;
 
 * @kira-syslogng test this please test branch=pzolee-test-jenkins; test=functions/destination-drivers/file-destination-driver/007-throttle.zts;
-* @kira-syslogng do perftest
+* @kira-syslogng do stresstest
 * @kira-syslogng build packages please
 
 ## Jobs
@@ -46,10 +46,8 @@ Usually running the full tests takes ~20 minutes.
 
 They compile syslog-ng with different compilers and run end to end tests.
 
-### Performance test
+### Stress test
 This will start a performance test on the PR. It tests a lot of combinations with different sources (file and network) and destinations (file, network, python and so on) and log processors (like filters, parsers). For network source, it uses 10 simultaneous network connections, for file destination, it uses 1..10 simultaneous file destinations (macro in filename).
-
-Run perftest if you really need, because it can take 1-2 hours
 
 **It checks the following things during the heavy load:**
 * There was no crash
