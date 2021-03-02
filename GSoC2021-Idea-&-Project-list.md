@@ -270,6 +270,44 @@ Mentor: [Balazs Scheidler][gh:bazsi] [Attila Szakacs][gh:alltilla]
  * What the main concepts are of reliable log handling within a single process
  * How to get code reviewed and merged in an open source project
 
+---
+
+### Extend zap logger (golang) with structured syslog-ng encoder
+
+**Brief description**
+
+The goal is to implement a syslog-ng encoder and a sink for zap[1] logger.
+he encoder should be able to keep the structured format of the log messages (eg. key-value pairs, json).
+The other part of the task is to add an SCL[2] to syslog-ng for receiving, parsing these logs.
+
+Tasks:
+
+ * Choose format
+ * Implement encoder
+ * Implement syslog-ng SCL module
+ * Documentation, blog post
+
+**Proposed by:** [Laszlo Budai][gh:lbudai]
+
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: [Laszlo Varady][gh:MrAnno] )
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * A zap logger extension and its syslog-ng counterpart - with the two anyone can easily add advanced logging capabilities into their solutions
+(filter messages based on key-value pairs, parse metrics and send to a monitoring system, deliver log messages to SIEMs, and so on).
+
+
+**Desirable skills:**
+ * Familiriaty with the Go programming language
+ * Familiarity with syslog-ng
+
+**What the student will learn:**
+ * How to format a simple message as a log message in go
+ * How to implement a zap extension in go
+ * How to implement a syslog-ng SCL module
+
+
 Ideas that still need detailing
 ===============================
  1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
