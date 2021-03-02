@@ -154,6 +154,7 @@ already present TCP/IP implementation.
 Proposed by: [Laszlo Varady][gh:MrAnno]
 
 Mentor: [Laszlo Varady][gh:MrAnno]
+
 Co-mentor: [Laszlo Budai][gh:lbudai]
 
 **Difficulty: medium**
