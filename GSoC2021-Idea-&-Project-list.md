@@ -14,6 +14,7 @@ Table of contents
     4. [Add support for reingesting orphaned disk queue files](#add-support-for-reingesting-orphaned-disk-queue-files)
     5. [Add support for proper lists into json-parser()](#json-parser-add-proper-support-for-lists)
     6. [Extend zap logger (golang) with structured syslog-ng encoder](#extend-zap-logger-golang-with-structured-syslog-ng-encoder)
+    7. [Add EOS (Exactly Once Semantics) support to kafka-c destination driver](#add-eos-exactly-once-semantics-support-to-kafka-c-destination-driver)
 
 3. [Ideas that still need detailing](#ideas-that-still-need-detailing)
 
@@ -307,6 +308,39 @@ Tasks:
  * How to format a simple message as a log message in go
  * How to implement a zap extension in go
  * How to implement a syslog-ng SCL module
+
+---
+
+### Add EOS (Exactly Once Semantics) support to kafka-c destination driver
+
+**Brief description**
+
+The goal is to extend kafka-c destination driver with [EOS](https://www.confluent.io/blog/simplified-robust-exactly-one-semantics-in-kafka-2-5/) by using the [transactional producer API](https://github.com/edenhill/librdkafka/blob/master/INTRODUCTION.md#transactional-producer).
+Kafka destination uses librdkafka and librdkafka supports Transactions from v1.4.0
+
+Tasks:
+
+ * Modify existing kafka destination driver
+ * Implement new test cases
+ * Documentation, blog post
+
+**Proposed by:** [Laszlo Budai][gh:lbudai]
+
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: TBD )
+
+**Difficulty: hard**
+
+**Deliverables of the project:**
+ Kafka destination driver supports a new messaging semantics. 
+
+**Desirable skills:**
+ * Familiriaty with the C programming language
+ * Familiarity with Kafka
+ * Familiarity with librdkafka
+
+**What the student will learn:**
+ * How http destination drivers works in syslog-ng
+ * librdkafka
 
 
 Ideas that still need detailing
