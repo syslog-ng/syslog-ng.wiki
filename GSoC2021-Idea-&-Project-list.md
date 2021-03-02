@@ -13,7 +13,7 @@ Table of contents
     3. [Investigate the current state of syslog-ng on MacOS](#investigate-the-current-state-of-syslog-ng-on-macos)
     4. [Add support for reingesting orphaned disk queue files](#add-support-for-reingesting-orphaned-disk-queue-files)
     5. [Add support for proper lists into json-parser()](#json-parser-add-proper-support-for-lists)
-    6. [Extend zap logger (golang) with structured syslog-ng encoder](#extend-zap-logger-with-syslog-ng-encoder)
+    6. [Extend zap logger (golang) with structured syslog-ng encoder](#extend-zap-logger-golang-with-structured-syslog-ng-encoder)
 
 3. [Ideas that still need detailing](#ideas-that-still-need-detailing)
 
