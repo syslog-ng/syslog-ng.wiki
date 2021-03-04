@@ -35,6 +35,7 @@ Contents
 * [Google Summer of Code 2014][gsoc:2014]
   - [Idea page][gsoc:2014:ideas]
   - [Proposals][gsoc:2014:proposals]
+* [[How to release syslog-ng]]
 * [Kira (syslog-ng automate test system)](https://github.com/syslog-ng/syslog-ng/wiki/Kira---syslog-ng-automate-test-system)
 * [[Cross-compile syslog-ng]]
 
