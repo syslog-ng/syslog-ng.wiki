@@ -2,7 +2,7 @@
 
 * Confirm the release content (with the team discuss if there is something to be merged).
 * Start the version bump workflow (for details check: 
-https://github.com/syslog-ng/syslog-ng/blob/0d2726ae94c221cc6b0ba20894d7d8161dafce6d/.github/workflows/version-bump.yml#L3-L20 )
+https://github.com/syslog-ng/syslog-ng/blob/master/.github/workflows/version-bump.yml#L3-L20 )
 * Update the version bump PR
   * Update the contribution list (include contributors from issues, e-mail list, not just code contributors)
   * Fill the `Highlights` section of the `NEWS.md`
