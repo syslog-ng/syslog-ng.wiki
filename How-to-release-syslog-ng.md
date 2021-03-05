@@ -9,3 +9,5 @@ https://github.com/syslog-ng/syslog-ng/blob/master/.github/workflows/version-bum
 * Merge the version bump PR (that should create a release Draft)
 * Notify the team and other interested persons about the Draft release for test (for example OBS)
 * Publish the release after feedback received regarding the Draft release
+* Send e-mail to the OSE mail list
+
