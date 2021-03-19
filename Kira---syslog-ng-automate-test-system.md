@@ -18,7 +18,6 @@ Use your github account
 * **Ok to test** -> start the tests created by someone who is not in balabit organization(only admins can do that)
 * **Skip ci** -> do not start kira
 * **Do stresstest** -> This will start stress test (this won’t be started automatically)
-* **Build packages please** -> Build distro packages (deb, rpm)
 
 ### Test related commands(key=value;)
 * Use specific test branch: branch=branch name;
@@ -33,7 +32,6 @@ Use your github account
 
 * @kira-syslogng test this please test branch=pzolee-test-jenkins; test=functions/destination-drivers/file-destination-driver/007-throttle.zts;
 * @kira-syslogng do stresstest
-* @kira-syslogng build packages please
 
 ## Jobs
 ### Kira-starter
