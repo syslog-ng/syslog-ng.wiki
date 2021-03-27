@@ -1,0 +1,2 @@
+# Brief description
+The goal is to extend kafka-c destination driver with EOS by using the transactional producer API. Kafka destination uses librdkafka and librdkafka supports Transactions from v1.4.0. The relevant work includes implementing new test cases, modifying the existing kafka destination driver and documenting the created functionality.
