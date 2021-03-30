@@ -138,7 +138,7 @@ I have built a prototype for this proposal: [regexp-dev branch of LittleFish33/s
   * modules/Makefile.am: include modules/regexp/Makefile.am
   * modules/CMakeList.txt: add_subdirectory(xml)
 
-**How to use: **
+**How to use:**
 
 The syntax to declare a regexp-parser:
 
