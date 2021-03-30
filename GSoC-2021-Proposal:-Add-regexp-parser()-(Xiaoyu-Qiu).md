@@ -5,7 +5,7 @@ Google Summer of Code - 2021 Project Proposal : Syslog-ng
 ## Basic Information
 
 * Name: Xiaoyu Qiu
-* Email: qiuxy23@mail2.sysu.edu.cn
+* Email: qiuxy1233@gmail.com
 * Github: [LittleFish33](https://github.com/LittleFish33)
 * Time Zone: UTC+08:00 (China)
 * Education: 2020-Present, Sun Yat-Sen University, Computer Science and Technology (master)
