@@ -47,7 +47,7 @@ open source community seeking to contribute for the long term.
 
 Furthermore, as a DevOps engineer with regular engagement in system
 administration duties, I have used tools to monitor remote devices,
-manage certralized logs and perform intrusion detection based on them
+manage centralized logs and perform intrusion detection based on them
 (mostly in real time). I have used syslog client-server structures,
 dedicated agents running on clients (ossec-wazuh) and pipelines with
 Filebeat-Kafka-Spring Boot connector-Elasticsearch-Kibana to stream,
@@ -66,7 +66,7 @@ The goal of the project is to provide support for exactly once semantics
 by the kafka destination driver.
 
 **Definition of done:**
-The project is ready and successfull when the kafka destination driver
+The project is ready and successful when the kafka destination driver
 can be configured to use exactly once semantics, all tests pass and the
 documentation about it is complete.
 
@@ -120,7 +120,7 @@ on-premises infrastructures, there are many use cases that the Kafka
 brokers are in the cloud and the messages need to pass through the
 network. In that case encryption and authentication is critical.
 Currently SSL and SASL configuration is missing sufficient tests and I would
-like to contribute on testing, documentation and production of examples of configuration for the novice user of syslog-ng.
+like to contribute to testing, documentation and production of examples of configuration for the novice user of syslog-ng.
 
 For example, the configuration for the kafka destination driver with SSL
 authentication enabled could be:
@@ -235,7 +235,7 @@ Prometheus, Grafana.
 ### November 2018 - November 2019: Fullstack Software engineer at
 Intracom-Telecom
 
-- Design and development of a unified platform of internet of things.
+- Design and development of a unified platform of the internet of things.
 Responsibilities extended from integrating devices and manipulating
 measurements (past and real-time) to designing and implementing REST
 APIs and dashboards.
