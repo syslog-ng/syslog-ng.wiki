@@ -131,5 +131,5 @@ When we run syslog-ng with this configuration file, we will begin a server that 
 
 **Note:** By default, using the network driver will cause syslog-ng to listen on IPv4, which is why we have used the -4 flag with netcat to force IPv4. This can be skipped with TCP as it will try to connect on IPv6, determine this isn’t working, and retry with IPv4. But UDP being connectionless, cannot detect it should fall back to IPv4.
 
-![Test Run](https://imgur.com/srQIOnx)
+![Test run of network driver](https://github.com/yash-mathne/syslog-ng-files/blob/f1ad5d7bcdecced84339e177e041a14cca959afe/Screenshot%202021-04-10%20at%208.20.27%20PM.png)
 
