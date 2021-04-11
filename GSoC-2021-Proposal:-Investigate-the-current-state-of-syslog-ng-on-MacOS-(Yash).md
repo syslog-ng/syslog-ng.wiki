@@ -136,12 +136,12 @@ When we run syslog-ng with this configuration file, we will begin a server that 
 
 ## **Goals and Deliverables**
 
-The goal of this project is to identify and test all the important modules avaiable on syslog-ng. 
+The goal of this project is to identify and test all the important modules available on syslog-ng. 
 
 For a given plugin, if it functions as expected the time required to test is less as opposed to if when a certain driver isn't functioning.
-(For Example, the network source driver performed as expected and took me just a day to understand and complete testing. However, network destination is erroneous on the arm macOS architecture, and have spent over 2 days trying to figure out the issue and how to test it).
+(For Example: network source driver performed as expected and took me just a day to understand and complete testing. However, network destination is erroneous on the arm macOS architecture, and have spent over 2 days trying to figure out the issue and how to test it).
 
-Given this uncertainty, I have structured the deliverables with a little flexibility in mind. However, the aim is to indeed test all the modules available to us, and if most modules work as expected then the stretch goal seems very achievable. 
+Given this uncertainty, I have structured the deliverables with a little flexibility in mind. However, the aim is to indeed test all the modules available to us, and if most modules work as expected then the stretch goals seem very achievable.
 
 ### **Modules Avaiable**
 
@@ -162,21 +162,94 @@ Given this uncertainty, I have structured the deliverables with a little flexibi
 
 I am currently in the process of figuring out which modules are important to test. Some conclusions I have come to are:
 
-* **Priority 1:**  Modules such as afsocket, affile etc, which are integral to the basic functioning of syslog-ng, need to be tested with utmost priority.
+* **Priority 1:**  Modules such as afsocket, affile etc, which are integral to the basic expected use cases of syslog-ng, need to be tested with utmost priority.
+  
+  * Modules identified till now
+  
+    * afsocket
+    * affile
+    * afprog
+    * system-source
+    * and more.
 
-* **Priority 2:** Modules such as afmongodb, afsql, kafka need to be tested with a high priority as they have external dependencies and can take time to set up and test.
+* **Priority 2:** Modules such as afmongodb, afsql, kafka need to be tested with a high priority as they have external dependancies and can take time to setup and test.
 
-* **Priority 3:** Modules with no external dependencies, such as examples module, can be tested once the above two categories are exhausted.
+  * Modules identified till now
+  
+    * afmongodb
+    * afsql
+    * kafka
+    * geoip2
+    * redis
+    * riemann
+    * java
+    * python
+    * afstomp
+    * afsmtp
+    * and more.
 
-* **Priority 4:** Modules with only no drivers or parser, such as basicfuncs can we tested with least priority.
+* **Priority 3:** Modules with no external dependencies, such as the examples module, can be tested once the above two categories are exhausted.
 
-**Definition of Done**
+* **Priority 4:** Modules with no drivers and basic parsers, such as json-plugin can we tested with least priority.
 
-Identifying and testing all the modules which fall under priority 1 and 2. 
+### **Definition of Done**
 
-**Stretch Goals**
+Identifying and testing all the modules which fall under priority 1 and 2.
 
-Identifying and testing all the modules which fall under priority 3 and 4.
+### **Stretch Goal 1 (Expected to achieve)**
+
+Identifying and testing all the modules which fall under priority 3.
+
+### **Stretch Goal 2 (Pertaining to available time)**
+
+Identifying and testing all the modules which fall under priority 4
+
 
 ## **Timeline**
 
+**Pre Coding Period**
+
+* Increase familiarity with the mentor and the community
+* Keep digging through the documentation and code of the various modules to help identify which modules and drivers to test and which to not. 
+* Improve knowledge of the codebase, including project structure, underlying technology, and code style
+  
+**Note:** I am including stretch goal 1 in the timeline as I am expecting to achieve this. However, given that external dependancies could be hard to test or have root cause analysis for, I have defined it as a stretch goal.
+
+**Week 1 (7 June - 13 June)**
+
+Discuss the findings of reviewing all the modules with the mentors to come up with a definative list of modules and drivers to be tested under the various priority brackets set up. 
+
+**Week 2 - 3 (14th June - 13th July)**
+
+* Test all the modules defined in priority one.
+* Write the documentation for the findings.
+* Open detailed issues of any bugs found on Github. 
+
+**Week 4 ()**
+
+* Test at least 2 external dependency module from priority 2. 
+* Write documentation for the same. 
+* Establish a testing methodology for external dependencies. 
+* Open detailed issues of any bugs found on Github. 
+
+**Week 5**
+
+Phase 1 evaluation and buffer for any unexpected delay:
+* Discuss with mentors and analyze the current testing methods, what has been done, are there any shortcomings that can be improved, what enhancements should be implemented in the next phase etc.
+* Work on a plan to open issues on GitHub for any bugs that were found during testing. 
+
+**Week 6 - 8 ()**
+
+* Finish testing all the priority 2 modules.
+* Get documentation reviewed by the mentors. 
+
+**Week 9 - 10 ()**
+
+* Finish testing all the priority 3/4 modules depending on the pertaining time. 
+* Prepare documentation for handoff.
+
+## **More Details**
+
+I have no plans for leave during the 10 week coding period and will be able to commit most of my time to this project. I am expected to work at least 18-20 hours a week on this project and more if I fall behind on my timeline. 
+
+Given the uncertain nature of the testing and the time that it can take, I have defined the timeline with priority brackets, however, my work on each test will be thorough. 
