@@ -134,4 +134,49 @@ When we run syslog-ng with this configuration file, we will begin a server that 
 ![Test run of network driver on x86_64](https://github.com/yash-mathne/syslog-ng-files/blob/main/Screenshot%202021-04-10%20at%209.05.40%20PM.png)
 ![Test run of network driver on arm64](https://github.com/yash-mathne/syslog-ng-files/blob/main/Screenshot%202021-04-10%20at%209.07.14%20PM.png)
 
+## **Goals and Deliverables**
+
+The goal of this project is to identify and test all the important modules avaiable on syslog-ng. 
+
+For a given plugin, if it functions as expected the time required to test is less as opposed to if when a certain driver isn't functioning.
+(For Example, the network source driver performed as expected and took me just a day to understand and complete testing. However, network destination is erroneous on the arm macOS architecture, and have spent over 2 days trying to figure out the issue and how to test it).
+
+Given this uncertainty, I have structured the deliverables with a little flexibility in mind. However, the aim is to indeed test all the modules available to us, and if most modules work as expected then the stretch goal seems very achievable. 
+
+### **Modules Avaiable**
+
+| Module Name | Module Name | Module Name | Module Name | Module Name |
+|:-:|:-:|:-:|:-:|:-:|
+| timestamp | confgen | affile | mod-python | java |
+| kvformat | afuser | csvparser | afsocket | kafka |
+| appmodel | xml | basicfuncs | cryptofuncs | native |
+| afprog | disk-buffer | syslogformat | azure-auth-header | openBSD |
+| examples | tfgetent | hook-commands | afamqp | pacctformat |
+| cef | linux-kmsg-format | graphite | afmongodb | redis |
+| map-value-pairs | dbparser | tags-parser | afsmtp | riemann |
+| afsnmp | json-plugin | afstomp | afsql | systemd-journal |
+| stardate | add-contextual-data | http | afstreams | native |
+| system-source | pseudofile | secure-logging | geoip2 | diskq |
+
+### **Defining Priority**
+
+I am currently in the process of figuring out which modules are important to test. Some conclusions I have come to are:
+
+* **Priority 1:**  Modules such as afsocket, affile etc, which are integral to the basic functioning of syslog-ng, need to be tested with utmost priority.
+
+* **Priority 2:** Modules such as afmongodb, afsql, kafka need to be tested with a high priority as they have external dependencies and can take time to set up and test.
+
+* **Priority 3:** Modules with no external dependencies, such as examples module, can be tested once the above two categories are exhausted.
+
+* **Priority 4:** Modules with only no drivers or parser, such as basicfuncs can we tested with least priority.
+
+**Definition of Done**
+
+Identifying and testing all the modules which fall under priority 1 and 2. 
+
+**Stretch Goals**
+
+Identifying and testing all the modules which fall under priority 3 and 4.
+
+## **Timeline**
 
