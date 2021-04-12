@@ -13,9 +13,7 @@ MacOS, as of 2021, is not officially supported by syslog-ng. Currently, only the
 
 These, unfortunately, don't have any guarantee of working as extensive testing is still pending. Moreover, Apple has also introduced their in-house Apple Silicon laptops with ARM architecture, and no tests have been done on this system whatsoever.
 
- This project aims to test and find out the current status of syslog-ng on MacOS. This project seeks to extensively test multiple modules with their various plugins on both the macOS architectures and provide a root cause analysis for if a given plugin is not working.
-
- For all the plugins tested, reproducible tests and documentation will be maintained and a root cause analysis provided if a plugin fails to function.
+The goal of this project is to test and document the current status of syslog-ng on MacOS and if possible, provide fixes for the same. This project seeks to extensively test multiple modules with their various plugins on both the macOS architectures. For all the plugins tested, reproducible tests and documentation will be maintained and a root cause analysis provided if a plugin fails to function.
  
 ## **Motivation**
 
@@ -139,7 +137,7 @@ When we run syslog-ng with this configuration file, we will begin a server that 
 The goal of this project is to identify and test all the important modules available on syslog-ng. 
 
 For a given plugin, if it functions as expected the time required to test is less as opposed to if when a certain driver isn't functioning.
-(For Example: network source driver performed as expected and took me just a day to understand and complete testing. However, network destination is erroneous on the arm macOS architecture, and have spent over 2 days trying to figure out the issue and how to test it).
+(For example, network source driver performed as expected and took me just a day to understand and complete testing. However, the network destination is erroneous on the arm macOS architecture, and have spent over 2 days trying to figure out the issue and how to test it).
 
 Given this uncertainty, I have structured the deliverables with a little flexibility in mind. However, the aim is to indeed test all the modules available to us, and if most modules work as expected then the stretch goals seem very achievable.
 
@@ -172,7 +170,7 @@ I am currently in the process of figuring out which modules are important to tes
     * system-source
     * and more.
 
-* **Priority 2:** Modules such as afmongodb, afsql, kafka need to be tested with a high priority as they have external dependancies and can take time to setup and test.
+* **Priority 2:** Modules such as afmongodb, afsql, kafka need to be tested with a high priority as they have external dependencies and can take time to setup and test.
 
   * Modules identified till now
   
@@ -213,11 +211,11 @@ Identifying and testing all the modules which fall under priority 4
 * Keep digging through the documentation and code of the various modules to help identify which modules and drivers to test and which to not. 
 * Improve knowledge of the codebase, including project structure, underlying technology, and code style
   
-**Note:** I am including stretch goal 1 in the timeline as I am expecting to achieve this. However, given that external dependancies could be hard to test or have root cause analysis for, I have defined it as a stretch goal.
+**Note:** I am including stretch goal 1 in the timeline as I am expecting to achieve this. However, given that external dependencies could be hard to test or have a root cause analysis for, I have defined it as a stretch goal.
 
 **Week 1 (7 June - 13 June)**
 
-Discuss the findings of reviewing all the modules with the mentors to come up with a definative list of modules and drivers to be tested under the various priority brackets set up. 
+Discuss the findings of reviewing all the modules with the mentors to come up with a definitive list of modules and drivers to be tested under the various priority brackets set up. 
 
 **Week 2 - 3 (14th June - 13th July)**
 
