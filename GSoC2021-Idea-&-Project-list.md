@@ -326,7 +326,7 @@ Tasks:
 
 **Proposed by:** [Laszlo Budai][gh:lbudai]
 
-**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: TBD )
+**Mentor:** [Laszlo Budai][gh:lbudai] (co-mentor: [Kokan][gh:kokan] )
 
 **Difficulty: hard**
 
