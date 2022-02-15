@@ -15,7 +15,7 @@ You could pick an easy bug in syslog-ng, and try to solve it, or contribute some
 Additional information:
 ===
 1) Please be prepared that during the application/evaluation period, you are going to receive a task related to your chosen project. This task have to be done with high quality at a given deadline, as that also going to have significant effect choosing the student.
-2) The [gitbook](https://www.gitbook.com/book/syslog-ng/getting-started/details) is a good source to learn more about syslog-ng as a developer, please check it first if you have a question. If you find some issues in it, please open an issue or pull request in order to improve it.
+2) The [gitbook](https://syslog-ng.gitbooks.io/getting-started/content/) is a good source to learn more about syslog-ng as a developer, please check it first if you have a question. If you find some issues in it, please open an issue or pull request in order to improve it.
 
 Creating a proposal for GSoC
 --------------------------------
