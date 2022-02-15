@@ -8,6 +8,10 @@ of syslog-ng, and also a place to list and coordinate efforts like our
 
 Contents
 --------
+* [Google Summer of Code 2022][gsoc:2022]
+  - [Idea page][gsoc:2022:ideas]
+  - [Student Guideline](https://github.com/syslog-ng/syslog-ng/wiki/GSoC2022-Student-Guideline)
+  - [Proposals](https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2022-Proposals)
 * [Google Summer of Code 2021][gsoc:2021]
   - [Idea page][gsoc:2021:ideas]
   - [Student Guideline](https://github.com/syslog-ng/syslog-ng/wiki/GSoC2021-Student-Guideline)
@@ -39,6 +43,8 @@ Contents
 * [Kira (syslog-ng automate test system)](https://github.com/syslog-ng/syslog-ng/wiki/Kira---syslog-ng-automate-test-system)
 * [[Cross-compile syslog-ng]]
 
+ [gsoc:2022]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2022
+ [gsoc:2022:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2022-Idea-&-Project-list
  [gsoc:2021]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2021
  [gsoc:2021:ideas]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2021-Idea-&-Project-list
  [gsoc:2020]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC2020
