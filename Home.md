@@ -3,7 +3,7 @@ Welcome to the syslog-ng wiki!
 
 This is a growing collection of information regarding various aspects
 of syslog-ng, and also a place to list and coordinate efforts like our
-[Google Summer of Code participation][gsoc:2021].
+[Google Summer of Code participation][gsoc:2022].
 
 
 Contents
