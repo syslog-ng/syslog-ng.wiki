@@ -95,7 +95,7 @@ flow-control must be handled.
 
 Proposed by: [Balazs Scheidler][gh:bazsi]
 
-Mentor: [Balazs Scheidler][gh:bazsi] [Attila Szakacs][gh:alltilla]
+Mentor: [Balazs Scheidler][gh:bazsi]
 
 **Difficulty: medium**
 
