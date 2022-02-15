@@ -1,0 +1,122 @@
+Table of contents
+=================
+
+1. [Guidelines](#guidelines)
+
+    1. [Hosting, license and other bits of information](#hosting-license-and-other-bits-of-information)
+    2. [Adding a new idea](#adding-a-new-idea)
+    3. [Submitting a proposal](#submitting-a-proposal)
+
+2. [Ideas](#ideas)
+    1. [Add support for reingesting orphaned disk queue files](#add-support-for-reingesting-orphaned-disk-queue-files)
+
+3. [Ideas that still need detailing](#ideas-that-still-need-detailing)
+
+[gh:alltilla]: https://github.com/alltilla
+[gh:MrAnno]: http://github.com/MrAnno
+[gh:jszigetvari]: https://github.com/jszigetvari
+[gh:kokan]: https://github.com/kokan
+[gh:lbudai]: https://github.com/lbudai
+[gh:bazsi]: https://github.com/bazsi
+[sng-ose-list]: https://lists.balabit.hu/mailman/listinfo/syslog-ng
+[sng-gitter]: https://gitter.im/balabit/syslog-ng
+
+------------------------------------------------------------------------
+
+Guidelines
+==========
+
+The ideas herein were contributed by the syslog-ng OSE community, 
+by developers, users, and interested students. Some of them may be 
+vague or incomplete. If you are a student and would like to apply 
+to the Google Summer of Code, ask about any of these ideas either 
+on the [mailing list][sng-ose-list], or contact the person proposing it.
+
+Being accepted as a Google Summer of Code (GSoC) student is not an easy task, 
+it is competitive. Research the desired topic in depth, and contact the mentor 
+and the community. If you have a new idea and would like to add it to the list, 
+talk to the community at large, and the developers too, to ensure that there will 
+be a mentor for the project, if selected.
+ 
+In case no specific contact is given for a particular idea,
+questions can be asked on the [mailing list][sng-ose-list] or on
+[Gitter][sng-gitter].
+
+Hosting, license and other bits of information
+----------------------------------------------
+
+As required by the Google Summer of Code program, all contributions
+must be available under an open source license. In case of syslog-ng,
+we use two licenses: the [GNU General Public License (GPL)][gpl] and
+the [GNU Lesser General Public License (LGPL)][lgpl], the outcome of
+the GSoC projects will need to use one of these licenses. 
+Consult the mentor of the idea for details.
+
+ [gpl]: http://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+ [lgpl]: http://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+We also prefer to do development in the open, with communication
+happening on the [mailing list][sng-ose-list] or on [Gitter][sng-gitter],
+and code hosted on GitHub, where the [main repository][sng:repo] is.
+Depending on the proposal, students will be asked to fork 
+[syslog-ng][sng:repo].
+
+ [sng:repo]: https://github.com/syslog-ng/syslog-ng
+
+Adding a new idea
+-----------------
+
+Before adding a new idea, consult the community and the mentors (see above), 
+then follow the template set by other ideas: A title, a brief description, 
+expected results, skills required, difficulty, and topics the student may learn. 
+See the existing ideas below.
+
+Submitting a proposal
+---------------------
+
+To submit your proposal, create a new Wiki page for it, as described [in the GSoC 2022 Proposals][wiki:gsoc2022:proposal] document. Do not forget to also record your proposal on the [Google Summer of Code page](https://summerofcode.withgoogle.com) by posting a link to the previously created Wiki page.
+
+[wiki:gsoc2022:proposal]: https://github.com/syslog-ng/syslog-ng/wiki/GSoC-2022-Proposals
+
+------------------------------------------------------------------------
+Ideas
+=====
+
+### Add support for reingesting orphaned disk queue files
+
+**Brief description:**
+
+When a config change ends up removing a destination with diskq enabled, its diskq
+becomes orphaned. By the end of this task syslog-ng should have a feature, that
+enables the user to reingest these files, so the remaining messages can be sent.
+
+This should be done on demand via syslog-ng-ctl. Message acknowledgement and
+flow-control must be handled.
+
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi] [Attila Szakacs][gh:alltilla]
+
+**Difficulty: medium**
+
+**Deliverables of the project:**
+ * the functioning feature
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+
+**What the student will learn:**
+ * What the main concepts are of reliable log handling within a single process
+ * How to get code reviewed and merged in an open source project
+
+--- 
+
+Ideas that still need detailing
+===============================
+ 1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
+ 2. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
+ 3. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
+ 4. add $(dns-resolve-name) template function
+ 5. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
+ 6. Rotate log files based on size https://github.com/syslog-ng/syslog-ng/issues/2964
