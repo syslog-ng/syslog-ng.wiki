@@ -204,10 +204,50 @@ Mentor: [László Várady][gh:MrAnno]
  * How to apply "clean code" concepts to C
  * How to get code reviewed and merged in an open-source project
 
+---
+
+### Template function for DNS name resolution
+
+**Brief description:**
+
+syslog-ng supports different DNS resolution techniques on the source side (when
+processing incoming messages) that use the HOST field of the incoming message or
+peer information available from the connection, but this is not the only place
+and case where DNS name resolution can be useful. As syslog-ng operates on
+structured messages and has a wide variety of message enrichment capabilities,
+it would be useful to provide a method that can resolve domain names from any
+key-value pair or template.
+
+Similarly to `$(dns-resolve-ip)`, a new template function called
+`$(dns-resolve-name)` should be implemented, which resolves a given
+hostname/FQDN to an IPv4/IPv6 address.
+
+The template function should support and conform to syslog-ng's DNS-related
+options.
+
+Mentor: [László Várady][gh:MrAnno]
+
+**Difficulty: easy**
+
+**Project size: 175 hour**
+
+**Deliverables of the project:**
+ * The feature implemented
+ * Functional tests
+ * Documentation
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Familiarity with DNS
+
+**What the student will learn:**
+ * Basic DNS resolution methods in C, how the blocking nature of a DNS resolution affects a fully async/non-blocking system
+ * How to implement a new template function for syslog-ng in C, following clean code principles
+ * How to get code reviewed and merged in an open-source project
 
 Ideas that still need detailing
 ===============================
  1. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
  1. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
- 1. add $(dns-resolve-name) template function
  1. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
