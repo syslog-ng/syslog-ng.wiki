@@ -246,6 +246,21 @@ Mentor: [László Várady][gh:MrAnno]
  * How to implement a new template function for syslog-ng in C, following clean code principles
  * How to get code reviewed and merged in an open-source project
 
+---
+
+### Support Elastic's beats protocol
+
+**Brief description:**
+
+Add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
+
+Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
+
+**Difficulty: hard**
+
+**Project size: 350 hour**
+
+
 Ideas that still need detailing
 ===============================
  1. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
