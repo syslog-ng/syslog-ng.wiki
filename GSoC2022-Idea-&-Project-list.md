@@ -99,12 +99,12 @@ Currently, there is no convenient method for processing such "orphaned" disk que
 By the end of this task syslog-ng should have a feature, that
 enables the user to reingest these files, so the remaining messages can be sent.
 
-This should be done on demand via syslog-ng-ctl. Message acknowledgement and
+This should be done on demand via `syslog-ng-ctl`. Message acknowledgement and
 flow-control must be handled.
 
 Proposed by: [Balazs Scheidler][gh:bazsi]
 
-Mentor: [Balazs Scheidler][gh:bazsi]
+Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
 
 **Difficulty: medium**
 
@@ -121,13 +121,56 @@ Mentor: [Balazs Scheidler][gh:bazsi]
 
 **What the student will learn:**
  * What the main concepts are of reliable log handling within a single process
- * How to get code reviewed and merged in an open source project
+ * How to get code reviewed and merged in an open-source project
 
---- 
+---
+
+### Syslog network transport protocol auto-detection (RFC6587-style)
+
+**Brief description:**
+
+syslog-ng supports a wide variety of network transports, such as TCP, UDP, TLS,
+proxied-TCP/TLS, HTTP, etc.
+
+Traditional syslog protocols are based on plain UDP, TCP, and TLS, but there are
+multiple standardized methods for message transfer even in such a simple
+protocol. These methods are described in
+[`RFC6587`](https://datatracker.ietf.org/doc/html/rfc6587). Octet-counting is
+preferred nowadays, but the old (non-transparent-framing) method is still widely
+used. Currently, syslog-ng can not auto-detect these framing methods, it is the
+user's responsibility to configure syslog-ng according to the protocol used by
+the log forwarders.
+
+The goal is to implement an auto-detection logic for the `syslog()` source based
+on the first bytes of the incoming connection payload.
+
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
+
+**Difficulty: easy**
+
+**Project size: 175 hour**
+
+**Deliverables of the project:**
+ * Auto-detection mechanism implemented
+ * Unit tests, end-to-end functional tests
+ * Documentation
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+ * Familiarity with TCP/IP
+
+**What the student will learn:**
+ * About widely used syslog formats (RFC5424, RFC3164) and transport protocols (RFC6587, RFC5425)
+ * How syslog parsers are implemented (performance is key)
+ * How to write unit tests in C following clean-code principles
+ * How to get code reviewed and merged in an open-source project
+
 
 Ideas that still need detailing
 ===============================
- 1. support for RFC6587-style protocol auto-detection (e.g. whether we need to use byte-counting or not, based on the first initial bytes of a syslog connection)
  2. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
  3. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
  4. add $(dns-resolve-name) template function
