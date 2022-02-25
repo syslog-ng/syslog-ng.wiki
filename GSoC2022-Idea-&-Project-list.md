@@ -174,9 +174,13 @@ Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
 
 **Brief description:**
 
-In syslog-ng, log rotation can currently be achieved using macros (`${HOST}/${YEAR}_${MONTH}_${DAY}.log`), or external tools (scripting, configuring `logrotate`), which require reloading syslog-ng `syslog-ng-ctl reload/reopen`.
+In syslog-ng, log rotation can currently be achieved using macros
+(`${HOST}/${YEAR}_${MONTH}_${DAY}.log`), or external tools (scripting,
+configuring `logrotate`), which require reloading syslog-ng `syslog-ng-ctl
+reload/reopen`.
 
-The goal of this project is to implement a new log rotation mechanism natively, based on the size of the written file.
+The goal of this project is to implement a new log rotation mechanism natively,
+based on the size of the written file.
 
 More information about the suggested design: [#2966](https://github.com/syslog-ng/syslog-ng/pull/2966)
 
@@ -188,7 +192,7 @@ Mentor: [László Várady][gh:MrAnno]
 
 **Deliverables of the project:**
  * The feature implemented
- * Functional tests
+ * Unit and functional tests
  * Documentation
 
 **Desirable skills:**
