@@ -86,8 +86,11 @@ Ideas
 
 **Brief description:**
 
-When a config change ends up removing a destination with diskq enabled, its diskq
-becomes orphaned. By the end of this task syslog-ng should have a feature, that
+When a config change ends up removing a destination with disk-buffer enabled, its queue
+becomes orphaned, which means the disk queue gets disassociated from its destination.
+Currently, there is no convenient method for processing such "orphaned" disk queues. 
+
+By the end of this task syslog-ng should have a feature, that
 enables the user to reingest these files, so the remaining messages can be sent.
 
 This should be done on demand via syslog-ng-ctl. Message acknowledgement and
@@ -98,9 +101,12 @@ Proposed by: [Balazs Scheidler][gh:bazsi]
 Mentor: [Balazs Scheidler][gh:bazsi]
 
 **Difficulty: medium**
+**Project size: 175 hour**
 
 **Deliverables of the project:**
- * the functioning feature
+ * The functioning feature
+ * Functional tests
+ * Documentation of the new feature
 
 **Desirable skills:**
  * Familiarity with syslog-ng
