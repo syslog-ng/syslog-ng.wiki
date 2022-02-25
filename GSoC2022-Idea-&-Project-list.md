@@ -86,6 +86,12 @@ Ideas
 
 **Brief description:**
 
+syslog-ng supports disk-based buffering with its `disk-buffer()` module, which
+is an essential feature for _reliable_ log management. It makes it possible to
+persist a large number of messages when the destination is unavailable, even
+between syslog-ng/OS restarts or an upgrade. It also helps strengthen the
+delivery guarantees of syslog-ng in such cases.
+
 When a config change ends up removing a destination with disk-buffer enabled, its queue
 becomes orphaned, which means the disk queue gets disassociated from its destination.
 Currently, there is no convenient method for processing such "orphaned" disk queues. 
