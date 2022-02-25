@@ -101,6 +101,7 @@ Proposed by: [Balazs Scheidler][gh:bazsi]
 Mentor: [Balazs Scheidler][gh:bazsi]
 
 **Difficulty: medium**
+
 **Project size: 175 hour**
 
 **Deliverables of the project:**
