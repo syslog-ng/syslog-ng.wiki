@@ -168,11 +168,42 @@ Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
  * How to write unit tests in C following clean-code principles
  * How to get code reviewed and merged in an open-source project
 
+---
+
+### Rotate log files based on size ([#2964](https://github.com/syslog-ng/syslog-ng/issues/2964))
+
+**Brief description:**
+
+In syslog-ng, log rotation can currently be achieved using macros (`${HOST}/${YEAR}_${MONTH}_${DAY}.log`), or external tools (scripting, configuring `logrotate`), which require reloading syslog-ng `syslog-ng-ctl reload/reopen`.
+
+The goal of this project is to implement a new log rotation mechanism natively, based on the size of the written file.
+
+More information about the suggested design: [#2966](https://github.com/syslog-ng/syslog-ng/pull/2966)
+
+Mentor: [László Várady][gh:MrAnno]
+
+**Difficulty: medium**
+
+**Project size: 175 hour**
+
+**Deliverables of the project:**
+ * The feature implemented
+ * Functional tests
+ * Documentation
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+
+**What the student will learn:**
+ * How to implement a new feature into an asynchronous, non-blocking "ecosystem" written in C
+ * How to apply "clean code" concepts to C
+ * How to get code reviewed and merged in an open-source project
+
 
 Ideas that still need detailing
 ===============================
- 2. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
- 3. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
- 4. add $(dns-resolve-name) template function
- 5. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
- 6. Rotate log files based on size https://github.com/syslog-ng/syslog-ng/issues/2964
+ 1. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
+ 1. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
+ 1. add $(dns-resolve-name) template function
+ 1. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
