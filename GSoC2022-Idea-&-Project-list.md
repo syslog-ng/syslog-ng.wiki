@@ -242,7 +242,7 @@ Mentor: [László Várady][gh:MrAnno]
  * Familiarity with DNS
 
 **What the student will learn:**
- * Basic DNS resolution methods in C, how the blocking nature of a DNS resolution affects a fully async/non-blocking system
+ * Basic DNS resolution methods in C, how the blocking nature of DNS resolution affects a fully async/non-blocking system
  * How to implement a new template function for syslog-ng in C, following clean code principles
  * How to get code reviewed and merged in an open-source project
 
