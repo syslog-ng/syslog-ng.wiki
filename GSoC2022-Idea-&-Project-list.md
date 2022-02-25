@@ -218,7 +218,7 @@ structured messages and has a wide variety of message enrichment capabilities,
 it would be useful to provide a method that can resolve domain names from any
 key-value pair or template.
 
-Similarly to `$(dns-resolve-ip)`, a new template function called
+Similarly to the existing `$(dns-resolve-ip)` function, a new template function called
 `$(dns-resolve-name)` should be implemented, which resolves a given
 hostname/FQDN to an IPv4/IPv6 address.
 
