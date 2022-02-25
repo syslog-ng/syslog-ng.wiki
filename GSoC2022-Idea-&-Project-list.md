@@ -248,6 +248,46 @@ Mentor: [László Várady][gh:MrAnno]
 
 ---
 
+### `csv-parser()` enhancements: `$(list-*)` template function compatible output
+
+**Brief description:**
+
+syslog-ng supports parsing CSV-like (comma separated values) data from messages
+with its `csv-parser()`. The parsed data is stored in structured key-value
+pairs, that can be processed further or used when generating output (for
+example, JSON) for destinations.
+
+Currently, `csv-parser()` has a mandatory option, `columns("KEY1", "KEY2",
+...)`, which specifies the name of the key-value pairs to parse the fields into.
+
+The goal of this project idea is to make the `columns()` option optional and
+provide an alternative method for storing CSV fields: syslog-ng lists. Instead
+of specifying the name of each column, a list should be created out of those CSV
+fields, which can be manipulated with `$(list-*)` template functions.
+
+Proposed by: [Balazs Scheidler][gh:bazsi]
+
+Mentor: [Balazs Scheidler][gh:bazsi]
+
+**Difficulty: easy**
+
+**Project size: 175 hour**
+
+**Deliverables of the project:**
+ * The feature implemented
+ * Unit tests
+ * Documentation
+
+**Desirable skills:**
+ * Familiarity with syslog-ng
+ * Familiarity with C
+
+**What the student will learn:**
+ * How efficient parsers are implemented and work in syslog-ng
+ * How to get code reviewed and merged in an open-source project
+
+---
+
 ### Support Elastic's beats protocol
 
 **Brief description:**
@@ -264,5 +304,4 @@ Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
 Ideas that still need detailing
 ===============================
  1. add support for Elastic's beats protocol so that syslog-ng can natively interface with any Elastic agent
- 1. csv-parser() enhancements: $(list-*) template function compatible output, allow the omitting of the columns() argument, in which case it uses $1, $2, $3 as values
  1. add ipv4 CIDR based matching to add-contextual-data(), once completed add ipv6 too.
