@@ -142,7 +142,7 @@ user's responsibility to configure syslog-ng according to the protocol used by
 the log forwarders.
 
 The goal is to implement an auto-detection logic for the `syslog()` source based
-on the first bytes of the incoming connection payload.
+on the first bytes of the incoming connection.
 
 Proposed by: [Balazs Scheidler][gh:bazsi]
 
