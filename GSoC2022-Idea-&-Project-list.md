@@ -9,6 +9,11 @@ Table of contents
 
 2. [Ideas](#ideas)
     1. [Add support for reingesting orphaned disk queue files](#add-support-for-reingesting-orphaned-disk-queue-files)
+    2. [Syslog network transport protocol auto-detection (RFC6587-style)](#syslog-network-transport-protocol-auto-detection-rfc6587-style)
+    3. [Rotate log files based on size](#rotate-log-files-based-on-size-2964)
+    4. [Template function for DNS name resolution](#template-function-for-dns-name-resolution)
+    5. [`csv-parser()` enhancements: `$(list-*)` template function compatible output](#csv-parser-enhancements-list--template-function-compatible-output)
+    6. [Support Elastic's beats protocol](#support-elastics-beats-protocol)
 
 3. [Ideas that still need detailing](#ideas-that-still-need-detailing)
 
