@@ -270,9 +270,9 @@ provide an alternative method for storing CSV fields: syslog-ng lists. Instead
 of specifying the name of each column, a list should be created out of those CSV
 fields, which can be manipulated with `$(list-*)` template functions.
 
-Proposed by: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
+Proposed by: [Balazs Scheidler][gh:bazsi]
 
-Mentor: [Balazs Scheidler][gh:bazsi]
+Mentor: [Balazs Scheidler][gh:bazsi], [László Várady][gh:MrAnno]
 
 **Difficulty: easy**
 
