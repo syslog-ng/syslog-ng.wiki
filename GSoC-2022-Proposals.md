@@ -13,3 +13,6 @@ And as a final step, when the proposal Wiki page has been created, add it to thi
 
 Submitted proposals
 -------------------
+
+- Enhancements to the csv-parser() (Yash Mathne)
+- Rotate log files based on size (Shikhar Vashistha)
